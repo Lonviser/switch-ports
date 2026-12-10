@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "source": "https://github.com/robzilla10001/SwitchPorts",
-  "sourceHash": "2bac44e181703d73959942657e27a56bf38c811260f09b6254fdd933713f6046",
-  "checkedAt": "2026-12-08T15:30:17.510Z",
-  "sourceChangedAt": "2026-12-04T05:13:45.834Z",
+  "sourceHash": "37d1fc9da4e4923cd242f3df99b2ab2b0e8bafde30b7982ba281d145a6f39ca0",
+  "checkedAt": "2026-12-10T19:42:40.759Z",
+  "sourceChangedAt": "2026-12-10T19:42:40.759Z",
   "schedule": "07:17 Europe/Minsk",
   "entries": [
     {
@@ -69,9 +69,9 @@
       "category": "Emulators",
       "system": "DC",
       "kind": "emulator",
-      "version": "commit 12a7f18",
-      "updatedAt": "2026-11-24",
-      "dateLabel": "24/11/2026",
+      "version": "commit d023ffa",
+      "updatedAt": "2026-12-08",
+      "dateLabel": "08/12/2026",
       "url": "https://flyinghead.github.io/flycast-builds/",
       "discussion": "https://gbatemp.net/threads/flycast-standalone-for-nintendo-switch.593111/",
       "firmware": "unknown",
@@ -80,7 +80,7 @@
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-10-21T08:36:47.210Z",
-      "changedAt": "2026-12-01T22:39:10.570Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "c677e44c045871da",
@@ -88,9 +88,9 @@
       "category": "Emulators",
       "system": "DC",
       "kind": "emulator",
-      "version": "1.4",
-      "updatedAt": "2026-11-29",
-      "dateLabel": "29/11/2026",
+      "version": "1.4.5",
+      "updatedAt": "2026-12-06",
+      "dateLabel": "06/12/2026",
       "url": "https://github.com/nexus382/Hollycast",
       "discussion": null,
       "firmware": "unknown",
@@ -99,7 +99,7 @@
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-11-24T14:52:48.874Z",
-      "changedAt": "2026-12-01T22:39:10.570Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "6cbe8af56b75f583",
@@ -183,18 +183,18 @@
       "category": "Emulators",
       "system": "MODEL3",
       "kind": "emulator",
-      "version": "1.5.2",
-      "updatedAt": "2026-11-12",
-      "dateLabel": "12/11/2026",
+      "version": "1.5.3",
+      "updatedAt": "2026-12-04",
+      "dateLabel": "04/12/2026",
       "url": "https://github.com/toniisound/supermodel-nx",
       "discussion": "https://gbatemp.net/threads/release-supermodel-nx-sega-model-3-arcade-emulator-for-nintendo-switch.684935/",
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-10-21T08:36:47.210Z",
-      "changedAt": "2026-11-20T09:53:51.698Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "19f3ab7df7621c8a",
@@ -286,7 +286,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-10-21T08:36:47.210Z",
       "changedAt": "2026-12-01T22:39:10.570Z"
@@ -368,8 +368,27 @@
       "changedAt": "2026-11-11T11:53:03.397Z"
     },
     {
-      "id": "56dcef7e2d26026f",
-      "title": "ARMSX2",
+      "id": "172c92162b77289b",
+      "title": "ARMSX2 (NaGaa95)",
+      "category": "Emulators",
+      "system": "PS2",
+      "kind": "emulator",
+      "version": "1.0.2",
+      "updatedAt": "2026-12-06",
+      "dateLabel": "06/12/2026",
+      "url": "https://github.com/NaGaa95/ARMSX2-nx",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
+    },
+    {
+      "id": "3f0544dda1d59575",
+      "title": "ARMSX2 (PalindromicBreadLoaf)",
       "category": "Emulators",
       "system": "PS2",
       "kind": "emulator",
@@ -383,8 +402,8 @@
       "status": "listed",
       "markedRecent": false,
       "readiness": null,
-      "firstSeenAt": "2026-10-21T08:36:47.210Z",
-      "changedAt": "2026-11-02T12:25:35.122Z"
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
     },
     {
       "id": "6cf5af83e498ccb1",
@@ -411,18 +430,18 @@
       "category": "Emulators",
       "system": "PSP",
       "kind": "emulator",
-      "version": "1.1.2",
-      "updatedAt": "2026-11-20",
-      "dateLabel": "20/11/2026",
+      "version": "1.1.3",
+      "updatedAt": "2026-12-06",
+      "dateLabel": "06/12/2026",
       "url": "https://github.com/NaGaa95/ppsspp-nx",
       "discussion": "https://gbatemp.net/threads/ppsspp-nx.684504/",
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-10-21T08:36:47.210Z",
-      "changedAt": "2026-11-24T14:52:48.874Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "c0ad2b31aaf5d7ea",
@@ -438,7 +457,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
       "changedAt": null
@@ -487,9 +506,9 @@
       "category": "Emulators",
       "system": "VITA",
       "kind": "emulator",
-      "version": "1.4.3",
-      "updatedAt": "2026-11-24",
-      "dateLabel": "24/11/2026",
+      "version": "1.5.1",
+      "updatedAt": "2026-12-08",
+      "dateLabel": "08/12/2026",
       "url": "https://github.com/NaGaa95/Vita3K-nx",
       "discussion": "https://gbatemp.net/threads/vita3k-playstation-vita.684076/",
       "firmware": "unknown",
@@ -498,7 +517,7 @@
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-10-21T08:36:47.210Z",
-      "changedAt": "2026-12-01T22:39:10.570Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "17633e069bd278d0",
@@ -533,7 +552,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-10-21T08:36:47.210Z",
       "changedAt": "2026-12-01T22:39:10.570Z"
@@ -563,18 +582,37 @@
       "category": "Android 32bit",
       "system": "Android 32bit",
       "kind": "port",
-      "version": "1.1",
-      "updatedAt": "2026-11-25",
-      "dateLabel": "25/11/2026",
+      "version": "1.2",
+      "updatedAt": "2026-12-03",
+      "dateLabel": "03/12/2026",
       "url": "https://github.com/simplePsyduck/CardWars_nx",
-      "discussion": null,
+      "discussion": "https://gbatemp.net/threads/adventure-time-card-wars-card-wars-kingdom-for-nintendo-switch.687226/",
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-11-24T14:52:48.874Z",
-      "changedAt": "2026-12-01T22:39:10.570Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
+    },
+    {
+      "id": "b09cb0926546fc17",
+      "title": "Adventure Time: Card Wars Kingdom",
+      "category": "Android 32bit",
+      "system": "Android 32bit",
+      "kind": "port",
+      "version": "1.0",
+      "updatedAt": "2026-12-03",
+      "dateLabel": "03/12/2026",
+      "url": "https://github.com/simplePsyduck/cwkingdom_nx",
+      "discussion": "https://gbatemp.net/threads/adventure-time-card-wars-card-wars-kingdom-for-nintendo-switch.687226/",
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
     },
     {
       "id": "b6a0651e6f0ba322",
@@ -634,6 +672,44 @@
       "changedAt": "2026-11-02T12:25:35.122Z"
     },
     {
+      "id": "d13e15f3f0f22d44",
+      "title": "Angry Birds Rio",
+      "category": "Android 32bit",
+      "system": "Android 32bit",
+      "kind": "port",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-07",
+      "dateLabel": "07/12/2026",
+      "url": "https://github.com/aks796/abrio_nx",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
+    },
+    {
+      "id": "3b7f7b15d835f6ea",
+      "title": "Angry Birds Seasons",
+      "category": "Android 32bit",
+      "system": "Android 32bit",
+      "kind": "port",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-07",
+      "dateLabel": "07/12/2026",
+      "url": "https://github.com/aks796/abseasons_nx",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
+    },
+    {
       "id": "aaf1d31415f81aea",
       "title": "Angry Birds Space HD",
       "category": "Android 32bit",
@@ -651,6 +727,25 @@
       "readiness": null,
       "firstSeenAt": "2026-10-21T08:36:47.210Z",
       "changedAt": "2026-11-02T12:25:35.122Z"
+    },
+    {
+      "id": "30775ef918d352b8",
+      "title": "Angry Birds: Star Wars",
+      "category": "Android 32bit",
+      "system": "Android 32bit",
+      "kind": "port",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-07",
+      "dateLabel": "07/12/2026",
+      "url": "https://github.com/aks796/abstarwars_nx",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
     },
     {
       "id": "05fe5bf5f4ef608d",
@@ -765,6 +860,25 @@
       "readiness": null,
       "firstSeenAt": "2026-10-21T08:36:47.210Z",
       "changedAt": "2026-11-02T12:25:35.122Z"
+    },
+    {
+      "id": "f70931d69597ff0c",
+      "title": "Brothers in Arms 2: Global Front HD",
+      "category": "Android 32bit",
+      "system": "Android 32bit",
+      "kind": "port",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-06",
+      "dateLabel": "06/12/2026",
+      "url": "https://github.com/mzy1996/bia2_nx",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
     },
     {
       "id": "90cb8c2e701b0a36",
@@ -913,7 +1027,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
       "changedAt": null
@@ -932,7 +1046,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
       "changedAt": null
@@ -989,9 +1103,47 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
+      "changedAt": null
+    },
+    {
+      "id": "b72ebf1f175890fb",
+      "title": "Gangstar: West Coast Hustle",
+      "category": "Android 32bit",
+      "system": "Android 32bit",
+      "kind": "port",
+      "version": "0.1.0",
+      "updatedAt": "2026-12-08",
+      "dateLabel": "08/12/2026",
+      "url": "https://github.com/iqbalriz/gangstarwch_nx",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
+    },
+    {
+      "id": "82f8c2f56fe9ba8f",
+      "title": "Hero of Sparta",
+      "category": "Android 32bit",
+      "system": "Android 32bit",
+      "kind": "port",
+      "version": "0.1.0",
+      "updatedAt": "2026-12-02",
+      "dateLabel": "02/12/2026",
+      "url": "https://github.com/iqbalriz/heroofsparta_nx",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
       "changedAt": null
     },
     {
@@ -1008,7 +1160,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
       "changedAt": null
@@ -1065,7 +1217,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
       "changedAt": null
@@ -1084,7 +1236,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
       "changedAt": null
@@ -1147,6 +1299,25 @@
       "changedAt": "2026-11-11T11:53:03.397Z"
     },
     {
+      "id": "e08ebe0cc469a1e1",
+      "title": "N.O.V.A. - Near Orbit Vanguard Alliance",
+      "category": "Android 32bit",
+      "system": "Android 32bit",
+      "kind": "port",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-03",
+      "dateLabel": "03/12/2026",
+      "url": "https://github.com/mzy1996/nova_nx",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
+    },
+    {
       "id": "c06c14bb1a666aa9",
       "title": "N.O.V.A. 3: Near Orbit Vanguard Alliance",
       "category": "Android 32bit",
@@ -1179,7 +1350,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
       "changedAt": null
@@ -1202,6 +1373,25 @@
       "readiness": null,
       "firstSeenAt": "2026-10-21T08:36:47.210Z",
       "changedAt": "2026-11-02T12:25:35.122Z"
+    },
+    {
+      "id": "c4a31d9682ba36b0",
+      "title": "Rainbow Six: Shadow Vanguard",
+      "category": "Android 32bit",
+      "system": "Android 32bit",
+      "kind": "port",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-08",
+      "dateLabel": "08/12/2026",
+      "url": "https://github.com/mzy1996/rainbowsix_shadow_vanguard_nx",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
     },
     {
       "id": "5457a8a735846021",
@@ -1432,6 +1622,25 @@
       "changedAt": null
     },
     {
+      "id": "9ffc1ba5269239d5",
+      "title": "Tom Clancy's H.A.W.X HD",
+      "category": "Android 32bit",
+      "system": "Android 32bit",
+      "kind": "port",
+      "version": "0.1.0",
+      "updatedAt": "2026-11-30",
+      "dateLabel": "30/11/2026",
+      "url": "https://github.com/iqbalriz/hawx_nx",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
+    },
+    {
       "id": "f372fde14e402c4c",
       "title": "Ultimate Spider-man: Total Mayhem",
       "category": "Android 32bit",
@@ -1451,23 +1660,42 @@
       "changedAt": "2026-11-02T12:25:35.122Z"
     },
     {
+      "id": "ef845f0868ba2653",
+      "title": "Vector",
+      "category": "Android 32bit",
+      "system": "Android 32bit",
+      "kind": "port",
+      "version": "0.7.0",
+      "updatedAt": "2026-12-07",
+      "dateLabel": "07/12/2026",
+      "url": "https://github.com/harrysof/VectorNX",
+      "discussion": "https://gbatemp.net/threads/vector-classic-experimental-switch-port.687278/",
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
+    },
+    {
       "id": "0742c4eabcf58ad1",
       "title": "Adventures of Mana",
       "category": "Android 64bit",
       "system": "Android 64bit",
       "kind": "port",
-      "version": "1.0.4",
-      "updatedAt": "2026-11-03",
-      "dateLabel": "03/11/2026",
+      "version": "1.0.5",
+      "updatedAt": "2026-12-03",
+      "dateLabel": "03/12/2026",
       "url": "https://github.com/NaGaa95/aom_nx",
       "discussion": "https://gbatemp.net/threads/adventures-of-mana-switch-port.682785/",
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-10-21T08:36:47.210Z",
-      "changedAt": "2026-11-11T11:53:03.397Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "d2dbd894467bac15",
@@ -1483,7 +1711,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
       "changedAt": null
@@ -1494,18 +1722,18 @@
       "category": "Android 64bit",
       "system": "Android 64bit",
       "kind": "port",
-      "version": "1.0.1",
-      "updatedAt": "2026-11-03",
-      "dateLabel": "03/11/2026",
+      "version": "1.0.2",
+      "updatedAt": "2026-12-03",
+      "dateLabel": "03/12/2026",
       "url": "https://github.com/NaGaa95/abc_nx",
       "discussion": "https://gbatemp.net/threads/after-burner-climax-switch-port.682933/",
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-10-21T08:36:47.210Z",
-      "changedAt": "2026-11-11T11:53:03.397Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "03d7c0a25c45ac99",
@@ -1893,18 +2121,18 @@
       "category": "Android 64bit",
       "system": "Android 64bit",
       "kind": "port",
-      "version": "1.0.2",
-      "updatedAt": "2026-11-03",
-      "dateLabel": "03/11/2026",
+      "version": "1.0.3",
+      "updatedAt": "2026-12-03",
+      "dateLabel": "03/12/2026",
       "url": "https://github.com/NaGaa95/coi_nx",
       "discussion": "https://gbatemp.net/threads/castle-of-illusion-switch-port.682811/",
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-10-21T08:36:47.210Z",
-      "changedAt": "2026-11-11T11:53:03.397Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "da3b8b3ef784c936",
@@ -1912,18 +2140,18 @@
       "category": "Android 64bit",
       "system": "Android 64bit",
       "kind": "port",
-      "version": "1.0.3",
-      "updatedAt": "2026-11-03",
-      "dateLabel": "03/11/2026",
+      "version": "1.0.4",
+      "updatedAt": "2026-12-03",
+      "dateLabel": "03/12/2026",
       "url": "https://github.com/NaGaa95/sotn_nx",
       "discussion": "https://gbatemp.net/threads/castlevania-symphony-of-the-night-switch-port.682763/",
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-10-21T08:36:47.210Z",
-      "changedAt": "2026-11-11T11:53:03.397Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "96c805bbff92d25e",
@@ -1950,18 +2178,18 @@
       "category": "Android 64bit",
       "system": "Android 64bit",
       "kind": "port",
-      "version": "1.1.2",
-      "updatedAt": "2026-11-03",
-      "dateLabel": "03/11/2026",
+      "version": "1.1.3",
+      "updatedAt": "2026-12-03",
+      "dateLabel": "03/12/2026",
       "url": "https://github.com/NaGaa95/ct_nx",
       "discussion": "https://gbatemp.net/threads/chrono-trigger-switch-port.682630/",
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-10-21T08:36:47.210Z",
-      "changedAt": "2026-11-11T11:53:03.397Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "bdb78d467968ad8c",
@@ -2007,18 +2235,18 @@
       "category": "Android 64bit",
       "system": "Android 64bit",
       "kind": "port",
-      "version": "1.0.2",
-      "updatedAt": "2026-11-03",
-      "dateLabel": "03/11/2026",
+      "version": "1.0.3",
+      "updatedAt": "2026-12-03",
+      "dateLabel": "03/12/2026",
       "url": "https://github.com/NaGaa95/css_nx",
       "discussion": "https://gbatemp.net/threads/counter-strike-source-switch-port.682944/",
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-10-21T08:36:47.210Z",
-      "changedAt": "2026-11-11T11:53:03.397Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "a55f81083cf8a819",
@@ -2045,18 +2273,18 @@
       "category": "Android 64bit",
       "system": "Android 64bit",
       "kind": "port",
-      "version": "1.0.3",
-      "updatedAt": "2026-11-03",
-      "dateLabel": "03/11/2026",
+      "version": "1.0.4",
+      "updatedAt": "2026-12-03",
+      "dateLabel": "03/12/2026",
       "url": "https://github.com/NaGaa95/ctr_nx",
       "discussion": null,
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-10-21T08:36:47.210Z",
-      "changedAt": "2026-11-11T11:53:03.397Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "a9277eff06ac818e",
@@ -2064,18 +2292,18 @@
       "category": "Android 64bit",
       "system": "Android 64bit",
       "kind": "port",
-      "version": "1.0.2",
-      "updatedAt": "2026-11-03",
-      "dateLabel": "03/11/2026",
+      "version": "1.0.3",
+      "updatedAt": "2026-12-03",
+      "dateLabel": "03/12/2026",
       "url": "https://github.com/NaGaa95/ctr2_nx",
       "discussion": null,
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-10-21T08:36:47.210Z",
-      "changedAt": "2026-11-11T11:53:03.397Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "3bf8f4ea0da92e16",
@@ -2311,18 +2539,18 @@
       "category": "Android 64bit",
       "system": "Android 64bit",
       "kind": "port",
-      "version": "1.0.1",
-      "updatedAt": "2026-11-03",
-      "dateLabel": "03/11/2026",
+      "version": "1.0.2",
+      "updatedAt": "2026-12-03",
+      "dateLabel": "03/12/2026",
       "url": "https://github.com/NaGaa95/ffd_nx",
       "discussion": "https://gbatemp.net/threads/final-fantasy-dimensions-switch-port.682781/",
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-10-21T08:36:47.210Z",
-      "changedAt": "2026-11-11T11:53:03.397Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "07aee6451bab92be",
@@ -2330,18 +2558,18 @@
       "category": "Android 64bit",
       "system": "Android 64bit",
       "kind": "port",
-      "version": "1.0.2",
-      "updatedAt": "2026-11-03",
-      "dateLabel": "03/11/2026",
+      "version": "1.0.3",
+      "updatedAt": "2026-12-03",
+      "dateLabel": "03/12/2026",
       "url": "https://github.com/NaGaa95/ffd2_nx",
       "discussion": "https://gbatemp.net/threads/final-fantasy-dimensions-ii-switch-port.683067/",
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-10-21T08:36:47.210Z",
-      "changedAt": "2026-11-11T11:53:03.397Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "34688b2b7ab123e7",
@@ -2349,18 +2577,18 @@
       "category": "Android 64bit",
       "system": "Android 64bit",
       "kind": "port",
-      "version": "1.0.1",
-      "updatedAt": "2026-11-03",
-      "dateLabel": "03/11/2026",
+      "version": "1.0.2",
+      "updatedAt": "2026-12-03",
+      "dateLabel": "03/12/2026",
       "url": "https://github.com/NaGaa95/ff3_3d_nx",
       "discussion": "https://gbatemp.net/threads/final-fantasy-iii-3d-remake-switch-port.682660/",
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-10-21T08:36:47.210Z",
-      "changedAt": "2026-11-11T11:53:03.397Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "265a510c9c67833c",
@@ -2368,18 +2596,18 @@
       "category": "Android 64bit",
       "system": "Android 64bit",
       "kind": "port",
-      "version": "1.0.4",
-      "updatedAt": "2026-11-03",
-      "dateLabel": "03/11/2026",
+      "version": "1.0.5",
+      "updatedAt": "2026-12-03",
+      "dateLabel": "03/12/2026",
       "url": "https://github.com/NaGaa95/ff4_3d_nx",
       "discussion": "https://gbatemp.net/threads/final-fantasy-iv-3d-remake-switch-port.682557/",
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-11-20T09:53:51.698Z",
-      "changedAt": null
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "53a3338968d57641",
@@ -2406,18 +2634,18 @@
       "category": "Android 64bit",
       "system": "Android 64bit",
       "kind": "port",
-      "version": "1.0.2",
-      "updatedAt": "2026-11-03",
-      "dateLabel": "03/11/2026",
+      "version": "1.0.3",
+      "updatedAt": "2026-12-03",
+      "dateLabel": "03/12/2026",
       "url": "https://github.com/NaGaa95/ff4tay_nx",
       "discussion": "https://gbatemp.net/threads/final-fantasy-iv-the-after-years-switch-port.682541/",
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-10-21T08:36:47.210Z",
-      "changedAt": "2026-11-11T11:53:03.397Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "8e1b3be2d7413164",
@@ -2539,18 +2767,18 @@
       "category": "Android 64bit",
       "system": "Android 64bit",
       "kind": "port",
-      "version": "1.0.2",
-      "updatedAt": "2026-11-03",
-      "dateLabel": "03/11/2026",
+      "version": "1.0.3",
+      "updatedAt": "2026-12-03",
+      "dateLabel": "03/12/2026",
       "url": "https://github.com/NaGaa95/gtactw_nx",
       "discussion": "https://gbatemp.net/threads/gta-chinatown-wars-switch-port.682411/",
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-10-21T08:36:47.210Z",
-      "changedAt": "2026-11-11T11:53:03.397Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "8e715720b87f08a0",
@@ -2653,18 +2881,18 @@
       "category": "Android 64bit",
       "system": "Android 64bit",
       "kind": "port",
-      "version": "1.0.5",
-      "updatedAt": "2026-11-03",
-      "dateLabel": "03/11/2026",
+      "version": "1.0.6",
+      "updatedAt": "2026-12-03",
+      "dateLabel": "03/12/2026",
       "url": "https://github.com/NaGaa95/hl2_nx",
       "discussion": "https://gbatemp.net/threads/half-life-2-source-engine-switch-port.682466/",
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-10-21T08:36:47.210Z",
-      "changedAt": "2026-11-11T11:53:03.397Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "db1352ef00e782dc",
@@ -2919,18 +3147,18 @@
       "category": "Android 64bit",
       "system": "Android 64bit",
       "kind": "port",
-      "version": "1.0.2",
-      "updatedAt": "2026-11-03",
-      "dateLabel": "03/11/2026",
+      "version": "1.0.3",
+      "updatedAt": "2026-12-05",
+      "dateLabel": "05/12/2026",
       "url": "https://github.com/NaGaa95/lnsor_nx",
       "discussion": "https://gbatemp.net/threads/lego-ninjago-shadow-of-ronin-switch-port.682953/",
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-10-21T08:36:47.210Z",
-      "changedAt": "2026-11-11T11:53:03.397Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "fe57c0521c83c4ae",
@@ -2995,18 +3223,18 @@
       "category": "Android 64bit",
       "system": "Android 64bit",
       "kind": "port",
-      "version": "1.0.2",
-      "updatedAt": "2026-11-03",
-      "dateLabel": "03/11/2026",
+      "version": "1.0.3",
+      "updatedAt": "2026-12-03",
+      "dateLabel": "03/12/2026",
       "url": "https://github.com/NaGaa95/max_nx_v2.1.131",
       "discussion": "https://gbatemp.net/threads/max-payne-mobile-port-loader.583635/",
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-10-21T08:36:47.210Z",
-      "changedAt": "2026-11-11T11:53:03.397Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "41c0c8ca02690526",
@@ -3337,18 +3565,18 @@
       "category": "Android 64bit",
       "system": "Android 64bit",
       "kind": "port",
-      "version": "1.0.0",
-      "updatedAt": "2026-08-27",
-      "dateLabel": "27/08/2026",
+      "version": "1.2.2",
+      "updatedAt": "2026-12-02",
+      "dateLabel": "02/12/2026",
       "url": "https://github.com/xflipperkast/PVZ2RF_NX",
       "discussion": "https://gbatemp.net/threads/plants-vs-zombies-2-reflourished-switch-port.684044/",
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-10-21T08:36:47.210Z",
-      "changedAt": "2026-11-02T12:25:35.122Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "f6ec2a3035b030c9",
@@ -3432,18 +3660,18 @@
       "category": "Android 64bit",
       "system": "Android 64bit",
       "kind": "port",
-      "version": "1.0.5",
-      "updatedAt": "2026-11-03",
-      "dateLabel": "03/11/2026",
+      "version": "1.0.6",
+      "updatedAt": "2026-12-03",
+      "dateLabel": "03/12/2026",
       "url": "https://github.com/NaGaa95/layton_nx",
       "discussion": "https://gbatemp.net/threads/professor-layton-curious-village-hd-switch-port.682435/",
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-10-21T08:36:47.210Z",
-      "changedAt": "2026-11-11T11:53:03.397Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "a21026856b18a654",
@@ -3451,18 +3679,18 @@
       "category": "Android 64bit",
       "system": "Android 64bit",
       "kind": "port",
-      "version": "1.0.4",
-      "updatedAt": "2026-11-03",
-      "dateLabel": "03/11/2026",
+      "version": "1.0.5",
+      "updatedAt": "2026-12-03",
+      "dateLabel": "03/12/2026",
       "url": "https://github.com/NaGaa95/layton3_nx",
       "discussion": "https://gbatemp.net/threads/professor-layton-lost-future-hd-switch-port.682462/",
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-10-21T08:36:47.210Z",
-      "changedAt": "2026-11-11T11:53:03.397Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "b55cdaddf6890a9c",
@@ -3470,18 +3698,18 @@
       "category": "Android 64bit",
       "system": "Android 64bit",
       "kind": "port",
-      "version": "1.0.3",
-      "updatedAt": "2026-11-03",
-      "dateLabel": "03/11/2026",
+      "version": "1.0.4",
+      "updatedAt": "2026-12-03",
+      "dateLabel": "03/12/2026",
       "url": "https://github.com/NaGaa95/layton2_nx",
       "discussion": "https://gbatemp.net/threads/professor-layton-pandoras-box-hd-switch-port.682460/",
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-10-21T08:36:47.210Z",
-      "changedAt": "2026-11-11T11:53:03.397Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "b377ee5efbae11dc",
@@ -3668,7 +3896,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-11-24T14:52:48.874Z",
       "changedAt": "2026-12-01T22:39:10.570Z"
@@ -3945,18 +4173,18 @@
       "category": "Android 64bit",
       "system": "Android 64bit",
       "kind": "port",
-      "version": "1.0.2",
-      "updatedAt": "2026-11-03",
-      "dateLabel": "03/11/2026",
+      "version": "1.0.3",
+      "updatedAt": "2026-12-03",
+      "dateLabel": "03/12/2026",
       "url": "https://github.com/NaGaa95/swordigo_nx",
       "discussion": "https://gbatemp.net/threads/ultimate-switch-port-thread.683071/#post-10883678",
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-10-21T08:36:47.210Z",
-      "changedAt": "2026-11-11T11:53:03.397Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "48a2c850f6f6d6ee",
@@ -3964,18 +4192,18 @@
       "category": "Android 64bit",
       "system": "Android 64bit",
       "kind": "port",
-      "version": "1.0.2",
-      "updatedAt": "2026-11-03",
-      "dateLabel": "03/11/2026",
+      "version": "1.0.3",
+      "updatedAt": "2026-12-03",
+      "dateLabel": "03/12/2026",
       "url": "https://github.com/NaGaa95/tf2_nx",
       "discussion": "https://gbatemp.net/threads/team-fortress-2-switch-port.682734/",
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-10-21T08:36:47.210Z",
-      "changedAt": "2026-11-11T11:53:03.397Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "6948766c7e8417f3",
@@ -4268,9 +4496,9 @@
       "category": "Arcade",
       "system": "Arcade",
       "kind": "port",
-      "version": "1.4.2",
-      "updatedAt": "2026-11-27",
-      "dateLabel": "27/11/2026",
+      "version": "1.4.4",
+      "updatedAt": "2026-12-04",
+      "dateLabel": "04/12/2026",
       "url": "https://github.com/cheviman/outrunners-port",
       "discussion": null,
       "firmware": "unknown",
@@ -4279,7 +4507,7 @@
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-11-09T12:53:03.366Z",
-      "changedAt": "2026-12-01T22:39:10.570Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "48a08018f5f6c1c8",
@@ -4352,7 +4580,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-11-09T12:53:03.366Z",
       "changedAt": "2026-12-01T22:39:10.570Z"
@@ -4363,9 +4591,9 @@
       "category": "Arcade",
       "system": "Arcade",
       "kind": "port",
-      "version": "1.0.4",
-      "updatedAt": "2026-11-23",
-      "dateLabel": "23/11/2026",
+      "version": "1.0.5",
+      "updatedAt": "2026-12-07",
+      "dateLabel": "07/12/2026",
       "url": "https://github.com/cheviman/simpsons-port",
       "discussion": null,
       "firmware": "unknown",
@@ -4374,7 +4602,7 @@
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-11-24T14:52:48.874Z",
-      "changedAt": "2026-12-01T22:39:10.570Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "66947fefa68c957b",
@@ -4751,7 +4979,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-11-20T09:53:51.698Z",
       "changedAt": "2026-12-01T22:39:10.570Z"
@@ -4800,18 +5028,37 @@
       "category": "Microsoft Xbox",
       "system": "Microsoft Xbox",
       "kind": "port",
-      "version": "0.5.6",
-      "updatedAt": "2026-11-21",
-      "dateLabel": "21/11/2026",
+      "version": "0.5.7",
+      "updatedAt": "2026-11-30",
+      "dateLabel": "30/11/2026",
       "url": "https://github.com/Eladerino/JetSetRadioFuture-Unleashed-NX",
       "discussion": null,
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-11-20T09:53:51.698Z",
-      "changedAt": "2026-11-24T14:52:48.874Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
+    },
+    {
+      "id": "9bb8261f0cde97d5",
+      "title": "Kung Fu Chaos",
+      "category": "Microsoft Xbox",
+      "system": "Microsoft Xbox",
+      "kind": "port",
+      "version": "0.6.3",
+      "updatedAt": "2026-12-10",
+      "dateLabel": "10/12/2026",
+      "url": "https://github.com/OutlastCode/Kung-Fu-Chaos-SwitchPort",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
     },
     {
       "id": "71557be2f648b7cd",
@@ -4839,17 +5086,17 @@
       "system": "Microsoft Xbox",
       "kind": "port",
       "version": "1.2.0",
-      "updatedAt": "2026-12-02",
-      "dateLabel": "02/12/2026",
+      "updatedAt": "2026-12-01",
+      "dateLabel": "01/12/2026",
       "url": "https://github.com/marmota94/manhunt1_nx",
       "discussion": null,
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-11-22T15:30:28.743Z",
-      "changedAt": "2026-12-04T05:13:45.834Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "148afe9bc604c4db",
@@ -4865,7 +5112,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-10-27T09:49:22.748Z",
       "changedAt": "2026-11-24T14:52:48.874Z"
@@ -4895,9 +5142,9 @@
       "category": "Microsoft Xbox",
       "system": "Microsoft Xbox",
       "kind": "port",
-      "version": "1.1.2",
-      "updatedAt": "2026-11-28",
-      "dateLabel": "28/11/2026",
+      "version": "1.2.5",
+      "updatedAt": "2026-12-01",
+      "dateLabel": "01/12/2026",
       "url": "https://github.com/sBananz/STREETV2-NX",
       "discussion": "https://gbatemp.net/threads/streetv2-nx-nba-street-v2-native-switch-port.686932/unread",
       "firmware": "unknown",
@@ -4906,6 +5153,25 @@
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
+      "changedAt": "2026-12-10T19:42:40.759Z"
+    },
+    {
+      "id": "7e4127c0aa58c779",
+      "title": "NBA Street: Vol 3",
+      "category": "Microsoft Xbox",
+      "system": "Microsoft Xbox",
+      "kind": "port",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-02",
+      "dateLabel": "02/12/2026",
+      "url": "https://github.com/sBananz/nbastreet3",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
       "changedAt": null
     },
     {
@@ -4979,9 +5245,47 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
+      "changedAt": null
+    },
+    {
+      "id": "286ca70db6458670",
+      "title": "Prince of Persia: Sands of Time",
+      "category": "Microsoft Xbox",
+      "system": "Microsoft Xbox",
+      "kind": "port",
+      "version": "1.1",
+      "updatedAt": "2026-12-09",
+      "dateLabel": "09/12/2026",
+      "url": "https://github.com/barelyagamer/rePOP-Switch",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
+    },
+    {
+      "id": "063e778c4ff77b07",
+      "title": "Psi-Ops: The Mindgate Conspiracy",
+      "category": "Microsoft Xbox",
+      "system": "Microsoft Xbox",
+      "kind": "port",
+      "version": "0.1.0",
+      "updatedAt": "2026-12-08",
+      "dateLabel": "08/12/2026",
+      "url": "https://github.com/ModSeS/Psi-Ops-Switch",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
       "changedAt": null
     },
     {
@@ -5047,18 +5351,18 @@
       "category": "Microsoft Xbox",
       "system": "Microsoft Xbox",
       "kind": "port",
-      "version": "0.4.1",
-      "updatedAt": "2026-11-13",
-      "dateLabel": "13/11/2026",
+      "version": "0.5.1",
+      "updatedAt": "2026-12-04",
+      "dateLabel": "04/12/2026",
       "url": "https://github.com/SantiBros/SpiderMan2-2004-NX",
       "discussion": null,
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-11-20T09:53:51.698Z",
-      "changedAt": null
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "d42d17b935e0f6e8",
@@ -5104,18 +5408,18 @@
       "category": "Microsoft Xbox",
       "system": "Microsoft Xbox",
       "kind": "port",
-      "version": "0.3.7",
-      "updatedAt": "2026-11-22",
-      "dateLabel": "22/11/2026",
+      "version": "0.4.1",
+      "updatedAt": "2026-12-07",
+      "dateLabel": "07/12/2026",
       "url": "https://github.com/itouchdennis/scpt-nx",
       "discussion": null,
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-11-22T15:30:28.743Z",
-      "changedAt": null
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "b45c596c5c49390a",
@@ -5142,9 +5446,9 @@
       "category": "Microsoft Xbox",
       "system": "Microsoft Xbox",
       "kind": "port",
-      "version": "1.2.0",
-      "updatedAt": "2026-11-28",
-      "dateLabel": "28/11/2026",
+      "version": "1.2.2",
+      "updatedAt": "2026-12-05",
+      "dateLabel": "05/12/2026",
       "url": "https://github.com/sBananz/SSX3NX",
       "discussion": "https://gbatemp.net/threads/ssx3-native-switch-port.686920",
       "firmware": "unknown",
@@ -5153,6 +5457,44 @@
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
+      "changedAt": "2026-12-10T19:42:40.759Z"
+    },
+    {
+      "id": "2d694fc04ad31789",
+      "title": "TimeSplitters 2",
+      "category": "Microsoft Xbox",
+      "system": "Microsoft Xbox",
+      "kind": "port",
+      "version": "build-08",
+      "updatedAt": "2026-12-08",
+      "dateLabel": "08/12/2026",
+      "url": "https://github.com/Zumoly/ts2-xbox-nx",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
+    },
+    {
+      "id": "d0cf38a6755c2f3e",
+      "title": "TimeSplitters: Future Perfect",
+      "category": "Microsoft Xbox",
+      "system": "Microsoft Xbox",
+      "kind": "port",
+      "version": "released",
+      "updatedAt": "2026-12-06",
+      "dateLabel": "06/12/2026",
+      "url": "https://github.com/Zumoly/tsfp-xbox-nx",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
       "changedAt": null
     },
     {
@@ -5188,7 +5530,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
       "changedAt": null
@@ -5245,7 +5587,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-11-24T14:52:48.874Z",
       "changedAt": "2026-12-01T22:39:10.570Z"
@@ -5302,7 +5644,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-11-03T11:56:15.580Z",
       "changedAt": "2026-12-01T22:39:10.570Z"
@@ -5340,7 +5682,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-11-03T11:56:15.580Z",
       "changedAt": "2026-12-01T22:39:10.570Z"
@@ -5359,7 +5701,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-10-22T09:25:20.592Z",
       "changedAt": "2026-12-01T22:39:10.570Z"
@@ -5397,7 +5739,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-11-20T09:53:51.698Z",
       "changedAt": "2026-12-01T22:39:10.570Z"
@@ -5416,7 +5758,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
       "changedAt": null
@@ -5435,7 +5777,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
       "changedAt": null
@@ -5473,10 +5815,29 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-11-22T15:30:28.743Z",
       "changedAt": "2026-12-01T22:39:10.570Z"
+    },
+    {
+      "id": "f4c24620abad7878",
+      "title": "Call of Duty: Modern Warfare 3",
+      "category": "Microsoft Xbox 360",
+      "system": "Microsoft Xbox 360",
+      "kind": "port",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-02",
+      "dateLabel": "02/12/2026",
+      "url": "https://github.com/BanhMi93P/mw3-nx",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
     },
     {
       "id": "2c437ccc982f9a91",
@@ -5541,18 +5902,18 @@
       "category": "Microsoft Xbox 360",
       "system": "Microsoft Xbox 360",
       "kind": "port",
-      "version": "0.2.0",
-      "updatedAt": "2026-11-02",
-      "dateLabel": "02/11/2026",
+      "version": "0.2.1",
+      "updatedAt": "2026-12-04",
+      "dateLabel": "04/12/2026",
       "url": "https://github.com/ipungsx/condemnedCOx360-Port-Switch",
       "discussion": null,
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-11-03T11:56:15.580Z",
-      "changedAt": null
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "13270c0624aedc82",
@@ -5560,18 +5921,18 @@
       "category": "Microsoft Xbox 360",
       "system": "Microsoft Xbox 360",
       "kind": "port",
-      "version": "0.2.1",
-      "updatedAt": "2026-11-07",
-      "dateLabel": "07/11/2026",
+      "version": "0.2.3",
+      "updatedAt": "2026-12-04",
+      "dateLabel": "04/12/2026",
       "url": "https://github.com/ipungsx/condemned2BSx360-Port-Switch",
       "discussion": null,
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-11-08T11:17:38.971Z",
-      "changedAt": null
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "474b7ccb79b6a9bf",
@@ -5612,8 +5973,8 @@
       "changedAt": "2026-11-11T11:53:03.397Z"
     },
     {
-      "id": "e2fa5f6ce074089a",
-      "title": "Dark Souls II: Scholar of the First Sin",
+      "id": "b2d0def33fa9a049",
+      "title": "Dark Souls II: Scholar of the First Sin (XDASCATX)",
       "category": "Microsoft Xbox 360",
       "system": "Microsoft Xbox 360",
       "kind": "port",
@@ -5627,8 +5988,27 @@
       "status": "listed",
       "markedRecent": false,
       "readiness": null,
-      "firstSeenAt": "2026-11-04T12:09:05.842Z",
-      "changedAt": "2026-11-11T11:53:03.397Z"
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
+    },
+    {
+      "id": "12078c017d99ac07",
+      "title": "Dark Souls II: Scholar of the First Sin (liartes)",
+      "category": "Microsoft Xbox 360",
+      "system": "Microsoft Xbox 360",
+      "kind": "port",
+      "version": "0.0.6",
+      "updatedAt": "2026-12-07",
+      "dateLabel": "07/12/2026",
+      "url": "https://github.com/liartes/ds2-nx/",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
     },
     {
       "id": "f25cfdcc838798a8",
@@ -5636,9 +6016,9 @@
       "category": "Microsoft Xbox 360",
       "system": "Microsoft Xbox 360",
       "kind": "port",
-      "version": "1.0.2",
-      "updatedAt": "2026-11-25",
-      "dateLabel": "25/11/2026",
+      "version": "1.0.3",
+      "updatedAt": "2026-12-02",
+      "dateLabel": "02/12/2026",
       "url": "https://github.com/BanhMi93P/deadpool-nx",
       "discussion": "https://gbatemp.net/threads/deadpool-2013-native-nintendo-switch-port.686679/",
       "firmware": "unknown",
@@ -5647,7 +6027,7 @@
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-11-20T09:53:51.698Z",
-      "changedAt": "2026-12-01T22:39:10.570Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "42efedcfa3a5ba36",
@@ -5712,9 +6092,9 @@
       "category": "Microsoft Xbox 360",
       "system": "Microsoft Xbox 360",
       "kind": "port",
-      "version": "1.0.0",
-      "updatedAt": "2026-11-25",
-      "dateLabel": "25/11/2026",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-01",
+      "dateLabel": "01/12/2026",
       "url": "https://github.com/BanhMi93P/dmc_devil-nx",
       "discussion": "https://gbatemp.net/threads/dmc-devil-may-cry-2013-native-nintendo-switch-port.686910/unread",
       "firmware": "unknown",
@@ -5723,7 +6103,7 @@
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
-      "changedAt": null
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "802a0b7c3f1bbc78",
@@ -5751,17 +6131,17 @@
       "system": "Microsoft Xbox 360",
       "kind": "port",
       "version": "released",
-      "updatedAt": "2026-11-21",
-      "dateLabel": "21/11/2026",
+      "updatedAt": "2026-12-04",
+      "dateLabel": "04/12/2026",
       "url": "https://github.com/VibePorter/Dunwall",
       "discussion": null,
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-11-20T09:53:51.698Z",
-      "changedAt": "2026-11-24T14:52:48.874Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "44af616322af7f1e",
@@ -5815,10 +6195,29 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-11-20T09:53:51.698Z",
       "changedAt": "2026-12-01T22:39:10.570Z"
+    },
+    {
+      "id": "3b83077e3031945a",
+      "title": "Dungeon Defenders",
+      "category": "Microsoft Xbox 360",
+      "system": "Microsoft Xbox 360",
+      "kind": "port",
+      "version": "0.1.0",
+      "updatedAt": "2026-12-03",
+      "dateLabel": "03/12/2026",
+      "url": "https://github.com/Zumoly/dungeon-defenders-nx",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
     },
     {
       "id": "0c640afea8938f52",
@@ -5840,23 +6239,61 @@
       "changedAt": null
     },
     {
+      "id": "2253fb50ccd727ff",
+      "title": "Fallout 3 (YottaImoto)",
+      "category": "Microsoft Xbox 360",
+      "system": "Microsoft Xbox 360",
+      "kind": "port",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-07",
+      "dateLabel": "07/12/2026",
+      "url": "https://github.com/YottaImoto/F3NX",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
+    },
+    {
+      "id": "298f62fd1ed422cd",
+      "title": "Fallout: New Vegas",
+      "category": "Microsoft Xbox 360",
+      "system": "Microsoft Xbox 360",
+      "kind": "port",
+      "version": "1.0",
+      "updatedAt": "2026-12-03",
+      "dateLabel": "03/12/2026",
+      "url": "https://github.com/CypherNoodle/FNV-NX",
+      "discussion": "https://gbatemp.net/threads/fallout-new-vegas-360-ver-switch-port.687243/",
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
+    },
+    {
       "id": "d440c6d23d77accc",
       "title": "FarCry 3",
       "category": "Microsoft Xbox 360",
       "system": "Microsoft Xbox 360",
       "kind": "port",
-      "version": "v1.0.0",
-      "updatedAt": "2026-11-22",
-      "dateLabel": "22/11/2026",
+      "version": "v1.5",
+      "updatedAt": "2026-12-08",
+      "dateLabel": "08/12/2026",
       "url": "https://github.com/plv890/F-Cry3-NX",
       "discussion": null,
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
-      "changedAt": null
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "dab77650ccb6ed3f",
@@ -5891,7 +6328,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-10-27T09:49:22.748Z",
       "changedAt": "2026-12-01T22:39:10.570Z"
@@ -5910,7 +6347,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-10-27T09:49:22.748Z",
       "changedAt": "2026-12-01T22:39:10.570Z"
@@ -5935,8 +6372,27 @@
       "changedAt": "2026-11-24T14:52:48.874Z"
     },
     {
-      "id": "a4934cee46107ef4",
-      "title": "Final Fantasy XIII-2",
+      "id": "8d6414315ce860c2",
+      "title": "FIFA Street",
+      "category": "Microsoft Xbox 360",
+      "system": "Microsoft Xbox 360",
+      "kind": "port",
+      "version": "0.91.0",
+      "updatedAt": "2026-12-07",
+      "dateLabel": "07/12/2026",
+      "url": "https://github.com/JohnJames29/Street12-NX",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": false,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
+    },
+    {
+      "id": "e477c2a275da8bbf",
+      "title": "Final Fantasy XIII-2 (BlackDes1)",
       "category": "Microsoft Xbox 360",
       "system": "Microsoft Xbox 360",
       "kind": "port",
@@ -5950,8 +6406,27 @@
       "status": "listed",
       "markedRecent": false,
       "readiness": null,
-      "firstSeenAt": "2026-11-20T09:53:51.698Z",
-      "changedAt": "2026-11-24T14:52:48.874Z"
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
+    },
+    {
+      "id": "6c439c98e194da1b",
+      "title": "Final Fantasy XIII-2 (recomp-nx)",
+      "category": "Microsoft Xbox 360",
+      "system": "Microsoft Xbox 360",
+      "kind": "port",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-05",
+      "dateLabel": "05/12/2026",
+      "url": "https://github.com/recomp-nx/fnxf_xiii-2",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
     },
     {
       "id": "101c9b52a79829ed",
@@ -5959,9 +6434,9 @@
       "category": "Microsoft Xbox 360",
       "system": "Microsoft Xbox 360",
       "kind": "port",
-      "version": "1.0.0",
-      "updatedAt": "2026-11-28",
-      "dateLabel": "28/11/2026",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-02",
+      "dateLabel": "02/12/2026",
       "url": "https://github.com/StevensND/Gears-NX",
       "discussion": "https://gbatemp.net/threads/release-gears-nx-gears-of-war-1-xbox-360-recomp-to-nintendo-switch.687065/",
       "firmware": "unknown",
@@ -5970,7 +6445,7 @@
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
-      "changedAt": null
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "8715efd02791bfcc",
@@ -5997,18 +6472,18 @@
       "category": "Microsoft Xbox 360",
       "system": "Microsoft Xbox 360",
       "kind": "port",
-      "version": "v35",
-      "updatedAt": "2026-10-23",
-      "dateLabel": "23/10/2026",
+      "version": "v158",
+      "updatedAt": "2026-11-08",
+      "dateLabel": "08/11/2026",
       "url": "https://github.com/kabba536/Grand-Theft-Auto-IV-Native-Port-Nintendo-Switch",
       "discussion": "https://gbatemp.net/threads/ultimate-switch-port-thread.683071/post-10939691",
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-11-03T11:56:15.580Z",
-      "changedAt": null
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "7aed869f6dd83336",
@@ -6024,7 +6499,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-10-31T10:23:46.372Z",
       "changedAt": "2026-12-01T22:39:10.570Z"
@@ -6138,10 +6613,29 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
       "changedAt": null
+    },
+    {
+      "id": "a0012e3234063fc8",
+      "title": "Import Tuner Challenge",
+      "category": "Microsoft Xbox 360",
+      "system": "Microsoft Xbox 360",
+      "kind": "port",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-08",
+      "dateLabel": "08/12/2026",
+      "url": "https://github.com/EN07Z/itc-nx",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-01T22:39:10.570Z",
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "c2a71f09182dee6d",
@@ -6149,7 +6643,7 @@
       "category": "Microsoft Xbox 360",
       "system": "Microsoft Xbox 360",
       "kind": "port",
-      "version": "p030",
+      "version": "p033",
       "updatedAt": "2026-12-01",
       "dateLabel": "01/12/2026",
       "url": "https://github.com/Vasin228/jc2nx",
@@ -6160,26 +6654,7 @@
       "markedRecent": true,
       "readiness": "unplayable",
       "firstSeenAt": "2026-12-04T05:13:45.834Z",
-      "changedAt": null
-    },
-    {
-      "id": "a0012e3234063fc8",
-      "title": "Import Tuner Challenge",
-      "category": "Microsoft Xbox 360",
-      "system": "Microsoft Xbox 360",
-      "kind": "port",
-      "version": "v0.5.0",
-      "updatedAt": "2026-11-29",
-      "dateLabel": "29/11/2026",
-      "url": "https://github.com/EN07Z/itc-nx",
-      "discussion": null,
-      "firmware": "unknown",
-      "firmwareUrl": null,
-      "status": "listed",
-      "markedRecent": true,
-      "readiness": null,
-      "firstSeenAt": "2026-12-01T22:39:10.570Z",
-      "changedAt": null
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "126029bd307c94eb",
@@ -6199,6 +6674,25 @@
       "readiness": null,
       "firstSeenAt": "2026-11-05T12:22:06.603Z",
       "changedAt": "2026-11-11T11:53:03.397Z"
+    },
+    {
+      "id": "05097b6b0a9e91d7",
+      "title": "Kane & Lynch: Dead Men",
+      "category": "Microsoft Xbox 360",
+      "system": "Microsoft Xbox 360",
+      "kind": "port",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-08",
+      "dateLabel": "08/12/2026",
+      "url": "https://github.com/iqbalriz/kanelynch-nx",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
     },
     {
       "id": "66e9e045c1398e37",
@@ -6301,9 +6795,9 @@
       "category": "Microsoft Xbox 360",
       "system": "Microsoft Xbox 360",
       "kind": "port",
-      "version": "pre-release",
-      "updatedAt": "2026-11-30",
-      "dateLabel": "30/11/2026",
+      "version": "0.3",
+      "updatedAt": "2026-12-08",
+      "dateLabel": "08/12/2026",
       "url": "https://github.com/ramonDias07/LP3-nx",
       "discussion": "https://gbatemp.net/threads/wip-lost-planet-3-for-nintendo-switch-lp3-nx.686895/#post-10956669",
       "firmware": "unknown",
@@ -6312,6 +6806,120 @@
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
+      "changedAt": "2026-12-10T19:42:40.759Z"
+    },
+    {
+      "id": "9aa185dfa75b1fc8",
+      "title": "Madagascar: Escape 2 Africa",
+      "category": "Microsoft Xbox 360",
+      "system": "Microsoft Xbox 360",
+      "kind": "port",
+      "version": "1.0.2",
+      "updatedAt": "2026-12-04",
+      "dateLabel": "04/12/2026",
+      "url": "https://github.com/JohnJames29/ME2A-NX",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
+    },
+    {
+      "id": "78c62b2cd85efe2b",
+      "title": "Magic: The Gathering - Duels of the Planeswalkers 2009",
+      "category": "Microsoft Xbox 360",
+      "system": "Microsoft Xbox 360",
+      "kind": "port",
+      "version": "1.1.0",
+      "updatedAt": "2026-12-09",
+      "dateLabel": "09/12/2026",
+      "url": "https://github.com/IgnacioLeivaP/m09-nx",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
+    },
+    {
+      "id": "59eef162f2ea9a95",
+      "title": "Magic: The Gathering - Duels of the Planeswalkers 2012",
+      "category": "Microsoft Xbox 360",
+      "system": "Microsoft Xbox 360",
+      "kind": "port",
+      "version": "1.1.1",
+      "updatedAt": "2026-12-06",
+      "dateLabel": "06/12/2026",
+      "url": "https://github.com/IgnacioLeivaP/m12-nx",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
+    },
+    {
+      "id": "3bbb20c0ab6ead9c",
+      "title": "Magic: The Gathering - Duels of the Planeswalkers 2013",
+      "category": "Microsoft Xbox 360",
+      "system": "Microsoft Xbox 360",
+      "kind": "port",
+      "version": "1.1.1",
+      "updatedAt": "2026-12-06",
+      "dateLabel": "06/12/2026",
+      "url": "https://github.com/IgnacioLeivaP/m13-nx",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
+    },
+    {
+      "id": "060f308541557530",
+      "title": "Magic: The Gathering - Duels of the Planeswalkers 2014",
+      "category": "Microsoft Xbox 360",
+      "system": "Microsoft Xbox 360",
+      "kind": "port",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-06",
+      "dateLabel": "06/12/2026",
+      "url": "https://github.com/IgnacioLeivaP/m14-nx",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
+    },
+    {
+      "id": "9485b3c16c5f0a40",
+      "title": "Magic: The Gathering - Duels of the Planeswalkers 2015",
+      "category": "Microsoft Xbox 360",
+      "system": "Microsoft Xbox 360",
+      "kind": "port",
+      "version": "1.1.1",
+      "updatedAt": "2026-12-06",
+      "dateLabel": "06/12/2026",
+      "url": "https://github.com/IgnacioLeivaP/m15-nx",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
       "changedAt": null
     },
     {
@@ -6340,17 +6948,17 @@
       "system": "Microsoft Xbox 360",
       "kind": "port",
       "version": "pre-release",
-      "updatedAt": "2026-11-21",
-      "dateLabel": "21/11/2026",
+      "updatedAt": "2026-12-04",
+      "dateLabel": "04/12/2026",
       "url": "https://github.com/VibePorter/Lazarus",
       "discussion": "https://gbatemp.net/threads/mass-effect-2-2010-xbox-360-nintendo-switch-native-port.686606/",
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-11-05T12:22:06.603Z",
-      "changedAt": "2026-11-24T14:52:48.874Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "bf6ceff930326447",
@@ -6359,17 +6967,17 @@
       "system": "Microsoft Xbox 360",
       "kind": "port",
       "version": "released",
-      "updatedAt": "2026-11-06",
-      "dateLabel": "06/11/2026",
+      "updatedAt": "2026-12-06",
+      "dateLabel": "06/12/2026",
       "url": "https://github.com/VasilkovND/mp3-nx",
       "discussion": null,
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-10-30T10:52:16.000Z",
-      "changedAt": "2026-11-11T11:53:03.397Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "32ed895d5ae261d2",
@@ -6404,7 +7012,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
       "changedAt": null
@@ -6529,9 +7137,9 @@
       "category": "Microsoft Xbox 360",
       "system": "Microsoft Xbox 360",
       "kind": "port",
-      "version": "1.0.0",
-      "updatedAt": "2026-11-27",
-      "dateLabel": "27/11/2026",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-04",
+      "dateLabel": "04/12/2026",
       "url": "https://github.com/Kaays/nfscarbon-nx",
       "discussion": null,
       "firmware": "unknown",
@@ -6540,7 +7148,7 @@
       "markedRecent": true,
       "readiness": "completable",
       "firstSeenAt": "2026-11-20T09:53:51.698Z",
-      "changedAt": "2026-12-01T22:39:10.570Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "adbc45c1bfff1924",
@@ -6581,14 +7189,33 @@
       "changedAt": "2026-11-02T12:25:35.122Z"
     },
     {
+      "id": "58cb8a32a3b9a258",
+      "title": "Need for Speed: ProStreet (Wivi2013)",
+      "category": "Microsoft Xbox 360",
+      "system": "Microsoft Xbox 360",
+      "kind": "port",
+      "version": "0.10.6 Beta",
+      "updatedAt": "2026-12-08",
+      "dateLabel": "08/12/2026",
+      "url": "https://github.com/Wivi2013/prostreet-nx",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
+    },
+    {
       "id": "096635f4a3baf15a",
       "title": "NieR Gestalt",
       "category": "Microsoft Xbox 360",
       "system": "Microsoft Xbox 360",
       "kind": "port",
-      "version": "released",
-      "updatedAt": "2026-11-29",
-      "dateLabel": "29/11/2026",
+      "version": "1.0.3",
+      "updatedAt": "2026-12-09",
+      "dateLabel": "09/12/2026",
       "url": "https://github.com/LoLrD/nier-nx",
       "discussion": "https://gbatemp.net/threads/nier-gestalt-xbox-360-native-port-for-switch.686902/",
       "firmware": "unknown",
@@ -6597,7 +7224,7 @@
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
-      "changedAt": null
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "0ecd9010107cdb48",
@@ -6613,7 +7240,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-11-02T12:25:35.122Z",
       "changedAt": "2026-11-24T14:52:48.874Z"
@@ -6651,7 +7278,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-11-04T12:09:05.842Z",
       "changedAt": "2026-12-01T22:39:10.570Z"
@@ -6670,7 +7297,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-10-22T09:25:20.592Z",
       "changedAt": "2026-12-01T22:39:10.570Z"
@@ -6693,6 +7320,44 @@
       "readiness": null,
       "firstSeenAt": "2026-10-21T08:36:47.210Z",
       "changedAt": "2026-11-02T12:25:35.122Z"
+    },
+    {
+      "id": "8f03ab24c168470b",
+      "title": "Project Gotham Racing 3",
+      "category": "Microsoft Xbox 360",
+      "system": "Microsoft Xbox 360",
+      "kind": "port",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-03",
+      "dateLabel": "03/12/2026",
+      "url": "https://github.com/ChanseyIsTheBest/pgr3-nx",
+      "discussion": "https://gbatemp.net/threads/project-gotham-racing-3-switch-port.687205/",
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
+    },
+    {
+      "id": "47eaeefb7d57addb",
+      "title": "Prototype",
+      "category": "Microsoft Xbox 360",
+      "system": "Microsoft Xbox 360",
+      "kind": "port",
+      "version": "1.2.0",
+      "updatedAt": "2026-12-10",
+      "dateLabel": "10/12/2026",
+      "url": "https://github.com/lemasterxar5/blacklight_reswitch",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
     },
     {
       "id": "41c7d05a29d68961",
@@ -6719,9 +7384,9 @@
       "category": "Microsoft Xbox 360",
       "system": "Microsoft Xbox 360",
       "kind": "port",
-      "version": "1.0.2.1",
-      "updatedAt": "2026-11-23",
-      "dateLabel": "23/11/2026",
+      "version": "1.0.3.1",
+      "updatedAt": "2026-12-02",
+      "dateLabel": "02/12/2026",
       "url": "https://github.com/ChanseyIsTheBest/rr6-nx",
       "discussion": null,
       "firmware": "unknown",
@@ -6730,7 +7395,7 @@
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-11-10T12:39:49.301Z",
-      "changedAt": "2026-11-24T14:52:48.874Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "c2d69b5bdae274cc",
@@ -6746,7 +7411,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
       "changedAt": null
@@ -6937,9 +7602,9 @@
       "firmwareUrl": null,
       "status": "listed",
       "markedRecent": false,
-      "readiness": null,
+      "readiness": "feature-complete",
       "firstSeenAt": "2026-10-21T08:36:47.210Z",
-      "changedAt": "2026-11-03T11:56:15.580Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "c8727d0ca584320d",
@@ -6947,9 +7612,9 @@
       "category": "Microsoft Xbox 360",
       "system": "Microsoft Xbox 360",
       "kind": "port",
-      "version": "1.0.3",
-      "updatedAt": null,
-      "dateLabel": "11/28/2026",
+      "version": "1.0.6",
+      "updatedAt": "2026-12-02",
+      "dateLabel": "02/12/2026",
       "url": "https://github.com/BanhMi93P/sleeping-dogs-nx",
       "discussion": null,
       "firmware": "unknown",
@@ -6958,7 +7623,7 @@
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
-      "changedAt": null
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "71d919da6b20a3b0",
@@ -6974,7 +7639,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-10-21T08:36:47.210Z",
       "changedAt": "2026-12-01T22:39:10.570Z"
@@ -6993,7 +7658,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-11-24T14:52:48.874Z",
       "changedAt": "2026-12-01T22:39:10.570Z"
@@ -7004,9 +7669,9 @@
       "category": "Microsoft Xbox 360",
       "system": "Microsoft Xbox 360",
       "kind": "port",
-      "version": "1.0.0",
-      "updatedAt": "2026-11-28",
-      "dateLabel": "28/11/2026",
+      "version": "1.0.2",
+      "updatedAt": "2026-12-02",
+      "dateLabel": "02/12/2026",
       "url": "https://github.com/ChanseyIsTheBest/ssasr-nx",
       "discussion": "https://gbatemp.net/threads/sonic-sega-all-stars-racing-xbox-360-ver-switch-port.686999/",
       "firmware": "unknown",
@@ -7015,7 +7680,7 @@
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
-      "changedAt": null
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "191fd10407644c38",
@@ -7145,7 +7810,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
       "changedAt": null
@@ -7156,18 +7821,18 @@
       "category": "Microsoft Xbox 360",
       "system": "Microsoft Xbox 360",
       "kind": "port",
-      "version": "released",
-      "updatedAt": "2026-11-25",
-      "dateLabel": "25/11/2026",
+      "version": "p-310",
+      "updatedAt": "2026-12-07",
+      "dateLabel": "07/12/2026",
       "url": "https://github.com/Vasin228/timeshift-nx",
       "discussion": null,
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
       "markedRecent": false,
-      "readiness": "completable",
+      "readiness": "feature-complete",
       "firstSeenAt": "2026-11-20T09:53:51.698Z",
-      "changedAt": "2026-12-01T22:39:10.570Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "42d63f0b9dd24f82",
@@ -7213,18 +7878,18 @@
       "category": "Microsoft Xbox 360",
       "system": "Microsoft Xbox 360",
       "kind": "port",
-      "version": "1.2.0",
-      "updatedAt": "2026-11-18",
-      "dateLabel": "18/11/2026",
+      "version": "1.2.1",
+      "updatedAt": "2026-12-08",
+      "dateLabel": "08/12/2026",
       "url": "https://github.com/GreenSwampDweller/torchlight-rekindled",
       "discussion": "https://gbatemp.net/threads/torchlight-rekindled-port-of-torchlight-2009-on-switch-android.685627/",
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-11-20T09:53:51.698Z",
-      "changedAt": "2026-11-24T14:52:48.874Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "2f0216c4ce7e55f4",
@@ -7240,7 +7905,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
       "changedAt": null
@@ -7271,8 +7936,8 @@
       "system": "Microsoft Xbox 360",
       "kind": "port",
       "version": "pre-release",
-      "updatedAt": "2026-12-03",
-      "dateLabel": "03/12/2026",
+      "updatedAt": "2026-12-08",
+      "dateLabel": "08/12/2026",
       "url": "https://github.com/itsv1eds/watchdogs-nx",
       "discussion": null,
       "firmware": "unknown",
@@ -7281,7 +7946,7 @@
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-12-04T05:13:45.834Z",
-      "changedAt": null
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "a3e3a0abc07c08a9",
@@ -7303,14 +7968,33 @@
       "changedAt": "2026-11-24T14:52:48.874Z"
     },
     {
+      "id": "9493bdde9896105c",
+      "title": "WWE 2K14",
+      "category": "Microsoft Xbox 360",
+      "system": "Microsoft Xbox 360",
+      "kind": "port",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-02",
+      "dateLabel": "02/12/2026",
+      "url": "https://github.com/FOTLabs/wwe2k14-nx",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
+    },
+    {
       "id": "9063b5770b0cc76c",
       "title": "X-Men Origins: Wolverine - Uncaged Edition",
       "category": "Microsoft Xbox 360",
       "system": "Microsoft Xbox 360",
       "kind": "port",
-      "version": "0.1.34s",
-      "updatedAt": "2026-11-28",
-      "dateLabel": "28/11/2026",
+      "version": "1.0",
+      "updatedAt": "2026-12-01",
+      "dateLabel": "01/12/2026",
       "url": "https://github.com/ramonDias07/XMOW-nx",
       "discussion": "https://gbatemp.net/threads/release-x-men-origins-wolverine-for-nintendo-switch-xmow-nx.686816/",
       "firmware": "unknown",
@@ -7319,7 +8003,7 @@
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-11-24T14:52:48.874Z",
-      "changedAt": "2026-12-01T22:39:10.570Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "83658013b37eff22",
@@ -7335,7 +8019,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-10-29T10:54:02.946Z",
       "changedAt": "2026-12-01T22:39:10.570Z"
@@ -7354,7 +8038,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-10-29T10:54:02.946Z",
       "changedAt": "2026-12-01T22:39:10.570Z"
@@ -7377,6 +8061,63 @@
       "readiness": null,
       "firstSeenAt": "2026-11-05T12:22:06.603Z",
       "changedAt": "2026-11-20T09:53:51.698Z"
+    },
+    {
+      "id": "917f50f3062ebc74",
+      "title": "Sonic the Hedgehog: Pocket Adventure",
+      "category": "Neo Geo Pocket Color",
+      "system": "Neo Geo Pocket Color",
+      "kind": "port",
+      "version": "0.1.1",
+      "updatedAt": "2026-12-04",
+      "dateLabel": "04/12/2026",
+      "url": "https://github.com/boraeskicioglu/sonic-pocket-redux-nx",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
+    },
+    {
+      "id": "48e28931554d085d",
+      "title": "The Legend of Zelda:Phantom Hourglass",
+      "category": "Nintendo DS",
+      "system": "Nintendo DS",
+      "kind": "port",
+      "version": "0.2.0",
+      "updatedAt": "2026-12-07",
+      "dateLabel": "07/12/2026",
+      "url": "https://github.com/Eladerino/phantom-tracks-nx",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
+    },
+    {
+      "id": "592db217af42b2c4",
+      "title": "Mario Kart DS",
+      "category": "Nintendo DS",
+      "system": "Nintendo DS",
+      "kind": "port",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-10",
+      "dateLabel": "10/12/2026",
+      "url": "https://github.com/xflipperkast/MKDS_RE_NX",
+      "discussion": "https://gbatemp.net/threads/mario-kart-ds-switch-port.687405/",
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
     },
     {
       "id": "2c387d2e421c4881",
@@ -7411,7 +8152,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
       "changedAt": null
@@ -7422,9 +8163,9 @@
       "category": "Nintendo 3DS",
       "system": "Nintendo 3DS",
       "kind": "port",
-      "version": "v0.1.2",
-      "updatedAt": "2026-11-25",
-      "dateLabel": "25/11/2026",
+      "version": "v0.3.9",
+      "updatedAt": "2026-12-07",
+      "dateLabel": "07/12/2026",
       "url": "https://github.com/Angle-Brackets/UprisingNX",
       "discussion": null,
       "firmware": "unknown",
@@ -7433,7 +8174,7 @@
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
-      "changedAt": null
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "00607178d8736da0",
@@ -7441,18 +8182,18 @@
       "category": "Nintendo 3DS",
       "system": "Nintendo 3DS",
       "kind": "port",
-      "version": "0.2.7",
-      "updatedAt": "2026-11-16",
-      "dateLabel": "16/11/2026",
+      "version": "0.3.1",
+      "updatedAt": "2026-12-08",
+      "dateLabel": "08/12/2026",
       "url": "https://github.com/JohnUzoka/TriAevum-Switch",
       "discussion": null,
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-11-20T09:53:51.698Z",
-      "changedAt": null
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "a10451e408e890b3",
@@ -7472,6 +8213,25 @@
       "readiness": null,
       "firstSeenAt": "2026-11-10T12:39:49.301Z",
       "changedAt": "2026-11-20T09:53:51.698Z"
+    },
+    {
+      "id": "faec2ece6209b864",
+      "title": "Super Mario 3D Land",
+      "category": "Nintendo 3DS",
+      "system": "Nintendo 3DS",
+      "kind": "port",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-08",
+      "dateLabel": "08/12/2026",
+      "url": "https://github.com/Thorhax/sm3dl-nx",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
     },
     {
       "id": "9ff0ec737a3b53ca",
@@ -7607,23 +8367,23 @@
       "changedAt": "2026-11-02T12:25:35.122Z"
     },
     {
-      "id": "b2bb9029dbefd303",
-      "title": "GoldenEye 007",
+      "id": "50d831de9b29d8d0",
+      "title": "Jet Force Gemini",
       "category": "Nintendo 64",
       "system": "Nintendo 64",
       "kind": "port",
-      "version": "0.4.0",
-      "updatedAt": "2026-11-21",
-      "dateLabel": "21/11/2026",
-      "url": "https://github.com/christphe/project-dam-nx",
+      "version": "1.0.0-alpha.1",
+      "updatedAt": "2026-12-08",
+      "dateLabel": "08/12/2026",
+      "url": "https://github.com/guiwege/jetforcegemini-nx",
       "discussion": null,
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
-      "firstSeenAt": "2026-11-20T09:53:51.698Z",
-      "changedAt": "2026-11-24T14:52:48.874Z"
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
     },
     {
       "id": "7010a3ea19879eb5",
@@ -7650,18 +8410,18 @@
       "category": "Nintendo 64",
       "system": "Nintendo 64",
       "kind": "port",
-      "version": "5.0.1 v3",
-      "updatedAt": "2026-09-03",
-      "dateLabel": "03/09/2026",
+      "version": "5.0.1 v6",
+      "updatedAt": "2026-12-02",
+      "dateLabel": "02/12/2026",
       "url": "https://github.com/reflex909/2ship2harkinian-Switch",
       "discussion": "https://gbatemp.net/threads/2ship2harkinian-switch-port-gyro-and-rumble-support.683491/",
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-11-20T09:53:51.698Z",
-      "changedAt": null
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "f05d562de664bcb1",
@@ -7669,18 +8429,18 @@
       "category": "Nintendo 64",
       "system": "Nintendo 64",
       "kind": "port",
-      "version": "9.3.1-nx3",
-      "updatedAt": "2026-11-15",
-      "dateLabel": "15/11/2026",
+      "version": "9.3.2-nx1",
+      "updatedAt": "2026-12-07",
+      "dateLabel": "07/12/2026",
       "url": "https://github.com/timschneeb/Shipwright-Switch/",
       "discussion": "https://gbatemp.net/threads/ocarina-of-time-switch-port-ship-of-harkinian.630367/",
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-11-20T09:53:51.698Z",
-      "changedAt": null
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "c81ddb3fd7230adb",
@@ -7726,9 +8486,9 @@
       "category": "Nintendo 64",
       "system": "Nintendo 64",
       "kind": "port",
-      "version": "1.1.1-alpha.1",
-      "updatedAt": "2026-11-29",
-      "dateLabel": "29/11/2026",
+      "version": "1.3.1-alpha.1",
+      "updatedAt": "2026-12-05",
+      "dateLabel": "05/12/2026",
       "url": "https://github.com/guiwege/goemon64recomp-nx",
       "discussion": null,
       "firmware": "unknown",
@@ -7737,7 +8497,7 @@
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-11-24T14:52:48.874Z",
-      "changedAt": "2026-12-01T22:39:10.570Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "d9092a03867a6a92",
@@ -7810,7 +8570,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
       "changedAt": null
@@ -7829,7 +8589,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-11-10T12:39:49.301Z",
       "changedAt": "2026-12-01T22:39:10.570Z"
@@ -7892,8 +8652,27 @@
       "changedAt": "2026-11-24T14:52:48.874Z"
     },
     {
-      "id": "13e50548d68ac5e5",
-      "title": "Super Mario 64",
+      "id": "f4faf0a3eced4042",
+      "title": "Super Mario 64 (Ghostship-deko3d)",
+      "category": "Nintendo 64",
+      "system": "Nintendo 64",
+      "kind": "port",
+      "version": "3.0.0-r1",
+      "updatedAt": "2026-12-06",
+      "dateLabel": "06/12/2026",
+      "url": "https://github.com/Parm-1/ghostship-deko3d",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
+    },
+    {
+      "id": "dda141f70ea0a837",
+      "title": "Super Mario 64 (HarbourMasters)",
       "category": "Nintendo 64",
       "system": "Nintendo 64",
       "kind": "port",
@@ -7907,8 +8686,8 @@
       "status": "listed",
       "markedRecent": false,
       "readiness": null,
-      "firstSeenAt": "2026-10-21T08:36:47.210Z",
-      "changedAt": "2026-11-02T12:25:35.122Z"
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
     },
     {
       "id": "d97f7380f59825d9",
@@ -7992,18 +8771,18 @@
       "category": "Nintendo Gameboy",
       "system": "Nintendo Gameboy",
       "kind": "port",
-      "version": "0.4.8",
-      "updatedAt": "2026-11-16",
-      "dateLabel": "16/11/2026",
+      "version": "0.4.10",
+      "updatedAt": "2026-12-07",
+      "dateLabel": "07/12/2026",
       "url": "https://github.com/bryanthaboi/gen1recomp",
       "discussion": null,
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
-      "changedAt": null
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "bae94df452440532",
@@ -8011,9 +8790,9 @@
       "category": "Nintendo Gameboy",
       "system": "Nintendo Gameboy",
       "kind": "port",
-      "version": "0.8.62",
-      "updatedAt": "2026-11-29",
-      "dateLabel": "29/11/2026",
+      "version": "0.8.63",
+      "updatedAt": "2026-12-08",
+      "dateLabel": "08/12/2026",
       "url": "https://github.com/UNDERdecoded/Gen2Recomped",
       "discussion": null,
       "firmware": "unknown",
@@ -8022,7 +8801,7 @@
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
-      "changedAt": null
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "450ff05c45257141",
@@ -8038,7 +8817,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
       "changedAt": null
@@ -8076,7 +8855,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-11-20T09:53:51.698Z",
       "changedAt": "2026-12-01T22:39:10.570Z"
@@ -8095,7 +8874,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-11-20T09:53:51.698Z",
       "changedAt": "2026-12-01T22:39:10.570Z"
@@ -8106,18 +8885,18 @@
       "category": "Nintendo Gameboy Advance",
       "system": "Nintendo Gameboy Advance",
       "kind": "port",
-      "version": "0.2.0",
-      "updatedAt": "2026-11-18",
-      "dateLabel": "18/11/2026",
+      "version": "0.3.0",
+      "updatedAt": "2026-12-06",
+      "dateLabel": "06/12/2026",
       "url": "https://github.com/Niecks90/medabots-nx",
       "discussion": "https://gbatemp.net/threads/ultimate-switch-port-thread.683071/post-10950792",
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-11-20T09:53:51.698Z",
-      "changedAt": null
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "dae16e10ad310c24",
@@ -8152,7 +8931,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
       "changedAt": null
@@ -8163,9 +8942,9 @@
       "category": "Nintendo Gameboy Advance",
       "system": "Nintendo Gameboy Advance",
       "kind": "port",
-      "version": "1.8",
-      "updatedAt": "2026-11-16",
-      "dateLabel": "16/11/2026",
+      "version": "1.9",
+      "updatedAt": "2026-12-08",
+      "dateLabel": "08/12/2026",
       "url": "https://github.com/mamesj/fulldex",
       "discussion": null,
       "firmware": "unknown",
@@ -8174,7 +8953,7 @@
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
-      "changedAt": null
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "bbfe2fd42384c1dc",
@@ -8228,7 +9007,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
       "changedAt": null
@@ -8315,18 +9094,18 @@
       "category": "Nintendo GameCube",
       "system": "Nintendo GameCube",
       "kind": "port",
-      "version": "1.0.1",
-      "updatedAt": "2026-10-29",
-      "dateLabel": "29/10/2026",
+      "version": "1.0.2",
+      "updatedAt": "2026-12-03",
+      "dateLabel": "03/12/2026",
       "url": "https://github.com/digdat0/ACGC-Switch-Port",
       "discussion": "https://gbatemp.net/threads/animal-crossing-gcnx-switch-port.685302/",
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-10-21T08:36:47.210Z",
-      "changedAt": "2026-11-03T11:56:15.580Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "19e25b5e74dc87dd",
@@ -8335,8 +9114,8 @@
       "system": "Nintendo GameCube",
       "kind": "port",
       "version": "released",
-      "updatedAt": "2026-11-30",
-      "dateLabel": "30/11/2026",
+      "updatedAt": "2026-12-09",
+      "dateLabel": "09/12/2026",
       "url": "https://github.com/Thaolia/FZeroGX-nx",
       "discussion": null,
       "firmware": "unknown",
@@ -8345,7 +9124,7 @@
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
-      "changedAt": null
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "01f27f569a216b68",
@@ -8353,9 +9132,9 @@
       "category": "Nintendo GameCube",
       "system": "Nintendo GameCube",
       "kind": "port",
-      "version": "0.1.0",
-      "updatedAt": "2026-11-25",
-      "dateLabel": "25/11/2026",
+      "version": "0.2.0",
+      "updatedAt": "2026-12-04",
+      "dateLabel": "04/12/2026",
       "url": "https://github.com/zxkzxx/HMMMGC-NX",
       "discussion": null,
       "firmware": "unknown",
@@ -8364,7 +9143,7 @@
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
-      "changedAt": null
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "7cfe40e236bc6658",
@@ -8410,9 +9189,9 @@
       "category": "Nintendo GameCube",
       "system": "Nintendo GameCube",
       "kind": "port",
-      "version": "1.1.5",
-      "updatedAt": "2026-11-29",
-      "dateLabel": "29/11/2026",
+      "version": "1.1.6",
+      "updatedAt": "2026-12-03",
+      "dateLabel": "03/12/2026",
       "url": "https://github.com/Alexgg1014/The-Legend-of-Zelda-Twilight-Princess-Alek-s-Ultimate-NX-Edition",
       "discussion": "https://gbatemp.net/threads/release-twilight-princess-on-switch-dusklight-aleks-ultimate-nx-edition-1-0-0-deko3d-pc-mods-co-op-cross-save.685740/",
       "firmware": "unknown",
@@ -8421,7 +9200,7 @@
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-11-20T09:53:51.698Z",
-      "changedAt": "2026-12-01T22:39:10.570Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "9527c69f2ebcc5fc",
@@ -8467,9 +9246,9 @@
       "category": "Nintendo GameCube",
       "system": "Nintendo GameCube",
       "kind": "port",
-      "version": "2.0.4",
-      "updatedAt": "2026-11-29",
-      "dateLabel": "29/11/2026",
+      "version": "2.0.8",
+      "updatedAt": "2026-12-03",
+      "dateLabel": "03/12/2026",
       "url": "https://github.com/digdat0/mkdd-nx",
       "discussion": "https://gbatemp.net/threads/mario-kart-double-dash-nx-switch-port.685843/",
       "firmware": "unknown",
@@ -8478,7 +9257,7 @@
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-10-26T10:48:48.590Z",
-      "changedAt": "2026-12-01T22:39:10.570Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "3dd4b36b15442d2e",
@@ -8543,9 +9322,9 @@
       "category": "Nintendo GameCube",
       "system": "Nintendo GameCube",
       "kind": "port",
-      "version": "1.1.1",
-      "updatedAt": "2026-11-27",
-      "dateLabel": "27/11/2026",
+      "version": "1.2.0",
+      "updatedAt": "2026-12-01",
+      "dateLabel": "01/12/2026",
       "url": "https://github.com/FurryLilManChild/PSOPlus-nx",
       "discussion": null,
       "firmware": "unknown",
@@ -8554,6 +9333,25 @@
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
+      "changedAt": "2026-12-10T19:42:40.759Z"
+    },
+    {
+      "id": "29a2b7dfbc6a1c01",
+      "title": "Scooby-Doo! Night of 100 Frights",
+      "category": "Nintendo GameCube",
+      "system": "Nintendo GameCube",
+      "kind": "port",
+      "version": "0.1.2",
+      "updatedAt": "2026-12-05",
+      "dateLabel": "05/12/2026",
+      "url": "https://github.com/Eladerino/no100f-nx",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
       "changedAt": null
     },
     {
@@ -8562,9 +9360,9 @@
       "category": "Nintendo GameCube",
       "system": "Nintendo GameCube",
       "kind": "port",
-      "version": "0.10.2",
-      "updatedAt": "2026-11-26",
-      "dateLabel": "26/11/2026",
+      "version": "0.13.5",
+      "updatedAt": "2026-12-07",
+      "dateLabel": "07/12/2026",
       "url": "https://github.com/teclilla18/sonic-riders-recomp",
       "discussion": "https://gbatemp.net/threads/release-sonic-riders-rebuilt-online-multiplayer-crossplay-are-here.686996/",
       "firmware": "unknown",
@@ -8573,7 +9371,7 @@
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-10-29T10:54:02.946Z",
-      "changedAt": "2026-12-01T22:39:10.570Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "6c85560074ba7a57",
@@ -8589,7 +9387,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
       "changedAt": null
@@ -8608,7 +9406,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
       "changedAt": null
@@ -8627,7 +9425,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-11-20T09:53:51.698Z",
       "changedAt": "2026-12-01T22:39:10.570Z"
@@ -8638,9 +9436,9 @@
       "category": "Nintendo GameCube",
       "system": "Nintendo GameCube",
       "kind": "port",
-      "version": "1.0.6",
-      "updatedAt": "2026-11-29",
-      "dateLabel": "29/11/2026",
+      "version": "1.0.8",
+      "updatedAt": "2026-12-03",
+      "dateLabel": "03/12/2026",
       "url": "https://github.com/digdat0/sfa-nx",
       "discussion": "https://gbatemp.net/threads/starfox-adventures-gamecube-port-of-foxhollow.686822/",
       "firmware": "unknown",
@@ -8649,7 +9447,7 @@
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-11-24T14:52:48.874Z",
-      "changedAt": "2026-12-01T22:39:10.570Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "dbf5f631d1f9d454",
@@ -8760,7 +9558,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-10-21T08:36:47.210Z",
       "changedAt": "2026-12-01T22:39:10.570Z"
@@ -8779,7 +9577,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-11-20T09:53:51.698Z",
       "changedAt": "2026-12-01T22:39:10.570Z"
@@ -8836,7 +9634,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-10-21T08:36:47.210Z",
       "changedAt": "2026-12-01T22:39:10.570Z"
@@ -8878,6 +9676,25 @@
       "readiness": null,
       "firstSeenAt": "2026-10-21T08:36:47.210Z",
       "changedAt": "2026-11-24T14:52:48.874Z"
+    },
+    {
+      "id": "943de39736d896f8",
+      "title": "Secret of Evermore",
+      "category": "Super Nintendo Entertainment System",
+      "system": "Super Nintendo Entertainment System",
+      "kind": "port",
+      "version": "1.1.0",
+      "updatedAt": "2026-12-07",
+      "dateLabel": "07/12/2026",
+      "url": "https://github.com/Thorhax/SecretOfEvermore-NX",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
     },
     {
       "id": "8e9c0fcd1420dae5",
@@ -8923,18 +9740,75 @@
       "category": "Super Nintendo Entertainment System",
       "system": "Super Nintendo Entertainment System",
       "kind": "port",
-      "version": "1.0.2",
-      "updatedAt": "2026-11-22",
-      "dateLabel": "22/11/2026",
+      "version": "1.0.4",
+      "updatedAt": "2026-12-05",
+      "dateLabel": "05/12/2026",
       "url": "https://gitlab.com/wiredlainn/wide-snes-NX",
       "discussion": "https://gbatemp.net/threads/super-mario-world-16-9-wide-snes-port-for-the-nintendo-switch.686814/",
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-11-04T12:09:05.842Z",
-      "changedAt": "2026-11-24T14:52:48.874Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
+    },
+    {
+      "id": "b8269eb290b4d49b",
+      "title": "Castlevania The Adventure: ReBirth",
+      "category": "Nintendo Wii",
+      "system": "Nintendo Wii",
+      "kind": "port",
+      "version": "0.2.0",
+      "updatedAt": "2026-12-06",
+      "dateLabel": "06/12/2026",
+      "url": "https://github.com/sodasoba1/castlevania-rebirth-recomp-switch",
+      "discussion": "https://gbatemp.net/threads/castlevanianx-castlevania-the-adventure-rebirth-wiiware-for-nintendo-switch.687316/",
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
+    },
+    {
+      "id": "683ba5be41075cd7",
+      "title": "Contra: ReBirth",
+      "category": "Nintendo Wii",
+      "system": "Nintendo Wii",
+      "kind": "port",
+      "version": "0.2.0",
+      "updatedAt": "2026-12-06",
+      "dateLabel": "06/12/2026",
+      "url": "https://github.com/sodasoba1/contra-rebirth-recomp-switch",
+      "discussion": "https://gbatemp.net/threads/contra-rbnx-contra-rebirth-wiiware-on-the-nintendo-switch.687223/",
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
+    },
+    {
+      "id": "37101b4bac56ba8a",
+      "title": "Gradius: ReBirth",
+      "category": "Nintendo Wii",
+      "system": "Nintendo Wii",
+      "kind": "port",
+      "version": "0.6.1",
+      "updatedAt": "2026-12-06",
+      "dateLabel": "06/12/2026",
+      "url": "https://github.com/sodasoba1/gradius-rebirth-recomp",
+      "discussion": "https://gbatemp.net/threads/rebirthnx-gradius-rebirth-wiiware-on-the-switch.687150/",
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
     },
     {
       "id": "a12c65d9791140e8",
@@ -8956,23 +9830,42 @@
       "changedAt": "2026-11-20T09:53:51.698Z"
     },
     {
+      "id": "f06ee3ccf740bd45",
+      "title": "Mario Strikers Charged",
+      "category": "Nintendo Wii",
+      "system": "Nintendo Wii",
+      "kind": "port",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-08",
+      "dateLabel": "08/12/2026",
+      "url": "https://github.com/markaurel13/recharged_nx",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
+    },
+    {
       "id": "140a1e74c508d453",
       "title": "New Super Mario Bros. Wii (schuler-ph)",
       "category": "Nintendo Wii",
       "system": "Nintendo Wii",
       "kind": "port",
-      "version": "0.2.0",
-      "updatedAt": "2026-11-22",
-      "dateLabel": "22/11/2026",
+      "version": "0.4.2",
+      "updatedAt": "2026-12-03",
+      "dateLabel": "03/12/2026",
       "url": "https://github.com/schuler-ph/nsmbw-switch",
       "discussion": null,
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-11-24T14:52:48.874Z",
-      "changedAt": null
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "f2da9d0c47b66593",
@@ -8980,9 +9873,9 @@
       "category": "Nintendo Wii",
       "system": "Nintendo Wii",
       "kind": "port",
-      "version": "1.3.0",
-      "updatedAt": "2026-11-27",
-      "dateLabel": "27/11/2026",
+      "version": "1.4.0",
+      "updatedAt": "2026-12-05",
+      "dateLabel": "05/12/2026",
       "url": "https://github.com/timschneeb/nsmbw-nx",
       "discussion": "https://gbatemp.net/threads/port-new-super-mario-bros-wii-for-switch-with-newersmbw-mod-support.686745/",
       "firmware": "unknown",
@@ -8991,7 +9884,7 @@
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-11-24T14:52:48.874Z",
-      "changedAt": "2026-12-01T22:39:10.570Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "de79ca5f0c2b2faa",
@@ -8999,9 +9892,9 @@
       "category": "Nintendo Wii",
       "system": "Nintendo Wii",
       "kind": "port",
-      "version": "0.5.2",
-      "updatedAt": "2026-11-27",
-      "dateLabel": "27/11/2026",
+      "version": "0.5.3",
+      "updatedAt": "2026-12-02",
+      "dateLabel": "02/12/2026",
       "url": "https://github.com/Eladerino/spm-nx",
       "discussion": null,
       "firmware": "unknown",
@@ -9010,7 +9903,7 @@
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-11-20T09:53:51.698Z",
-      "changedAt": "2026-12-01T22:39:10.570Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "2d6e10d04cbc916f",
@@ -9018,9 +9911,9 @@
       "category": "Nintendo Wii U",
       "system": "Nintendo Wii U",
       "kind": "port",
-      "version": "0.6.0",
-      "updatedAt": "2026-11-30",
-      "dateLabel": "30/11/2026",
+      "version": "0.7.3",
+      "updatedAt": "2026-12-01",
+      "dateLabel": "01/12/2026",
       "url": "https://github.com/itouchdennis/scbl-nx",
       "discussion": null,
       "firmware": "unknown",
@@ -9029,7 +9922,7 @@
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
-      "changedAt": null
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "a3a53d7db28a0edf",
@@ -9070,23 +9963,42 @@
       "changedAt": null
     },
     {
+      "id": "c9be1ada9461cd09",
+      "title": "9Dragons",
+      "category": "PC",
+      "system": "PC",
+      "kind": "port",
+      "version": "1.0.3",
+      "updatedAt": "2026-12-09",
+      "dateLabel": "09/12/2026",
+      "url": "https://github.com/BanhMi93P/9dragons-nx/blob/main/README.en.md",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
+    },
+    {
       "id": "d8c9c3b212e97403",
       "title": "Age of Empires II: The Age of Kings",
       "category": "PC",
       "system": "PC",
       "kind": "port",
-      "version": "0.7.0 prerelease",
-      "updatedAt": "2026-11-07",
-      "dateLabel": "07/11/2026",
+      "version": "0.7.1 prerelease",
+      "updatedAt": "2026-12-04",
+      "dateLabel": "04/12/2026",
       "url": "https://github.com/Zaydme/openaok",
       "discussion": "https://gbatemp.net/threads/ultimate-switch-port-thread.683071/post-10935642",
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-10-28T10:35:25.917Z",
-      "changedAt": "2026-11-11T11:53:03.397Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "2c4a2d9ac4811fb2",
@@ -9127,23 +10039,61 @@
       "changedAt": "2026-11-03T11:56:15.580Z"
     },
     {
+      "id": "792140e10ec7e4ef",
+      "title": "Barnyard",
+      "category": "PC",
+      "system": "PC",
+      "kind": "port",
+      "version": "0.90.0",
+      "updatedAt": "2026-12-07",
+      "dateLabel": "07/12/2026",
+      "url": "https://github.com/JohnJames29/Barnyard-NX",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
+    },
+    {
+      "id": "429988509f05def8",
+      "title": "Beat Banger",
+      "category": "PC",
+      "system": "PC",
+      "kind": "port",
+      "version": "7.7.0",
+      "updatedAt": "2026-12-09",
+      "dateLabel": "09/12/2026",
+      "url": "https://github.com/Bizzerowasnotavailable/beatbanger-nx",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
+    },
+    {
       "id": "cc08d8858b269a5c",
       "title": "The Binding of Isaac: Repentance+",
       "category": "PC",
       "system": "PC",
       "kind": "port",
-      "version": "0.1.0",
-      "updatedAt": "2026-11-17",
-      "dateLabel": "17/11/2026",
+      "version": "0.2.5",
+      "updatedAt": "2026-12-01",
+      "dateLabel": "01/12/2026",
       "url": "https://github.com/antoniotorres02/isaac-switch-native",
       "discussion": "https://gbatemp.net/threads/binding-of-isaac-repentance-port.685733/",
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-10-29T10:54:02.946Z",
-      "changedAt": "2026-11-24T14:52:48.874Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "65dc8a8e8d3d504f",
@@ -9165,23 +10115,42 @@
       "changedAt": "2026-11-03T11:56:15.580Z"
     },
     {
+      "id": "4735a480859bcb37",
+      "title": "Buckshot Roulette",
+      "category": "PC",
+      "system": "PC",
+      "kind": "port",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-04",
+      "dateLabel": "04/12/2026",
+      "url": "https://github.com/HolyJoey/buckshot-roulette-nx",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
+    },
+    {
       "id": "55743a024c36ff93",
       "title": "Call of Duty - Black Ops",
       "category": "PC",
       "system": "PC",
       "kind": "port",
-      "version": "1.1.0",
-      "updatedAt": "2026-11-21",
-      "dateLabel": "21/11/2026",
+      "version": "1.1.1",
+      "updatedAt": "2026-11-30",
+      "dateLabel": "30/11/2026",
       "url": "https://github.com/HDErick/OpenBLOPS-NX",
       "discussion": null,
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-11-20T09:53:51.698Z",
-      "changedAt": "2026-11-24T14:52:48.874Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "2ef490f837e395e5",
@@ -9189,9 +10158,9 @@
       "category": "PC",
       "system": "PC",
       "kind": "port",
-      "version": "0.4.2",
-      "updatedAt": "2026-11-23",
-      "dateLabel": "23/11/2026",
+      "version": "0.4.3",
+      "updatedAt": "2026-11-30",
+      "dateLabel": "30/11/2026",
       "url": "https://github.com/HDErick/BO2-Requiem-NX",
       "discussion": null,
       "firmware": "unknown",
@@ -9200,7 +10169,7 @@
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-10-26T10:48:48.590Z",
-      "changedAt": "2026-12-01T22:39:10.570Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "63f3d5d7abbc2ce7",
@@ -9577,7 +10546,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-10-21T08:36:47.210Z",
       "changedAt": "2026-12-01T22:39:10.570Z"
@@ -9645,9 +10614,9 @@
       "category": "PC",
       "system": "PC",
       "kind": "port",
-      "version": "0.5.3",
-      "updatedAt": "2026-11-28",
-      "dateLabel": "28/11/2026",
+      "version": "0.5.7",
+      "updatedAt": "2026-12-09",
+      "dateLabel": "09/12/2026",
       "url": "https://github.com/evilHazzarD/ReHoMM4",
       "discussion": null,
       "firmware": "unknown",
@@ -9656,7 +10625,7 @@
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
-      "changedAt": null
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "3f357a1784a6e637",
@@ -9930,9 +10899,9 @@
       "category": "PC",
       "system": "PC",
       "kind": "port",
-      "version": "0.3.1",
-      "updatedAt": "2026-11-30",
-      "dateLabel": "30/11/2026",
+      "version": "0.3.5",
+      "updatedAt": "2026-12-02",
+      "dateLabel": "02/12/2026",
       "url": "https://github.com/JohnUzoka/horizon-nx",
       "discussion": null,
       "firmware": "unknown",
@@ -9941,7 +10910,7 @@
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-11-20T09:53:51.698Z",
-      "changedAt": "2026-12-01T22:39:10.570Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "c120d0d480a90285",
@@ -9957,7 +10926,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-11-20T09:53:51.698Z",
       "changedAt": "2026-12-01T22:39:10.570Z"
@@ -9969,8 +10938,8 @@
       "system": "PC",
       "kind": "port",
       "version": "2.0.0",
-      "updatedAt": "2026-11-30",
-      "dateLabel": "30/11/2026",
+      "updatedAt": "2026-12-01",
+      "dateLabel": "01/12/2026",
       "url": "https://github.com/nzp-team/nzportable/",
       "discussion": "https://gbatemp.net/threads/nzportable-nazi-zombies-made-with-quake-engine.624375/",
       "firmware": "unknown",
@@ -9979,7 +10948,7 @@
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-10-21T08:36:47.210Z",
-      "changedAt": "2026-12-01T22:39:10.570Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "e0bad598d3dfb5af",
@@ -10025,18 +10994,18 @@
       "category": "PC",
       "system": "PC",
       "kind": "port",
-      "version": "test-1",
-      "updatedAt": "2026-10-07",
-      "dateLabel": "07/10/2026",
+      "version": "0.9",
+      "updatedAt": "2026-11-30",
+      "dateLabel": "30/11/2026",
       "url": "https://github.com/r4dius/outrun2-decomp",
       "discussion": "https://gbatemp.net/threads/outrun-2006-coast-2-coast-decomp.685083/",
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": false,
+      "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-10-21T08:36:47.210Z",
-      "changedAt": "2026-11-02T12:25:35.122Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "e348a182eb31eb82",
@@ -10071,7 +11040,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-11-20T09:53:51.698Z",
       "changedAt": "2026-12-01T22:39:10.570Z"
@@ -10110,9 +11079,9 @@
       "firmwareUrl": null,
       "status": "listed",
       "markedRecent": false,
-      "readiness": null,
+      "readiness": "completable",
       "firstSeenAt": "2026-10-22T09:25:20.592Z",
-      "changedAt": "2026-11-03T11:56:15.580Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "8ba0822d1b436217",
@@ -10128,7 +11097,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
       "changedAt": null
@@ -10139,9 +11108,9 @@
       "category": "PC",
       "system": "PC",
       "kind": "port",
-      "version": "0.5.2",
-      "updatedAt": "2026-11-28",
-      "dateLabel": "28/11/2026",
+      "version": "0.5.6",
+      "updatedAt": "2026-12-06",
+      "dateLabel": "06/12/2026",
       "url": "https://github.com/Ligux01/Psychonauts-nx",
       "discussion": null,
       "firmware": "unknown",
@@ -10150,7 +11119,7 @@
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
-      "changedAt": null
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "d31b17e626235040",
@@ -10457,6 +11426,25 @@
       "changedAt": "2026-11-02T12:25:35.122Z"
     },
     {
+      "id": "28a9884e2d38eae6",
+      "title": "Syobon Action",
+      "category": "PC",
+      "system": "PC",
+      "kind": "port",
+      "version": "1.0.2",
+      "updatedAt": "2026-12-07",
+      "dateLabel": "07/12/2026",
+      "url": "https://github.com/doggywatty/OpenSyobonNX",
+      "discussion": "https://gbatemp.net/threads/release-opensyobonnx-open-syobon-action-a-k-a-cat-mario-for-nintendo-switch.687317/",
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
+    },
+    {
       "id": "727806cb08507c3f",
       "title": "Terraria (+ Mod Loader)",
       "category": "PC",
@@ -10660,7 +11648,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
       "changedAt": null
@@ -10679,7 +11667,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
       "changedAt": null
@@ -10907,7 +11895,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-11-24T14:52:48.874Z",
       "changedAt": "2026-12-01T22:39:10.570Z"
@@ -10975,9 +11963,9 @@
       "category": "Sega Genesis",
       "system": "Sega Genesis",
       "kind": "port",
-      "version": "1.0.3",
-      "updatedAt": "2026-11-24",
-      "dateLabel": "24/11/2026",
+      "version": "1.0.4",
+      "updatedAt": "2026-12-08",
+      "dateLabel": "08/12/2026",
       "url": "https://github.com/Thorhax/ChaotixRecompiled",
       "discussion": null,
       "firmware": "unknown",
@@ -10986,7 +11974,7 @@
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
-      "changedAt": null
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "6f0c0210fed848b4",
@@ -11027,12 +12015,31 @@
       "changedAt": null
     },
     {
+      "id": "0de24ee9aa04eb11",
+      "title": "Sonic 3 & Knuckles",
+      "category": "Sega Genesis",
+      "system": "Sega Genesis",
+      "kind": "port",
+      "version": "26.03.28.0-switch-rel2",
+      "updatedAt": "2026-09-21",
+      "dateLabel": "21/09/2026",
+      "url": "https://github.com/fm360/sonic3air",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
+    },
+    {
       "id": "0045b836eff5c8ba",
       "title": "Tiny Toon Adventures: Buster's Hidden Treasure",
       "category": "Sega Genesis",
       "system": "Sega Genesis",
       "kind": "port",
-      "version": "v1.0",
+      "version": "1.0",
       "updatedAt": "2026-11-17",
       "dateLabel": "17/11/2026",
       "url": "https://github.com/simplePsyduck/BustersHiddenTreasure-NX",
@@ -11043,7 +12050,7 @@
       "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-11-20T09:53:51.698Z",
-      "changedAt": null
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "9e65d865d4f5860a",
@@ -11070,9 +12077,9 @@
       "category": "Sega Saturn",
       "system": "Sega Saturn",
       "kind": "port",
-      "version": "1.0",
-      "updatedAt": "2026-11-25",
-      "dateLabel": "25/11/2026",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-01",
+      "dateLabel": "01/12/2026",
       "url": "https://github.com/simplePsyduck/OpenSpinDrift_nx",
       "discussion": null,
       "firmware": "unknown",
@@ -11081,7 +12088,7 @@
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
-      "changedAt": null
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "26b7441c2a96b85b",
@@ -11089,9 +12096,9 @@
       "category": "Sony Playstation",
       "system": "Sony Playstation",
       "kind": "port",
-      "version": "0.8.128",
-      "updatedAt": "2026-11-26",
-      "dateLabel": "26/11/2026",
+      "version": "0.8.200",
+      "updatedAt": "2026-12-02",
+      "dateLabel": "02/12/2026",
       "url": "https://github.com/rashevskyv/sotn-decomp/tree/v0.8.128",
       "discussion": "https://gbatemp.net/threads/castlevania-symphony-of-the-night-sotn-native.686948/#post-10956284",
       "firmware": "unknown",
@@ -11100,7 +12107,7 @@
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
-      "changedAt": null
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "af05743422b0f180",
@@ -11192,7 +12199,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-10-29T10:54:02.946Z",
       "changedAt": "2026-12-01T22:39:10.570Z"
@@ -11211,7 +12218,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
       "changedAt": null
@@ -11230,7 +12237,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-11-24T14:52:48.874Z",
       "changedAt": "2026-12-01T22:39:10.570Z"
@@ -11260,9 +12267,9 @@
       "category": "Sony Playstation 2",
       "system": "Sony Playstation 2",
       "kind": "port",
-      "version": "2.1",
-      "updatedAt": "2026-11-29",
-      "dateLabel": "29/11/2026",
+      "version": "2.2.2",
+      "updatedAt": "2026-12-04",
+      "dateLabel": "04/12/2026",
       "url": "https://gitlab.com/alexyt2021es/DBT-NX/-/blob/main/README_EN.md",
       "discussion": null,
       "firmware": "unknown",
@@ -11271,7 +12278,7 @@
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-11-24T14:52:48.874Z",
-      "changedAt": "2026-12-01T22:39:10.570Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "0a1ea4ff9fc467fa",
@@ -11287,10 +12294,29 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-11-24T14:52:48.874Z",
       "changedAt": "2026-12-01T22:39:10.570Z"
+    },
+    {
+      "id": "3427d8ef83d08cbb",
+      "title": "Grand Theft Auto: Vice City Stories",
+      "category": "Sony Playstation 2",
+      "system": "Sony Playstation 2",
+      "kind": "port",
+      "version": "0.1.0",
+      "updatedAt": "2026-12-09",
+      "dateLabel": "09/12/2026",
+      "url": "https://github.com/unlimited6204/vcs_nx",
+      "discussion": "https://gbatemp.net/threads/ultimate-switch-port-thread.683071/post-10964005",
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
     },
     {
       "id": "6b543054b5d17fc7",
@@ -11306,7 +12332,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-10-21T08:36:47.210Z",
       "changedAt": "2026-12-01T22:39:10.570Z"
@@ -11374,9 +12400,9 @@
       "category": "Sony Playstation 2",
       "system": "Sony Playstation 2",
       "kind": "port",
-      "version": "1.0.0",
-      "updatedAt": "2026-11-27",
-      "dateLabel": "27/11/2026",
+      "version": "1.0.1",
+      "updatedAt": "2026-11-30",
+      "dateLabel": "30/11/2026",
       "url": "https://gitlab.com/alexyt2021es/REO-NX",
       "discussion": null,
       "firmware": "unknown",
@@ -11385,7 +12411,7 @@
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
-      "changedAt": null
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "a5b8b8d1e6101b8a",
@@ -11420,7 +12446,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-11-24T14:52:48.874Z",
       "changedAt": "2026-12-01T22:39:10.570Z"
@@ -11431,9 +12457,9 @@
       "category": "Sony Playstation 2",
       "system": "Sony Playstation 2",
       "kind": "port",
-      "version": "0.4.165",
-      "updatedAt": "2026-11-29",
-      "dateLabel": "29/11/2026",
+      "version": "0.4.189",
+      "updatedAt": "2026-12-02",
+      "dateLabel": "02/12/2026",
       "url": "https://github.com/FridiNaTor1/SafeHouse",
       "discussion": null,
       "firmware": "unknown",
@@ -11442,7 +12468,7 @@
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-11-11T11:53:03.397Z",
-      "changedAt": "2026-12-01T22:39:10.570Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
     },
     {
       "id": "51b825bf82c1cb21",
@@ -11458,7 +12484,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
       "changedAt": null
@@ -11507,7 +12533,7 @@
       "category": "Sony Playstation Portable",
       "system": "Sony Playstation Portable",
       "kind": "port",
-      "version": "v0.4.0",
+      "version": "0.4.0",
       "updatedAt": "2026-10-18",
       "dateLabel": "18/10/2026",
       "url": "https://github.com/fsalamancar/VCSNX",
@@ -11518,7 +12544,26 @@
       "markedRecent": false,
       "readiness": "unplayable",
       "firstSeenAt": "2026-11-20T09:53:51.698Z",
-      "changedAt": "2026-11-24T14:52:48.874Z"
+      "changedAt": "2026-12-10T19:42:40.759Z"
+    },
+    {
+      "id": "521bc16453815f7f",
+      "title": "Pro Evolution Soccer 6",
+      "category": "Sony Playstation Portable",
+      "system": "Sony Playstation Portable",
+      "kind": "port",
+      "version": "1.0",
+      "updatedAt": "2026-12-01",
+      "dateLabel": "01/12/2026",
+      "url": "https://gitlab.com/alexyt2021es/PES6-NX",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": false,
+      "readiness": null,
+      "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
     },
     {
       "id": "e3f2d4d6cfeca42b",
@@ -11534,7 +12579,7 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-12-01T22:39:10.570Z",
       "changedAt": null
@@ -11553,13 +12598,1133 @@
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
-      "markedRecent": true,
+      "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-11-20T09:53:51.698Z",
       "changedAt": "2026-12-01T22:39:10.570Z"
     }
   ],
   "changes": [
+    {
+      "id": "981b0614129b1b84",
+      "title": "Flycast",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "commit d023ffa"
+    },
+    {
+      "id": "c677e44c045871da",
+      "title": "Hollycast",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.4.5"
+    },
+    {
+      "id": "f9a6815fc76f16b7",
+      "title": "Supermodel-NX",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.5.3"
+    },
+    {
+      "id": "172c92162b77289b",
+      "title": "ARMSX2 (NaGaa95)",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.2"
+    },
+    {
+      "id": "3f0544dda1d59575",
+      "title": "ARMSX2 (PalindromicBreadLoaf)",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "3.0.0"
+    },
+    {
+      "id": "14a868b72412c4a3",
+      "title": "PPSSPP-NX",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.1.3"
+    },
+    {
+      "id": "e4a4b8023fc33ce4",
+      "title": "Vita3K",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.5.1"
+    },
+    {
+      "id": "b74c6608322880f5",
+      "title": "Adventure Time: Card Wars",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.2"
+    },
+    {
+      "id": "b09cb0926546fc17",
+      "title": "Adventure Time: Card Wars Kingdom",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0"
+    },
+    {
+      "id": "d13e15f3f0f22d44",
+      "title": "Angry Birds Rio",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.0"
+    },
+    {
+      "id": "3b7f7b15d835f6ea",
+      "title": "Angry Birds Seasons",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.0"
+    },
+    {
+      "id": "30775ef918d352b8",
+      "title": "Angry Birds: Star Wars",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.0"
+    },
+    {
+      "id": "f70931d69597ff0c",
+      "title": "Brothers in Arms 2: Global Front HD",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.0"
+    },
+    {
+      "id": "b72ebf1f175890fb",
+      "title": "Gangstar: West Coast Hustle",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.1.0"
+    },
+    {
+      "id": "82f8c2f56fe9ba8f",
+      "title": "Hero of Sparta",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.1.0"
+    },
+    {
+      "id": "e08ebe0cc469a1e1",
+      "title": "N.O.V.A. - Near Orbit Vanguard Alliance",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.0"
+    },
+    {
+      "id": "c4a31d9682ba36b0",
+      "title": "Rainbow Six: Shadow Vanguard",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.1"
+    },
+    {
+      "id": "9ffc1ba5269239d5",
+      "title": "Tom Clancy's H.A.W.X HD",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.1.0"
+    },
+    {
+      "id": "ef845f0868ba2653",
+      "title": "Vector",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.7.0"
+    },
+    {
+      "id": "0742c4eabcf58ad1",
+      "title": "Adventures of Mana",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.5"
+    },
+    {
+      "id": "50148385b87732f1",
+      "title": "After Burner Climax",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.2"
+    },
+    {
+      "id": "7f06612d4068ceb7",
+      "title": "Castle of Illusion",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.3"
+    },
+    {
+      "id": "da3b8b3ef784c936",
+      "title": "Castlevania Symphony of the Night",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.4"
+    },
+    {
+      "id": "cca6094d6252d11e",
+      "title": "Chrono Trigger",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.1.3"
+    },
+    {
+      "id": "9770a945ca17e93f",
+      "title": "Counter Strike Source",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.3"
+    },
+    {
+      "id": "2e659a49c239be25",
+      "title": "Cut the Rope",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.4"
+    },
+    {
+      "id": "a9277eff06ac818e",
+      "title": "Cut the Rope 2",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.3"
+    },
+    {
+      "id": "3573c4b16d7768a0",
+      "title": "Final Fantasy Dimensions",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.2"
+    },
+    {
+      "id": "07aee6451bab92be",
+      "title": "Final Fantasy Dimension II",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.3"
+    },
+    {
+      "id": "34688b2b7ab123e7",
+      "title": "Final Fantasy III 3D Remake",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.2"
+    },
+    {
+      "id": "265a510c9c67833c",
+      "title": "Final Fantasy IV 3D Remake (NaGaa95)",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.5"
+    },
+    {
+      "id": "36f31f2678037a92",
+      "title": "Final Fantasy IV The After Years",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.3"
+    },
+    {
+      "id": "f4192bc62fc34431",
+      "title": "Grand Theft Auto Chinatown Wars",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.3"
+    },
+    {
+      "id": "08d03b5b1cc15140",
+      "title": "Half Life 2",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.6"
+    },
+    {
+      "id": "e1d141b063356ca0",
+      "title": "LEGO Ninjago Shadow of Ronin",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.3"
+    },
+    {
+      "id": "4e1e24b4964cb2d0",
+      "title": "Max Payne",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.3"
+    },
+    {
+      "id": "4fcf2748fac7668d",
+      "title": "Plants vs. Zombies 2: Reflourished",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.2.2"
+    },
+    {
+      "id": "098b73bfbd51963e",
+      "title": "Professor Layton Curious Village HD",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.6"
+    },
+    {
+      "id": "a21026856b18a654",
+      "title": "Professor Layton Lost Hope HD",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.5"
+    },
+    {
+      "id": "b55cdaddf6890a9c",
+      "title": "Professor Layton Pandora's Box HD",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.4"
+    },
+    {
+      "id": "62a6c7195e0f27c8",
+      "title": "Swordigo",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.3"
+    },
+    {
+      "id": "48a2c850f6f6d6ee",
+      "title": "Team Fortress 2 ReClassic",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.3"
+    },
+    {
+      "id": "2cc7fb4bff8302f3",
+      "title": "Outrunners",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.4.4"
+    },
+    {
+      "id": "186090b7d8479f6a",
+      "title": "The Simpsons (cheviman)",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.5"
+    },
+    {
+      "id": "9660e6f3dc59fd07",
+      "title": "Jet Set Radio Future",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.5.7"
+    },
+    {
+      "id": "9bb8261f0cde97d5",
+      "title": "Kung Fu Chaos",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.6.3"
+    },
+    {
+      "id": "4c52f22a387a8235",
+      "title": "Manhunt",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.2.0"
+    },
+    {
+      "id": "7baa0e7cdbf4662b",
+      "title": "NBA Street: Vol 2",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.2.5"
+    },
+    {
+      "id": "7e4127c0aa58c779",
+      "title": "NBA Street: Vol 3",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.0"
+    },
+    {
+      "id": "286ca70db6458670",
+      "title": "Prince of Persia: Sands of Time",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.1"
+    },
+    {
+      "id": "063e778c4ff77b07",
+      "title": "Psi-Ops: The Mindgate Conspiracy",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.1.0"
+    },
+    {
+      "id": "33b6b7e0daeafd58",
+      "title": "Spider-Man 2",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.5.1"
+    },
+    {
+      "id": "bbcef3e63f91b3e5",
+      "title": "Splinter Cell: Pandora Tomorrow",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.4.1"
+    },
+    {
+      "id": "52b25a477c8dda7b",
+      "title": "SSX 3",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.2.2"
+    },
+    {
+      "id": "2d694fc04ad31789",
+      "title": "TimeSplitters 2",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "build-08"
+    },
+    {
+      "id": "d0cf38a6755c2f3e",
+      "title": "TimeSplitters: Future Perfect",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "released"
+    },
+    {
+      "id": "f4c24620abad7878",
+      "title": "Call of Duty: Modern Warfare 3",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.1"
+    },
+    {
+      "id": "126801ba73468cb4",
+      "title": "Condemned: Criminal Origins",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.2.1"
+    },
+    {
+      "id": "13270c0624aedc82",
+      "title": "Condemned 2",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.2.3"
+    },
+    {
+      "id": "b2d0def33fa9a049",
+      "title": "Dark Souls II: Scholar of the First Sin (XDASCATX)",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "v121"
+    },
+    {
+      "id": "12078c017d99ac07",
+      "title": "Dark Souls II: Scholar of the First Sin (liartes)",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.0.6"
+    },
+    {
+      "id": "f25cfdcc838798a8",
+      "title": "Deadpool",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.3"
+    },
+    {
+      "id": "30cec99ced1eb403",
+      "title": "Devil May Cry",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.1"
+    },
+    {
+      "id": "70906de05db29184",
+      "title": "Dishonored (VibePorter)",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "released"
+    },
+    {
+      "id": "3b83077e3031945a",
+      "title": "Dungeon Defenders",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.1.0"
+    },
+    {
+      "id": "2253fb50ccd727ff",
+      "title": "Fallout 3 (YottaImoto)",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.0"
+    },
+    {
+      "id": "298f62fd1ed422cd",
+      "title": "Fallout: New Vegas",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0"
+    },
+    {
+      "id": "d440c6d23d77accc",
+      "title": "FarCry 3",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "v1.5"
+    },
+    {
+      "id": "8d6414315ce860c2",
+      "title": "FIFA Street",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.91.0"
+    },
+    {
+      "id": "e477c2a275da8bbf",
+      "title": "Final Fantasy XIII-2 (BlackDes1)",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.1.1"
+    },
+    {
+      "id": "6c439c98e194da1b",
+      "title": "Final Fantasy XIII-2 (recomp-nx)",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.1"
+    },
+    {
+      "id": "101c9b52a79829ed",
+      "title": "Gears of War",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.1"
+    },
+    {
+      "id": "676200dd0ebc1aee",
+      "title": "Grand Theft Auto IV",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "v158"
+    },
+    {
+      "id": "a0012e3234063fc8",
+      "title": "Import Tuner Challenge",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.0"
+    },
+    {
+      "id": "c2a71f09182dee6d",
+      "title": "Just Cause 2",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "p033"
+    },
+    {
+      "id": "05097b6b0a9e91d7",
+      "title": "Kane & Lynch: Dead Men",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.0"
+    },
+    {
+      "id": "91a6b1bed1106c87",
+      "title": "Lost Planet 3",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.3"
+    },
+    {
+      "id": "9aa185dfa75b1fc8",
+      "title": "Madagascar: Escape 2 Africa",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.2"
+    },
+    {
+      "id": "78c62b2cd85efe2b",
+      "title": "Magic: The Gathering - Duels of the Planeswalkers 2009",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.1.0"
+    },
+    {
+      "id": "59eef162f2ea9a95",
+      "title": "Magic: The Gathering - Duels of the Planeswalkers 2012",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.1.1"
+    },
+    {
+      "id": "3bbb20c0ab6ead9c",
+      "title": "Magic: The Gathering - Duels of the Planeswalkers 2013",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.1.1"
+    },
+    {
+      "id": "060f308541557530",
+      "title": "Magic: The Gathering - Duels of the Planeswalkers 2014",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.1"
+    },
+    {
+      "id": "9485b3c16c5f0a40",
+      "title": "Magic: The Gathering - Duels of the Planeswalkers 2015",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.1.1"
+    },
+    {
+      "id": "2f7c8b43f90774bf",
+      "title": "Mass Effect 2",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "pre-release"
+    },
+    {
+      "id": "bf6ceff930326447",
+      "title": "Max Payne 3",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "released"
+    },
+    {
+      "id": "b57f55a8458d208e",
+      "title": "Need for Speed: Carbon (Kaays)",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.1"
+    },
+    {
+      "id": "58cb8a32a3b9a258",
+      "title": "Need for Speed: ProStreet (Wivi2013)",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.10.6 Beta"
+    },
+    {
+      "id": "096635f4a3baf15a",
+      "title": "NieR Gestalt",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.3"
+    },
+    {
+      "id": "8f03ab24c168470b",
+      "title": "Project Gotham Racing 3",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.0"
+    },
+    {
+      "id": "47eaeefb7d57addb",
+      "title": "Prototype",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.2.0"
+    },
+    {
+      "id": "750afe9ebf9fdba3",
+      "title": "Ridge Racer 6",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.3.1"
+    },
+    {
+      "id": "6dc702111437cd9d",
+      "title": "Skate 3",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.1.5"
+    },
+    {
+      "id": "c8727d0ca584320d",
+      "title": "Sleeping Dogs",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.6"
+    },
+    {
+      "id": "d8316b8103fea4de",
+      "title": "Sonic & SEGA All-Stars Racing",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.2"
+    },
+    {
+      "id": "084a8269283f10e2",
+      "title": "Timeshift",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "p-310"
+    },
+    {
+      "id": "cced88a82e63a71c",
+      "title": "Torchlight (GreenSwampDweller)",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.2.1"
+    },
+    {
+      "id": "9d02bbe1a3390397",
+      "title": "Watch Dogs",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "pre-release"
+    },
+    {
+      "id": "9493bdde9896105c",
+      "title": "WWE 2K14",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.1"
+    },
+    {
+      "id": "9063b5770b0cc76c",
+      "title": "X-Men Origins: Wolverine - Uncaged Edition",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0"
+    },
+    {
+      "id": "917f50f3062ebc74",
+      "title": "Sonic the Hedgehog: Pocket Adventure",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.1.1"
+    },
+    {
+      "id": "48e28931554d085d",
+      "title": "The Legend of Zelda:Phantom Hourglass",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.2.0"
+    },
+    {
+      "id": "592db217af42b2c4",
+      "title": "Mario Kart DS",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.1"
+    },
+    {
+      "id": "ed07b63e51230dee",
+      "title": "Kid Icarus: Uprising",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "v0.3.9"
+    },
+    {
+      "id": "00607178d8736da0",
+      "title": "The Legend of Zelda:Ocarina of Time 3D",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.3.1"
+    },
+    {
+      "id": "faec2ece6209b864",
+      "title": "Super Mario 3D Land",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.1"
+    },
+    {
+      "id": "50d831de9b29d8d0",
+      "title": "Jet Force Gemini",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.0-alpha.1"
+    },
+    {
+      "id": "99680f6e8dda0900",
+      "title": "The Legend of Zelda:Majora's Mask (reflex909)",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "5.0.1 v6"
+    },
+    {
+      "id": "f05d562de664bcb1",
+      "title": "The Legened of Zelda:Ocarina of Time",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "9.3.2-nx1"
+    },
+    {
+      "id": "f38300caa0552e7a",
+      "title": "Mystical Ninja Starring Goemon",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.3.1-alpha.1"
+    },
+    {
+      "id": "f4faf0a3eced4042",
+      "title": "Super Mario 64 (Ghostship-deko3d)",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "3.0.0-r1"
+    },
+    {
+      "id": "dda141f70ea0a837",
+      "title": "Super Mario 64 (HarbourMasters)",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "3.0.0"
+    },
+    {
+      "id": "a990bfc484d867ff",
+      "title": "Pokémon Gen 1",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.4.10"
+    },
+    {
+      "id": "bae94df452440532",
+      "title": "Pokémon Gen 2",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.8.63"
+    },
+    {
+      "id": "b7cdda71528ae72f",
+      "title": "Medabots: Rokusho and Metabee",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.3.0"
+    },
+    {
+      "id": "1ad11e70ba922184",
+      "title": "Pokémon: FullDex",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.9"
+    },
+    {
+      "id": "2d5146b1b81051b9",
+      "title": "Animal Crossing",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.2"
+    },
+    {
+      "id": "19e25b5e74dc87dd",
+      "title": "F-Zero GX",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "released"
+    },
+    {
+      "id": "01f27f569a216b68",
+      "title": "Harvest Moon: Magical Melody",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.2.0"
+    },
+    {
+      "id": "2b6314a02ef1d9bb",
+      "title": "The Legend of Zelda:Twilight Princess (Alexgg1014)",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.1.6"
+    },
+    {
+      "id": "ff1c08609b909b7b",
+      "title": "Mario Kart: Double Dash!",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "2.0.8"
+    },
+    {
+      "id": "b613ede0d3c5dc0c",
+      "title": "Phantasy Star Online Episode I & II Plus",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.2.0"
+    },
+    {
+      "id": "29a2b7dfbc6a1c01",
+      "title": "Scooby-Doo! Night of 100 Frights",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.1.2"
+    },
+    {
+      "id": "aed7bf5bb9b479ed",
+      "title": "Sonic Riders",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.13.5"
+    },
+    {
+      "id": "d01b165cbb0db08c",
+      "title": "Starfox Adventures",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.8"
+    },
+    {
+      "id": "943de39736d896f8",
+      "title": "Secret of Evermore",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.1.0"
+    },
+    {
+      "id": "afbfbc06fe001313",
+      "title": "Super Mario World",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.4"
+    },
+    {
+      "id": "b8269eb290b4d49b",
+      "title": "Castlevania The Adventure: ReBirth",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.2.0"
+    },
+    {
+      "id": "683ba5be41075cd7",
+      "title": "Contra: ReBirth",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.2.0"
+    },
+    {
+      "id": "37101b4bac56ba8a",
+      "title": "Gradius: ReBirth",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.6.1"
+    },
+    {
+      "id": "f06ee3ccf740bd45",
+      "title": "Mario Strikers Charged",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.0"
+    },
+    {
+      "id": "140a1e74c508d453",
+      "title": "New Super Mario Bros. Wii (schuler-ph)",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.4.2"
+    },
+    {
+      "id": "f2da9d0c47b66593",
+      "title": "New Super Mario Bros. Wii (timschneeb)",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.4.0"
+    },
+    {
+      "id": "de79ca5f0c2b2faa",
+      "title": "Super Paper Mario",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.5.3"
+    },
+    {
+      "id": "2d6e10d04cbc916f",
+      "title": "Splinter Cell: Blacklist",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.7.3"
+    },
+    {
+      "id": "c9be1ada9461cd09",
+      "title": "9Dragons",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.3"
+    },
+    {
+      "id": "d8c9c3b212e97403",
+      "title": "Age of Empires II: The Age of Kings",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.7.1 prerelease"
+    },
+    {
+      "id": "792140e10ec7e4ef",
+      "title": "Barnyard",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.90.0"
+    },
+    {
+      "id": "429988509f05def8",
+      "title": "Beat Banger",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "7.7.0"
+    },
+    {
+      "id": "cc08d8858b269a5c",
+      "title": "The Binding of Isaac: Repentance+",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.2.5"
+    },
+    {
+      "id": "4735a480859bcb37",
+      "title": "Buckshot Roulette",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.0"
+    },
+    {
+      "id": "55743a024c36ff93",
+      "title": "Call of Duty - Black Ops",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.1.1"
+    },
+    {
+      "id": "2ef490f837e395e5",
+      "title": "Call of Duty - Black Ops II",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.4.3"
+    },
+    {
+      "id": "e361e193f4b61ea8",
+      "title": "Heroes of Might and Magic IV",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.5.7"
+    },
+    {
+      "id": "8d12099b96f04d6c",
+      "title": "MinecraftRust (JohnUzoka)",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.3.5"
+    },
+    {
+      "id": "f779963591d73f67",
+      "title": "Nazi Zombies: Portable",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "2.0.0"
+    },
+    {
+      "id": "4ff3d4242c55efdd",
+      "title": "Outrun 2006: Coast 2 Coast",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.9"
+    },
+    {
+      "id": "9c081e5cd6a6b74e",
+      "title": "Project Zomboid",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.5"
+    },
+    {
+      "id": "385b638d4c61f455",
+      "title": "Psychonauts (Ligux01)",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.5.6"
+    },
+    {
+      "id": "28a9884e2d38eae6",
+      "title": "Syobon Action",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.2"
+    },
+    {
+      "id": "b801d5660a72b811",
+      "title": "Knuckles Chaotix",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.4"
+    },
+    {
+      "id": "0de24ee9aa04eb11",
+      "title": "Sonic 3 & Knuckles",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "26.03.28.0-switch-rel2"
+    },
+    {
+      "id": "0045b836eff5c8ba",
+      "title": "Tiny Toon Adventures: Buster's Hidden Treasure",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0"
+    },
+    {
+      "id": "0d572d9ad9427db4",
+      "title": "Sonic 3D Blast",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.1"
+    },
+    {
+      "id": "26b7441c2a96b85b",
+      "title": "Castlevania: Symphony of the Night",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.8.200"
+    },
+    {
+      "id": "8e1df7a6f81c3d87",
+      "title": "Dragonball Z: Budokai Tenkaichi 3",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "2.2.2"
+    },
+    {
+      "id": "3427d8ef83d08cbb",
+      "title": "Grand Theft Auto: Vice City Stories",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.1.0"
+    },
+    {
+      "id": "dafeafd34e79ad0f",
+      "title": "Resident Evil Outbreak",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0.1"
+    },
+    {
+      "id": "c598dee33eead7cc",
+      "title": "Sly Cooper",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.4.189"
+    },
+    {
+      "id": "1303c796e3592e7d",
+      "title": "Grand Theft Auto: Vice City Stories",
+      "kind": "updated",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "0.4.0"
+    },
+    {
+      "id": "521bc16453815f7f",
+      "title": "Pro Evolution Soccer 6",
+      "kind": "added",
+      "at": "2026-12-10T19:42:40.759Z",
+      "version": "1.0"
+    },
     {
       "id": "27bcf7bace3e2723",
       "title": "Futurama",
@@ -11839,1126 +14004,6 @@
       "kind": "added",
       "at": "2026-12-01T22:39:10.570Z",
       "version": "v0.3.0"
-    },
-    {
-      "id": "95a0a8829fe77eb1",
-      "title": "Call of Duty: Modern Warfare 2",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "1.0.3"
-    },
-    {
-      "id": "f25cfdcc838798a8",
-      "title": "Deadpool",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "1.0.2"
-    },
-    {
-      "id": "30cec99ced1eb403",
-      "title": "Devil May Cry",
-      "kind": "added",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "1.0.0"
-    },
-    {
-      "id": "245df38f8f53b1a0",
-      "title": "Dragon Ball Z: Budokai 3 HD (ramonDias07)",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "0.1.62"
-    },
-    {
-      "id": "d440c6d23d77accc",
-      "title": "FarCry 3",
-      "kind": "added",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "v1.0.0"
-    },
-    {
-      "id": "ee097c8f44942592",
-      "title": "Feeding Frenzy",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "1.0.1"
-    },
-    {
-      "id": "68adf0e9a0f41017",
-      "title": "Feeding Frenzy 2: Shipwreck Showdown",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "1.0.1"
-    },
-    {
-      "id": "101c9b52a79829ed",
-      "title": "Gears of War",
-      "kind": "added",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "1.0.0"
-    },
-    {
-      "id": "7aed869f6dd83336",
-      "title": "Guardian Heroes",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "0.118.8"
-    },
-    {
-      "id": "217ed1976d8928e4",
-      "title": "Ilomilo",
-      "kind": "added",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "1.0.0"
-    },
-    {
-      "id": "a0012e3234063fc8",
-      "title": "Import Tuner Challenge",
-      "kind": "added",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "v0.5.0"
-    },
-    {
-      "id": "91a6b1bed1106c87",
-      "title": "Lost Planet 3",
-      "kind": "added",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "pre-release"
-    },
-    {
-      "id": "32ed895d5ae261d2",
-      "title": "Metal Gear Rising: Revengeance (tuacapoo)",
-      "kind": "added",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "0.2.2"
-    },
-    {
-      "id": "ccd282335b6b39ba",
-      "title": "Metal Gear Rising: Revengeance (Spawnn-7)",
-      "kind": "added",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "0.4"
-    },
-    {
-      "id": "de6f1d77adb56e54",
-      "title": "Midnight Club Los Angeles",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "0.3.0-c330"
-    },
-    {
-      "id": "b57f55a8458d208e",
-      "title": "Need for Speed: Carbon (Kaays)",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "1.0.0"
-    },
-    {
-      "id": "096635f4a3baf15a",
-      "title": "NieR Gestalt",
-      "kind": "added",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "released"
-    },
-    {
-      "id": "7d51fcae3b9156db",
-      "title": "PAC-MAN Championship Edition DX",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "1.0.1"
-    },
-    {
-      "id": "366302bd81a1020a",
-      "title": "Peggle",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "1.0.3"
-    },
-    {
-      "id": "c2d69b5bdae274cc",
-      "title": "Rock Band: The Beatles",
-      "kind": "added",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "1.0.0"
-    },
-    {
-      "id": "c8727d0ca584320d",
-      "title": "Sleeping Dogs",
-      "kind": "added",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "1.0.3"
-    },
-    {
-      "id": "71d919da6b20a3b0",
-      "title": "Sonic Adventure 2",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "1.0.8"
-    },
-    {
-      "id": "0fca11804e89a155",
-      "title": "Sonic & All-Stars Racing Transformed",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "1.0.1"
-    },
-    {
-      "id": "d8316b8103fea4de",
-      "title": "Sonic & SEGA All-Stars Racing",
-      "kind": "added",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "1.0.0"
-    },
-    {
-      "id": "15b38bfd0dae0fdd",
-      "title": "Teenage Mutant Ninja Turtles: Turtles in Time Re-Shelled",
-      "kind": "added",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "0.1.1"
-    },
-    {
-      "id": "6e8801ba42728940",
-      "title": "Tekken 6",
-      "kind": "added",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "1.0.1"
-    },
-    {
-      "id": "084a8269283f10e2",
-      "title": "Timeshift",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "released"
-    },
-    {
-      "id": "2f0216c4ce7e55f4",
-      "title": "Ultimate Marvel vs Capcom 3",
-      "kind": "added",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "1.3"
-    },
-    {
-      "id": "9063b5770b0cc76c",
-      "title": "X-Men Origins: Wolverine - Uncaged Edition",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "0.1.34s"
-    },
-    {
-      "id": "83658013b37eff22",
-      "title": "Zuma",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "1.0.2"
-    },
-    {
-      "id": "e8a22f4799825d8a",
-      "title": "Zuma's Revenge",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "1.0.2"
-    },
-    {
-      "id": "3440040a8b11616d",
-      "title": "Sonic Rush",
-      "kind": "added",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "0.5.0"
-    },
-    {
-      "id": "ed07b63e51230dee",
-      "title": "Kid Icarus: Uprising",
-      "kind": "added",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "v0.1.2"
-    },
-    {
-      "id": "f38300caa0552e7a",
-      "title": "Mystical Ninja Starring Goemon",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "1.1.1-alpha.1"
-    },
-    {
-      "id": "bd5880440f88f5f1",
-      "title": "Pokémon Stadium Trilogy",
-      "kind": "added",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "1.0.0"
-    },
-    {
-      "id": "e056df1cfa86b88f",
-      "title": "Snowboard Kids 2",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "1.2.0"
-    },
-    {
-      "id": "a990bfc484d867ff",
-      "title": "Pokémon Gen 1",
-      "kind": "added",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "0.4.8"
-    },
-    {
-      "id": "bae94df452440532",
-      "title": "Pokémon Gen 2",
-      "kind": "added",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "0.8.62"
-    },
-    {
-      "id": "450ff05c45257141",
-      "title": "Pokémon Pinball",
-      "kind": "added",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "0.2.0"
-    },
-    {
-      "id": "1f46e92b066b7fac",
-      "title": "The Legend of Zelda:The Minish Cap (Alexgg1014)",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "2.0.2"
-    },
-    {
-      "id": "e10c6603b8192d94",
-      "title": "Mario Kart: Super Circuit",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "0.3.0"
-    },
-    {
-      "id": "90516162df77aded",
-      "title": "Pokémon Emerald",
-      "kind": "added",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "0.5.0"
-    },
-    {
-      "id": "1ad11e70ba922184",
-      "title": "Pokémon: FullDex",
-      "kind": "added",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "1.8"
-    },
-    {
-      "id": "aa6a40d798764035",
-      "title": "Wario Land 4",
-      "kind": "added",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "0.1.1"
-    },
-    {
-      "id": "19e25b5e74dc87dd",
-      "title": "F-Zero GX",
-      "kind": "added",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "released"
-    },
-    {
-      "id": "01f27f569a216b68",
-      "title": "Harvest Moon: Magical Melody",
-      "kind": "added",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "0.1.0"
-    },
-    {
-      "id": "2b6314a02ef1d9bb",
-      "title": "The Legend of Zelda:Twilight Princess (Alexgg1014)",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "1.1.5"
-    },
-    {
-      "id": "ff1c08609b909b7b",
-      "title": "Mario Kart: Double Dash!",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "2.0.4"
-    },
-    {
-      "id": "92f5e42fa60f473a",
-      "title": "Metal Gear Solid: The Twin Snakes",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "pre-release"
-    },
-    {
-      "id": "b613ede0d3c5dc0c",
-      "title": "Phantasy Star Online Episode I & II Plus",
-      "kind": "added",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "1.1.1"
-    },
-    {
-      "id": "aed7bf5bb9b479ed",
-      "title": "Sonic Riders",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "0.10.2"
-    },
-    {
-      "id": "6c85560074ba7a57",
-      "title": "The Lord of the Rings: The Return of the King",
-      "kind": "added",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "0.1.0"
-    },
-    {
-      "id": "0e7c8b1253d20232",
-      "title": "The Lord of the Rings: The Two Towers",
-      "kind": "added",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "0.1.0"
-    },
-    {
-      "id": "efaa22a6d9d9ac35",
-      "title": "The SpongeBob SquarePants Movie",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "released"
-    },
-    {
-      "id": "d01b165cbb0db08c",
-      "title": "Starfox Adventures",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "1.0.6"
-    },
-    {
-      "id": "b58cb76e1c9dac0b",
-      "title": "Donkey Kong Country 2",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "0.0.5.1-NX"
-    },
-    {
-      "id": "8a2da8ea65efae94",
-      "title": "Donkey Kong Country 3 (souldbminerr)",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "0.0.5.1-NX1"
-    },
-    {
-      "id": "b2b425ae516de895",
-      "title": "Illusion of Gaia",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "1.0.1"
-    },
-    {
-      "id": "f2da9d0c47b66593",
-      "title": "New Super Mario Bros. Wii (timschneeb)",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "1.3.0"
-    },
-    {
-      "id": "de79ca5f0c2b2faa",
-      "title": "Super Paper Mario",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "0.5.2"
-    },
-    {
-      "id": "2d6e10d04cbc916f",
-      "title": "Splinter Cell: Blacklist",
-      "kind": "added",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "0.6.0"
-    },
-    {
-      "id": "2ef490f837e395e5",
-      "title": "Call of Duty - Black Ops II",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "0.4.2"
-    },
-    {
-      "id": "12d807c3387c055f",
-      "title": "Half Life",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "4261"
-    },
-    {
-      "id": "e361e193f4b61ea8",
-      "title": "Heroes of Might and Magic IV",
-      "kind": "added",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "0.5.3"
-    },
-    {
-      "id": "8d12099b96f04d6c",
-      "title": "MinecraftRust (JohnUzoka)",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "0.3.1"
-    },
-    {
-      "id": "c120d0d480a90285",
-      "title": "MinecraftRust (KoHaku743)",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "2.2.2"
-    },
-    {
-      "id": "f779963591d73f67",
-      "title": "Nazi Zombies: Portable",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "2.0.0"
-    },
-    {
-      "id": "5311f49db99983d3",
-      "title": "Plants Vs. Zombies: DLC Edition",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "beta-2.5.3"
-    },
-    {
-      "id": "8ba0822d1b436217",
-      "title": "Psychonauts (i3sey)",
-      "kind": "added",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "0.2.0 prerelease"
-    },
-    {
-      "id": "385b638d4c61f455",
-      "title": "Psychonauts (Ligux01)",
-      "kind": "added",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "0.5.2"
-    },
-    {
-      "id": "24eb20e0301e9765",
-      "title": "Touhou 17: Wily Beast and Weakest Creature",
-      "kind": "added",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "v1.00b-r1"
-    },
-    {
-      "id": "31ae8e5f6c9ede32",
-      "title": "Touhou 20: Fossilized Wonders",
-      "kind": "added",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "v1.00a-r1"
-    },
-    {
-      "id": "9a7e7e5560177d57",
-      "title": "Sonic Adventure",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "1.0.0"
-    },
-    {
-      "id": "b801d5660a72b811",
-      "title": "Knuckles Chaotix",
-      "kind": "added",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "1.0.3"
-    },
-    {
-      "id": "0d572d9ad9427db4",
-      "title": "Sonic 3D Blast",
-      "kind": "added",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "1.0"
-    },
-    {
-      "id": "26b7441c2a96b85b",
-      "title": "Castlevania: Symphony of the Night",
-      "kind": "added",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "0.8.128"
-    },
-    {
-      "id": "ae205ab4c2a8044a",
-      "title": "Tekken 3",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "1.5.1"
-    },
-    {
-      "id": "2bdc005ada89a237",
-      "title": "Crash Tag Team Racing",
-      "kind": "added",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "0.1.0"
-    },
-    {
-      "id": "1975c595e361d4c9",
-      "title": "Downhill Domination (marmota94)",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "0.8.10"
-    },
-    {
-      "id": "8e1df7a6f81c3d87",
-      "title": "Dragonball Z: Budokai Tenkaichi 3",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "2.1"
-    },
-    {
-      "id": "0a1ea4ff9fc467fa",
-      "title": "Dragonball Z: Budokai Tenkaichi 4",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "1.3"
-    },
-    {
-      "id": "6b543054b5d17fc7",
-      "title": "Jak and Daxter Trilogy",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "1.1.4-beta"
-    },
-    {
-      "id": "dafeafd34e79ad0f",
-      "title": "Resident Evil Outbreak",
-      "kind": "added",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "1.0.0"
-    },
-    {
-      "id": "cf1b44938024e08e",
-      "title": "Shadow of the Colossus",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "0.2.0"
-    },
-    {
-      "id": "c598dee33eead7cc",
-      "title": "Sly Cooper",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "0.4.165"
-    },
-    {
-      "id": "51b825bf82c1cb21",
-      "title": "Twisted Metal: Black",
-      "kind": "added",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "1.0.0"
-    },
-    {
-      "id": "e3f2d4d6cfeca42b",
-      "title": "Dragons Crown Pro",
-      "kind": "added",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "1.0.0"
-    },
-    {
-      "id": "6bc8f9ff68810fd9",
-      "title": "God of War Collection",
-      "kind": "updated",
-      "at": "2026-12-01T22:39:10.570Z",
-      "version": "v1.4"
-    },
-    {
-      "id": "90bdea5fccb99300",
-      "title": "NieR",
-      "kind": "added",
-      "at": "2026-11-26T13:54:22.042Z",
-      "version": "released"
-    },
-    {
-      "id": "084a8269283f10e2",
-      "title": "Timeshift",
-      "kind": "updated",
-      "at": "2026-11-25T14:22:52.893Z",
-      "version": "pre-release"
-    },
-    {
-      "id": "981b0614129b1b84",
-      "title": "Flycast",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "commit 105324d"
-    },
-    {
-      "id": "c677e44c045871da",
-      "title": "Hollycast",
-      "kind": "added",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "1.3"
-    },
-    {
-      "id": "19f3ab7df7621c8a",
-      "title": "pEMU",
-      "kind": "added",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "7.2"
-    },
-    {
-      "id": "6445a6f5d031bebf",
-      "title": "DrasticDS",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "1.2.2"
-    },
-    {
-      "id": "14a868b72412c4a3",
-      "title": "PPSSPP-NX",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "1.1.2"
-    },
-    {
-      "id": "e4a4b8023fc33ce4",
-      "title": "Vita3K",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "1.4.2"
-    },
-    {
-      "id": "8992eb0a3eb33ab9",
-      "title": "Cemu",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "1.3.3"
-    },
-    {
-      "id": "b74c6608322880f5",
-      "title": "Adventure Time: Card Wars",
-      "kind": "added",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "1.0"
-    },
-    {
-      "id": "54a6d5b872dc1edb",
-      "title": "Asphalt 5 HD",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "0.3.0"
-    },
-    {
-      "id": "328d18ee2f5614f9",
-      "title": "Asphalt 6: Adrenaline",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "0.8.0"
-    },
-    {
-      "id": "f85df3753eae9f97",
-      "title": "Asphalt 7: Heat",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "0.2.0"
-    },
-    {
-      "id": "4a99d2b8990d9d07",
-      "title": "Samurai II: Vengeance",
-      "kind": "added",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "0.1.0"
-    },
-    {
-      "id": "54509ed7448e5aca",
-      "title": "Titan Souls",
-      "kind": "added",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "1.0.1"
-    },
-    {
-      "id": "0018c088dcd3ab97",
-      "title": "Sonic Dream Team (aks796)",
-      "kind": "added",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "1.0.1"
-    },
-    {
-      "id": "c0ddf96956211df5",
-      "title": "Sonic Dream Team (Thorhax)",
-      "kind": "added",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "1.10.3"
-    },
-    {
-      "id": "14de0694d3fd7876",
-      "title": "Teenage Mutant Ninja Turtles",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "1.1.1"
-    },
-    {
-      "id": "186090b7d8479f6a",
-      "title": "The Simpsons (cheviman)",
-      "kind": "added",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "1.0.2"
-    },
-    {
-      "id": "66947fefa68c957b",
-      "title": "The Simpsons (Thorhax)",
-      "kind": "added",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "1.2.0"
-    },
-    {
-      "id": "670e7acfa0ac26d7",
-      "title": "Black",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "0.2.6"
-    },
-    {
-      "id": "9660e6f3dc59fd07",
-      "title": "Jet Set Radio Future",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "0.5.6"
-    },
-    {
-      "id": "148afe9bc604c4db",
-      "title": "Mortal Kombat: Shaolin Monks",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "0.5.0"
-    },
-    {
-      "id": "142beb2fb2f91f5c",
-      "title": "Shadow the Hedgehog",
-      "kind": "added",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "0.5.0"
-    },
-    {
-      "id": "2be82b83f30508d9",
-      "title": "Soulcalibur II",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "0.5.0"
-    },
-    {
-      "id": "7545e0893b4fed25",
-      "title": "Asura's Wrath",
-      "kind": "added",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "1.0.1"
-    },
-    {
-      "id": "da2225a1c9ebd887",
-      "title": "Banjo-Kazooie: Nuts & Bolts",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "1.0.3"
-    },
-    {
-      "id": "2c437ccc982f9a91",
-      "title": "CastleMiner Z",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "0.5.2"
-    },
-    {
-      "id": "9fa8a649bb17b5f2",
-      "title": "Castlevania: Lords of Shadow",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "0.5.1"
-    },
-    {
-      "id": "474b7ccb79b6a9bf",
-      "title": "Culdcept Saga",
-      "kind": "added",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "1.0.1"
-    },
-    {
-      "id": "f25cfdcc838798a8",
-      "title": "Deadpool",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "1.0.1"
-    },
-    {
-      "id": "70906de05db29184",
-      "title": "Dishonored (VibePorter)",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "released"
-    },
-    {
-      "id": "44af616322af7f1e",
-      "title": "Dragon Ball Raging Blast 2",
-      "kind": "added",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "0.2.0"
-    },
-    {
-      "id": "245df38f8f53b1a0",
-      "title": "Dragon Ball Z: Budokai 3 HD (ramonDias07)",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "0.1.56"
-    },
-    {
-      "id": "7cd0f664901616e4",
-      "title": "Final Fantasy XIII",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "1.0.1"
-    },
-    {
-      "id": "a4934cee46107ef4",
-      "title": "Final Fantasy XIII-2",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "1.1.1"
-    },
-    {
-      "id": "30eca5b0ffeda141",
-      "title": "Hard Corps: Uprising",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "0.431 pre-release"
-    },
-    {
-      "id": "2f7c8b43f90774bf",
-      "title": "Mass Effect 2",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "pre-release"
-    },
-    {
-      "id": "de6f1d77adb56e54",
-      "title": "Midnight Club Los Angeles",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "0.3.0-c230"
-    },
-    {
-      "id": "0ecd9010107cdb48",
-      "title": "Nights into Dreams",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "1.0.3"
-    },
-    {
-      "id": "750afe9ebf9fdba3",
-      "title": "Ridge Racer 6",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "1.0.2.1"
-    },
-    {
-      "id": "5cdbabe6232a2572",
-      "title": "Singularity",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "1.0.1"
-    },
-    {
-      "id": "0fca11804e89a155",
-      "title": "Sonic & All-Stars Racing Transformed",
-      "kind": "added",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "1.0.0"
-    },
-    {
-      "id": "83f85d1cb0bd86ea",
-      "title": "Sonic the Hedgehog 4: Episode 1",
-      "kind": "added",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "1.0"
-    },
-    {
-      "id": "f674dd43ddb6d53b",
-      "title": "Sonic the Hedgehog 4: Episode 2",
-      "kind": "added",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "0.5.1"
-    },
-    {
-      "id": "084a8269283f10e2",
-      "title": "Timeshift",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "pre-release"
-    },
-    {
-      "id": "cced88a82e63a71c",
-      "title": "Torchlight (GreenSwampDweller)",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "1.2.0"
-    },
-    {
-      "id": "a3e3a0abc07c08a9",
-      "title": "The Witcher 2: Definitive Edition",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "0.2.0"
-    },
-    {
-      "id": "9063b5770b0cc76c",
-      "title": "X-Men Origins: Wolverine - Uncaged Edition",
-      "kind": "added",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "0.1.16"
-    },
-    {
-      "id": "b2bb9029dbefd303",
-      "title": "GoldenEye 007",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "0.4.0"
-    },
-    {
-      "id": "f38300caa0552e7a",
-      "title": "Mystical Ninja Starring Goemon",
-      "kind": "added",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "1.0.0-alpha.1"
-    },
-    {
-      "id": "e056df1cfa86b88f",
-      "title": "Snowboard Kids 2",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "1.1.0"
-    },
-    {
-      "id": "ece6d81e19acdf77",
-      "title": "Star Wars: Rogue Squadron",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "1.0.1"
-    },
-    {
-      "id": "dae16e10ad310c24",
-      "title": "Metroid: Zero Mission",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "1.4"
-    },
-    {
-      "id": "bbfe2fd42384c1dc",
-      "title": "Sonic Advance",
-      "kind": "added",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "0.5.0"
-    },
-    {
-      "id": "ff1c08609b909b7b",
-      "title": "Mario Kart: Double Dash!",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "2.0.3"
-    },
-    {
-      "id": "92f5e42fa60f473a",
-      "title": "Metal Gear Solid: The Twin Snakes",
-      "kind": "added",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "pre-release"
-    },
-    {
-      "id": "c59953a2c936fb3c",
-      "title": "Metroid Prime 2: Echoes",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "0.5.1"
-    },
-    {
-      "id": "aed7bf5bb9b479ed",
-      "title": "Sonic Riders",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "0.9.0"
-    },
-    {
-      "id": "efaa22a6d9d9ac35",
-      "title": "The SpongeBob SquarePants Movie",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "released"
-    },
-    {
-      "id": "d01b165cbb0db08c",
-      "title": "Starfox Adventures",
-      "kind": "added",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "1.0.0"
-    },
-    {
-      "id": "0f40609ef9b7aa4c",
-      "title": "Mega Man X",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "1.3.0"
-    },
-    {
-      "id": "6809b0e6c7f9fa17",
-      "title": "Super Mario All-Stars",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "1.1.2"
-    },
-    {
-      "id": "afbfbc06fe001313",
-      "title": "Super Mario World",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "1.0.2"
-    },
-    {
-      "id": "140a1e74c508d453",
-      "title": "New Super Mario Bros. Wii (schuler-ph)",
-      "kind": "added",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "0.2.0"
-    },
-    {
-      "id": "f2da9d0c47b66593",
-      "title": "New Super Mario Bros. Wii (timschneeb)",
-      "kind": "added",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "1.0.0"
-    },
-    {
-      "id": "cc08d8858b269a5c",
-      "title": "The Binding of Isaac: Repentance+",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "0.1.0"
-    },
-    {
-      "id": "55743a024c36ff93",
-      "title": "Call of Duty - Black Ops",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "1.1.0"
-    },
-    {
-      "id": "2ef490f837e395e5",
-      "title": "Call of Duty - Black Ops II",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "0.4.1"
-    },
-    {
-      "id": "04bee82d76553444",
-      "title": "Command and Conquer: Red Alert 2",
-      "kind": "added",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "1.4.3"
-    },
-    {
-      "id": "12d807c3387c055f",
-      "title": "Half Life",
-      "kind": "updated",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "4253"
-    },
-    {
-      "id": "d2d495997ce9b855",
-      "title": "Harry Potter and the Chamber of Secrets",
-      "kind": "added",
-      "at": "2026-11-24T14:52:48.874Z",
-      "version": "1.2.0"
     }
   ]
 }
