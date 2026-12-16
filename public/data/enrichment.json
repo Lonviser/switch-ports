@@ -3634,6 +3634,16 @@
       "stars": 5,
       "defaultBranch": "main",
       "checkedAt": "2026-12-16T00:23:01.780Z"
+    },
+    "WarriorCrystal/ABGoNX": {
+      "stars": 2,
+      "defaultBranch": "main",
+      "checkedAt": "2026-12-16T15:24:03.009Z"
+    },
+    "FelipheStival/chaves-kart-nx": {
+      "stars": 1,
+      "defaultBranch": "main",
+      "checkedAt": "2026-12-16T15:24:03.009Z"
     }
   },
   "images": {
@@ -7995,7 +8005,19 @@
       "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/2/22/The_Sims_Coverart.png",
       "source": "Wikipedia · The Sims (video game)",
       "checkedAt": "2026-12-14T20:54:08.446Z"
+    },
+    "elchavokart": {
+      "path": "./assets/covers/ae7575ba8794cad962eb.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/FelipheStival/chaves-kart-nx/main/assets/icon.jpg",
+      "source": "GitHub · FelipheStival/chaves-kart-nx",
+      "checkedAt": "2026-12-16T15:24:03.009Z"
+    },
+    "angrybirdsgo": {
+      "path": "./assets/covers/1fffa77f94bbb943e545.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/a/a3/Angry_birds_go_icon.png",
+      "source": "Wikipedia · Angry Birds Go!",
+      "checkedAt": "2026-12-16T15:24:03.009Z"
     }
   },
-  "checkedAt": "2026-12-16T00:23:01.780Z"
+  "checkedAt": "2026-12-16T15:24:03.009Z"
 }

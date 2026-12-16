@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "source": "https://github.com/robzilla10001/SwitchPorts",
-  "sourceHash": "6c0e58446d09daba12cac03efeb479744293efd9e5733ccb5456e4801de6fc56",
-  "checkedAt": "2026-12-16T00:23:01.546Z",
-  "sourceChangedAt": "2026-12-14T20:54:08.182Z",
+  "sourceHash": "b69863a4e463f0763f9755298880258356d7f61b3882b839bf74a56862b86cd6",
+  "checkedAt": "2026-12-16T15:24:02.775Z",
+  "sourceChangedAt": "2026-12-16T15:24:02.775Z",
   "schedule": "07:17 Europe/Minsk",
   "entries": [
     {
@@ -691,6 +691,25 @@
       "changedAt": "2026-11-02T12:25:35.122Z"
     },
     {
+      "id": "a5b6356568325b44",
+      "title": "Angry Birds Go!",
+      "category": "Android 32bit",
+      "system": "Android 32bit",
+      "kind": "port",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-15",
+      "dateLabel": "15/12/2026",
+      "url": "https://github.com/WarriorCrystal/ABGoNX",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-16T15:24:02.775Z",
+      "changedAt": null
+    },
+    {
       "id": "d13e15f3f0f22d44",
       "title": "Angry Birds Rio",
       "category": "Android 32bit",
@@ -1304,18 +1323,18 @@
       "category": "Android 32bit",
       "system": "Android 32bit",
       "kind": "port",
-      "version": "1.0.0",
-      "updatedAt": "2026-12-13",
-      "dateLabel": "13/12/2026",
+      "version": "1.0.2",
+      "updatedAt": "2026-12-15",
+      "dateLabel": "15/12/2026",
       "url": "https://github.com/Kaays/warband_nx",
       "discussion": null,
       "firmware": "unknown",
       "firmwareUrl": null,
       "status": "listed",
       "markedRecent": true,
-      "readiness": null,
+      "readiness": "completable",
       "firstSeenAt": "2026-12-14T20:54:08.182Z",
-      "changedAt": null
+      "changedAt": "2026-12-16T15:24:02.775Z"
     },
     {
       "id": "bd30aaf6c09afd15",
@@ -6426,6 +6445,25 @@
       "markedRecent": false,
       "readiness": null,
       "firstSeenAt": "2026-12-10T19:42:40.759Z",
+      "changedAt": null
+    },
+    {
+      "id": "bed0223570ed7729",
+      "title": "El Chavo Kart",
+      "category": "Microsoft Xbox 360",
+      "system": "Microsoft Xbox 360",
+      "kind": "port",
+      "version": "0.0.1",
+      "updatedAt": "2026-12-14",
+      "dateLabel": "14/12/2026",
+      "url": "https://github.com/FelipheStival/chaves-kart-nx/blob/main/README.en.md",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-16T15:24:02.775Z",
       "changedAt": null
     },
     {
@@ -13081,6 +13119,27 @@
   ],
   "changes": [
     {
+      "id": "a5b6356568325b44",
+      "title": "Angry Birds Go!",
+      "kind": "added",
+      "at": "2026-12-16T15:24:02.775Z",
+      "version": "1.0.0"
+    },
+    {
+      "id": "71190e27afb02355",
+      "title": "Mount & Blade: Warband",
+      "kind": "updated",
+      "at": "2026-12-16T15:24:02.775Z",
+      "version": "1.0.2"
+    },
+    {
+      "id": "bed0223570ed7729",
+      "title": "El Chavo Kart",
+      "kind": "added",
+      "at": "2026-12-16T15:24:02.775Z",
+      "version": "0.0.1"
+    },
+    {
       "id": "981b0614129b1b84",
       "title": "Flycast",
       "kind": "updated",
@@ -14458,27 +14517,6 @@
       "kind": "updated",
       "at": "2026-12-10T19:42:40.759Z",
       "version": "1.1.6"
-    },
-    {
-      "id": "ff1c08609b909b7b",
-      "title": "Mario Kart: Double Dash!",
-      "kind": "updated",
-      "at": "2026-12-10T19:42:40.759Z",
-      "version": "2.0.8"
-    },
-    {
-      "id": "b613ede0d3c5dc0c",
-      "title": "Phantasy Star Online Episode I & II Plus",
-      "kind": "updated",
-      "at": "2026-12-10T19:42:40.759Z",
-      "version": "1.2.0"
-    },
-    {
-      "id": "29a2b7dfbc6a1c01",
-      "title": "Scooby-Doo! Night of 100 Frights",
-      "kind": "added",
-      "at": "2026-12-10T19:42:40.759Z",
-      "version": "0.1.2"
     }
   ]
 }
