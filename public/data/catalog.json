@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "source": "https://github.com/robzilla10001/SwitchPorts",
-  "sourceHash": "b69863a4e463f0763f9755298880258356d7f61b3882b839bf74a56862b86cd6",
-  "checkedAt": "2026-12-17T10:58:10.101Z",
-  "sourceChangedAt": "2026-12-16T15:24:02.775Z",
+  "sourceHash": "f6fce52afe338b2fdcafe1f9d8c71b41de5d0023c0e2dabe974e51bfa1f688ba",
+  "checkedAt": "2026-12-18T10:33:51.842Z",
+  "sourceChangedAt": "2026-12-18T10:33:51.842Z",
   "schedule": "07:17 Europe/Minsk",
   "entries": [
     {
@@ -3330,6 +3330,25 @@
       "readiness": null,
       "firstSeenAt": "2026-10-21T08:36:47.210Z",
       "changedAt": "2026-12-10T19:42:40.759Z"
+    },
+    {
+      "id": "28e0f40d649a5839",
+      "title": "Mega Man Regeared Up",
+      "category": "Android 64bit",
+      "system": "Android 64bit",
+      "kind": "port",
+      "version": "0.3.4",
+      "updatedAt": "2026-12-16",
+      "dateLabel": "16/12/2026",
+      "url": "https://github.com/slashieeee/megamangg_nx",
+      "discussion": null,
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-18T10:33:51.842Z",
+      "changedAt": null
     },
     {
       "id": "41c0c8ca02690526",
@@ -13119,6 +13138,13 @@
   ],
   "changes": [
     {
+      "id": "28e0f40d649a5839",
+      "title": "Mega Man Regeared Up",
+      "kind": "added",
+      "at": "2026-12-18T10:33:51.842Z",
+      "version": "0.3.4"
+    },
+    {
       "id": "a5b6356568325b44",
       "title": "Angry Birds Go!",
       "kind": "added",
@@ -14510,13 +14536,6 @@
       "kind": "updated",
       "at": "2026-12-10T19:42:40.759Z",
       "version": "0.2.0"
-    },
-    {
-      "id": "2b6314a02ef1d9bb",
-      "title": "The Legend of Zelda:Twilight Princess (Alexgg1014)",
-      "kind": "updated",
-      "at": "2026-12-10T19:42:40.759Z",
-      "version": "1.1.6"
     }
   ]
 }
