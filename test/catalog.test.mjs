@@ -1,6 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {compareProjects, imageKey, repositoryKey} from '../public/catalog-utils.js';
+import {matchesReadiness, compareProjects, imageKey, repositoryKey} from '../public/catalog-utils.js';
 import {imageScore} from '../scripts/enrichment-utils.mjs';
 test('default popularity puts stars ahead of recency and missing data below real zero',()=>{
   const entries=[{title:'Missing',stars:null,updatedAt:'2026-10-20'},{title:'Small',stars:0,updatedAt:'2026-10-19'},{title:'Popular',stars:150,updatedAt:'2020-01-01'},{title:'Medium',stars:12,updatedAt:'2026-10-21'}];
@@ -21,4 +21,18 @@ test('project icons are preferred over screenshots and unrelated dependency asse
   assert.ok(imageScore('switch/icon.jpg')>imageScore('docs/screenshot.png'));
   assert.equal(imageScore('third_party/icon.png'),0);
   assert.equal(imageScore('README.md'),0);
+});
+
+test('a newly listed port can have an older release',()=>{
+  const existing={title:'A',updatedAt:'2026-12-10',firstSeenAt:'2026-11-01'};
+  const added={title:'B',updatedAt:'2025-01-02',firstSeenAt:'2026-12-12'};
+  assert.ok(compareProjects(added,existing,'added')<0);
+  assert.ok(compareProjects(added,existing,'updated')>0);
+});
+test('readiness keeps unknown and unplayable projects separate',()=>{
+  const entries=[null,'unplayable','playable','completable','feature-complete'];
+  const list=filter=>entries.filter(readiness=>matchesReadiness({readiness},filter));
+  assert.deepEqual(list('unknown'),[null]);
+  assert.deepEqual(list('complete'),['completable','feature-complete']);
+  assert.deepEqual(list('playable'),['playable','completable','feature-complete']);
 });

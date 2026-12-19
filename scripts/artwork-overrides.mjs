@@ -1,5 +1,6 @@
 // Explicit matches for ambiguous names, combined entries, and artwork outside the source repository.
 export default [
+  {title:'Mega Man Regeared Up',url:'https://img.itch.zone/aW1nLzMzOTc3Njg5LnBuZw==/original/qTwgrs.png',source:'Restart Team · itch.io'},
   {title:'Tico',url:'https://raw.githubusercontent.com/ticohq/tico/HEAD/images/homescreen.webp',source:'Tico · official project screenshot'},
   {title:'System22-nx',url:'https://github.com/user-attachments/assets/e8ca68d1-fcc5-4a26-be98-a2cb9bb628bc',source:'System22 NX · official project screenshot'},
   {title:'YabaSanshiro',wiki:'Sega Saturn'},

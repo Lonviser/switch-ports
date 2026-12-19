@@ -1,4 +1,4 @@
-import { imageKey, repositoryKey, compareProjects } from './catalog-utils.js';
+import { imageKey, repositoryKey, compareProjects, matchesReadiness } from './catalog-utils.js';
 const $ = selector => document.querySelector(selector);
 const escape = value => String(value ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const safeUrl = url => { try { const u = new URL(url); return ['https:', 'http:'].includes(u.protocol) ? escape(u.href) : '#'; } catch { return '#'; } };
@@ -11,7 +11,7 @@ const palettes = [['#d9dfc5','#475938'],['#d9cebf','#6c533e'],['#d1dce3','#415c6
 const params = new URLSearchParams(location.search);
 let favorites;
 try { favorites = new Set(JSON.parse(localStorage.getItem('switch-ports:favorites') || '[]')); } catch { favorites = new Set(); }
-const state = { q: params.get('q') || '', category: params.get('platform') || '', view: ['all','recent','favorites'].includes(params.get('view')) ? params.get('view') : 'all', kind: ['all','port','emulator'].includes(params.get('type')) ? params.get('type') : 'all', firmware: params.get('fw') === '21', sort: ['popular','updated','oldest','title'].includes(params.get('sort')) ? params.get('sort') : 'popular', limit: 18 };
+const state = { q: params.get('q') || '', category: params.get('platform') || '', view: ['all','recent','favorites'].includes(params.get('view')) ? params.get('view') : 'all', kind: ['all','port','emulator'].includes(params.get('type')) ? params.get('type') : 'all', firmware: params.get('fw') === '21', ready: ['complete','playable','unknown'].includes(params.get('ready')) ? params.get('ready') : '', sort: ['added','popular','updated','oldest','title'].includes(params.get('sort')) ? params.get('sort') : 'popular', limit: 18 };
 let catalog = null, enrichment = {images:{},repositories:{}}, filtered = [], trigger = null, toastTimer;
 const PAGE_SIZE = 18;
 const normalize = text => text.toLocaleLowerCase().normalize('NFKD').replace(/\p{M}/gu,'').replace(/[^\p{L}\p{N}]/gu,'');
@@ -49,19 +49,20 @@ function card(entry) {
     <div class="card-body"><button class="card-title" data-detail="${entry.id}" title="${escape(entry.title)}">${escape(entry.title)}</button>
     <p class="card-author"><span>${escape(author(entry))}</span><b class="stars" title="${entry.stars === null ? 'Нет данных о звёздах GitHub' : 'Звёзды репозитория на GitHub'}">★ ${entry.stars === null ? '—' : entry.stars.toLocaleString('ru-RU')}</b></p>
     <div class="card-meta"><span class="version" title="Версия в источнике: ${escape(entry.version)}">${escape(entry.version || 'Без версии')}</span><time ${entry.updatedAt ? `datetime="${entry.updatedAt}"` : ''}>${entry.updatedAt ? formatDate(entry.updatedAt) : entry.dateLabel === 'nightly' ? 'Nightly-сборки' : 'Нет даты'}</time></div>
-    <div class="card-bottom"><span class="status ${status}">${statusLabel}</span><button class="project-button" data-detail="${entry.id}">Подробнее <span>↗</span></button></div></div></article>`;
+    <div class="card-bottom"><span class="status ${status}">${readinessLabels[entry.readiness] || statusLabel}</span><button class="project-button" data-detail="${entry.id}">Подробнее <span>↗</span></button></div></div></article>`;
 }
 function toast(message) { clearTimeout(toastTimer); $('#toast').textContent = message; $('#toast').classList.add('visible'); toastTimer = setTimeout(() => $('#toast').classList.remove('visible'), 3000); }
 function syncFavorites() { $('#favorite-count').textContent = favorites.size; $('#sidebar-favorite-count').textContent = favorites.size; }
 function writeUrl() {
   const p = new URLSearchParams();
+  if (state.ready) p.set('ready',state.ready);
   if (state.q) p.set('q',state.q); if (state.category) p.set('platform',state.category); if (state.view !== 'all') p.set('view',state.view); if (state.kind !== 'all') p.set('type',state.kind); if (state.firmware) p.set('fw','21'); if (state.sort !== 'popular') p.set('sort',state.sort);
   history.replaceState(null,'',`${location.pathname}${p.size ? '?' + p : ''}${location.hash}`);
 }
 function render() {
   if (!catalog) return;
   const q = normalize(state.q);
-  filtered = catalog.entries.filter(e => (!q || normalize(`${e.title} ${author(e)} ${e.category} ${labels[e.category] || ''} ${e.system}`).includes(q)) && (!state.category || e.category === state.category) && (state.kind === 'all' || e.kind === state.kind) && (!state.firmware || e.firmware === 'yes') && (state.view === 'all' || (state.view === 'favorites' ? favorites.has(e.id) : isRecent(e))));
+  filtered = catalog.entries.filter(e => matchesReadiness(e,state.ready) && (!q || normalize(`${e.title} ${author(e)} ${e.category} ${labels[e.category] || ''} ${e.system}`).includes(q)) && (!state.category || e.category === state.category) && (state.kind === 'all' || e.kind === state.kind) && (!state.firmware || e.firmware === 'yes') && (state.view === 'all' || (state.view === 'favorites' ? favorites.has(e.id) : isRecent(e))));
   filtered.sort((a,b) => compareProjects(a,b,state.sort));
   const shown = filtered.slice(0,state.limit);
   $('#cards').innerHTML = shown.map(card).join('');
@@ -71,7 +72,9 @@ function render() {
   $('#results-count').textContent = `Найдено проектов: ${filtered.length}`;
   $('#shown-count').textContent = filtered.length ? `Показано ${shown.length} из ${filtered.length} проектов` : '';
   $('#load-more').hidden = state.limit >= filtered.length;
-  $('#reset').hidden = !state.q && !state.category && state.view === 'all' && state.kind === 'all' && !state.firmware;
+  $('#ready').value = state.ready;
+  $('#mobile-platform').value = state.category;
+  $('#reset').hidden = !state.ready && state.sort === 'popular' && !state.q && !state.category && state.view === 'all' && state.kind === 'all' && !state.firmware;
   $('#firmware-filter').setAttribute('aria-pressed',state.firmware);
   $('#search').value = state.q; $('#sort').value = state.sort;
   $('#popularity-note').hidden=state.sort!=='popular';
@@ -80,7 +83,7 @@ function render() {
   document.querySelectorAll('[data-platform]').forEach(b => { b.classList.toggle('active',b.dataset.platform === state.category); b.setAttribute('aria-pressed',b.dataset.platform === state.category); });
   syncFavorites(); writeUrl();
 }
-function reset() { Object.assign(state,{q:'',category:'',view:'all',kind:'all',firmware:false,sort:'popular',limit:PAGE_SIZE}); render(); }
+function reset() { Object.assign(state,{q:'',category:'',view:'all',kind:'all',firmware:false,ready:'',sort:'popular',limit:PAGE_SIZE}); render(); }
 function showDialog(content) { trigger = document.activeElement; $('#dialog-content').innerHTML = content; $('#detail-dialog').showModal(); $('#detail-dialog').scrollTop = 0; }
 function showDetails(id) {
   const e = catalog.entries.find(e => e.id === id); if (!e) return;
@@ -107,13 +110,25 @@ document.addEventListener('click', event => {
   const kind = event.target.closest('[data-kind]'); if (kind) { state.kind = kind.dataset.kind; state.limit = PAGE_SIZE; render(); }
   const cat = event.target.closest('[data-platform]'); if (cat) { state.category = cat.dataset.platform; state.limit = PAGE_SIZE; render(); }
 });
+for (const [id,key] of [['#ready','ready'],['#mobile-platform','category'],['#sort','sort']]) {
+  $(id).addEventListener('change', event => {
+    state[key] = event.target.value;
+    state.limit = PAGE_SIZE;
+    render();
+  });
+}
+$('#browse-new').addEventListener('click', () => {
+  Object.assign(state,{view:'all',kind:'port',sort:'added',ready:'',q:'',category:'',firmware:false,limit:PAGE_SIZE});
+  render();
+  $('#catalog').scrollIntoView();
+});
 $('#search').addEventListener('input',event => { state.q = event.target.value; state.limit = PAGE_SIZE; render(); });
-$('#sort').addEventListener('change',event => { state.sort = event.target.value; render(); });
+
 $('#firmware-filter').addEventListener('click',() => { state.firmware = !state.firmware; state.limit = PAGE_SIZE; render(); });
 $('#reset').addEventListener('click',reset); $('#empty-reset').addEventListener('click',reset);
 $('#load-more').addEventListener('click',() => { const firstNewId = filtered[state.limit]?.id; state.limit += PAGE_SIZE; render(); if(firstNewId) document.querySelector(`[data-detail="${firstNewId}"]`)?.focus({preventScroll:true}); });
-$('#nav-favorites').addEventListener('click',() => { Object.assign(state,{view:'favorites',q:'',category:'',kind:'all',firmware:false,limit:PAGE_SIZE}); render(); $('#catalog').scrollIntoView({behavior:'smooth'}); });
-$('#nav-updates').addEventListener('click',() => { Object.assign(state,{view:'recent',q:'',category:'',kind:'all',firmware:false,limit:PAGE_SIZE}); render(); $('#catalog').scrollIntoView({behavior:'smooth'}); });
+$('#nav-favorites').addEventListener('click',() => { Object.assign(state,{view:'favorites',q:'',category:'',kind:'all',firmware:false,ready:'',limit:PAGE_SIZE}); render(); $('#catalog').scrollIntoView({behavior:'smooth'}); });
+$('#nav-updates').addEventListener('click',() => { Object.assign(state,{view:'recent',q:'',category:'',kind:'all',firmware:false,ready:'',limit:PAGE_SIZE}); render(); $('#catalog').scrollIntoView({behavior:'smooth'}); });
 $('#about-button').addEventListener('click',showInfo); $('#sync-info').addEventListener('click',showInfo);
 $('.dialog-close').addEventListener('click',() => $('#detail-dialog').close());
 $('#detail-dialog').addEventListener('click',event => { const r = $('#detail-dialog').getBoundingClientRect(); if (event.target === $('#detail-dialog') && (event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom)) $('#detail-dialog').close(); });
@@ -136,7 +151,14 @@ try {
   for(const entry of catalog.entries) entry.stars=enrichment.repositories[repositoryKey(entry.url)]?.stars ?? null;
   const categories = [...new Set(catalog.entries.map(e => e.category))];
   if (state.category && !categories.includes(state.category)) state.category = '';
-  $('#platforms').innerHTML = `<button data-platform="" class="active"><span>Все платформы</span><span>${categories.length}</span></button>` + categories.map(c => `<button data-platform="${escape(c)}"><span>${escape(labels[c] || c)}</span><span>${catalog.entries.filter(e => e.category === c).length}</span></button>`).join('');
+  const latest = catalog.entries.filter(e => e.kind === 'port' && e.firstSeenAt)
+    .sort((a,b) => compareProjects(a,b,'added')).slice(0,5);
+  $('#latest').innerHTML = latest.map(e => `<button data-detail="${e.id}" class="arrival">
+    ${art(e)}<span><small>${escape(platform(e))}</small><strong>${escape(e.title)}</strong></span></button>`).join('');
+  $('.arrivals').hidden = !latest.length;
+  $('#mobile-platform').add(new Option('Все платформы',''));
+  for (const c of categories) $('#mobile-platform').add(new Option(labels[c] || c,c));
+  $('#platforms').innerHTML = `<button data-platform="" class="active"><span>Все платформы</span><span>${catalog.entries.length}</span></button>` + categories.map(c => `<button data-platform="${escape(c)}"><span>${escape(labels[c] || c)}</span><span>${catalog.entries.filter(e => e.category === c).length}</span></button>`).join('');
   $('#total-stat').textContent = catalog.entries.length; $('#all-count').textContent = catalog.entries.length;
   $('#platform-stat').textContent = categories.length; $('#week-stat').textContent = catalog.entries.filter(isRecent).length;
   const stale = Date.now() - new Date(catalog.checkedAt) > 36 * 3600000;

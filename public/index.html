@@ -8,7 +8,7 @@
   <title>Switch / Ports — каталог портов и эмуляторов</title>
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./style.css">
-  <link rel="stylesheet" href="./refinements.css?v=20261021-stats-cards">
+  <link rel="stylesheet" href="./refinements.css?v=arrivals-1">
   <script type="module" src="./app.js"></script>
 </head>
 <body>
@@ -20,12 +20,16 @@
 
   <main>
     <section class="stats-strip wrap" aria-label="Статистика каталога">
-      <div class="stat"><svg class="stat-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><strong id="total-stat">—</strong><span>портов и эмуляторов</span></div>
-      <div class="stat"><svg class="stat-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 21h8M12 16v5"/></svg><strong id="platform-stat">—</strong><span>платформ в каталоге</span></div>
-      <div class="stat stat-recent"><svg class="stat-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m13 3-8 11h6l-1 7 9-12h-7l1-6Z"/></svg><strong id="week-stat">—</strong><span>обновлены за 7 дней</span></div>
+      <div class="stat"><svg class="stat-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><strong id="total-stat">—</strong><span>проектов</span></div>
+      <div class="stat"><svg class="stat-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 21h8M12 16v5"/></svg><strong id="platform-stat">—</strong><span>платформ</span></div>
+      <div class="stat stat-recent"><svg class="stat-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m13 3-8 11h6l-1 7 9-12h-7l1-6Z"/></svg><strong id="week-stat">—</strong><span>за 7 дней</span></div>
       <button class="sync-stat" id="sync-info"><span class="sync-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M6.1 6.1A8 8 0 0 1 20 12M4 12a8 8 0 0 0 13.9 5.9"/></svg></span><span><b id="sync-label">Загружаем каталог</b><small id="sync-date">Ежедневно · 07:17 по Минску</small></span><span class="sync-arrow" aria-hidden="true">↗</span></button>
     </section>
 
+    <section class="arrivals wrap" hidden aria-labelledby="latest-title">
+      <div class="arrival-head"><h2 id="latest-title">Новые порты</h2><button id="browse-new">Все по дате добавления →</button></div>
+      <div id="latest"></div>
+    </section>
     <section class="catalog-section wrap" id="catalog" aria-labelledby="catalog-title">
       <div class="section-heading"><h1 id="catalog-title">Каталог портов и эмуляторов</h1></div>
       <div class="catalog-layout">
@@ -33,7 +37,7 @@
           <div class="sidebar-label">БИБЛИОТЕКА</div>
           <div class="view-filters" id="view-filters">
             <button data-view="all" class="active"><span>▦ &nbsp; Все проекты</span><span id="all-count">—</span></button>
-            <button data-view="recent"><span>↻ &nbsp; Свежие обновления</span><span class="new-dot"></span></button>
+            <button data-view="recent"><span>↻ &nbsp; За 7 дней</span><span class="new-dot"></span></button>
             <button data-view="favorites"><span>♡ &nbsp; Избранное</span><span id="sidebar-favorite-count">0</span></button>
           </div>
           <div class="sidebar-label platform-label">ИСХОДНАЯ ПЛАТФОРМА</div>
@@ -43,7 +47,11 @@
 
         <div class="catalog-main">
           <div class="search-row"><label class="search-box"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Название игры, автор или платформа…" aria-label="Поиск проектов"><kbd>/</kbd></label><button class="filter-toggle" id="firmware-filter" aria-pressed="false" hidden><span>☷</span> FW 21+ <i></i></button></div>
-          <div class="catalog-toolbar"><div class="type-tabs" id="type-tabs"><button data-kind="all" class="active">Все</button><button data-kind="port">Порты игр</button><button data-kind="emulator">Эмуляторы</button></div><label class="sort-label" title="Популярность — число звёзд GitHub у проекта"><span class="sr-only">Сортировка</span><select id="sort"><option value="popular">По популярности</option><option value="updated">Сначала новые</option><option value="title">По названию: А–Я</option><option value="oldest">Сначала старые</option></select></label></div>
+          <div class="catalog-toolbar"><div class="type-tabs" id="type-tabs"><button data-kind="all" class="active">Все</button><button data-kind="port">Порты игр</button><button data-kind="emulator">Эмуляторы</button></div><label class="sort-label" title="Популярность — число звёзд GitHub у проекта"><span class="sr-only">Сортировка</span><select id="sort"><option value="popular">По популярности</option><option value="added">Недавно добавленные</option><option value="updated">Недавно обновлённые</option><option value="title">По названию: А–Я</option><option value="oldest">Сначала старые</option></select></label></div>
+          <div class="selectors">
+            <select id="mobile-platform" aria-label="Исходная платформа"></select>
+            <select id="ready" aria-label="Готовность проекта"><option value="">Любая готовность</option><option value="playable">Можно играть или пройти</option><option value="complete">Можно пройти</option><option value="unknown">Готовность не указана</option></select>
+          </div>
           <div class="results-line"><span id="results-count" role="status" aria-live="polite">Загружаем проекты…</span><button id="reset" hidden>Сбросить фильтры ×</button></div>
           <p class="popularity-note" id="popularity-note"><span>★</span> Популярность — число звёзд проекта на GitHub</p>
           <div class="cards-grid" id="cards" aria-busy="true"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></div>
