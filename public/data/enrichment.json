@@ -3649,6 +3649,61 @@
       "stars": 3,
       "defaultBranch": "main",
       "checkedAt": "2026-12-19T10:03:24.769Z"
+    },
+    "traumzip/Ounce2NX": {
+      "stars": 789,
+      "defaultBranch": "main",
+      "checkedAt": "2026-12-19T10:44:16.030Z"
+    },
+    "Rinnegatamante/HCL-Switch": {
+      "stars": 12,
+      "defaultBranch": "master",
+      "checkedAt": "2026-12-19T10:44:16.030Z"
+    },
+    "TooTallNate/switch-2048": {
+      "stars": 1,
+      "defaultBranch": "main",
+      "checkedAt": "2026-12-19T10:44:16.030Z"
+    },
+    "dannyboyjaros/switchclassof09": {
+      "stars": 2,
+      "defaultBranch": "main",
+      "checkedAt": "2026-12-19T10:44:16.030Z"
+    },
+    "danifunker/ioq3": {
+      "stars": 1,
+      "defaultBranch": "master",
+      "checkedAt": "2026-12-19T10:44:16.030Z"
+    },
+    "faithvoid/GodotNXPorts": {
+      "stars": 14,
+      "defaultBranch": "main",
+      "checkedAt": "2026-12-19T10:44:16.030Z"
+    },
+    "faithvoid/VoyagerNX": {
+      "stars": 8,
+      "defaultBranch": "main",
+      "checkedAt": "2026-12-19T10:44:16.030Z"
+    },
+    "faithvoid/OpenArenaNX": {
+      "stars": 12,
+      "defaultBranch": "main",
+      "checkedAt": "2026-12-19T10:44:16.030Z"
+    },
+    "retronx-team/supermariowar-nx": {
+      "stars": 35,
+      "defaultBranch": "master",
+      "checkedAt": "2026-12-19T10:44:16.030Z"
+    },
+    "Craftyawesome/SRB2": {
+      "stars": 9,
+      "defaultBranch": "switch-port-2.2.15",
+      "checkedAt": "2026-12-19T10:44:16.030Z"
+    },
+    "KeeganatorP/wiiero-switch": {
+      "stars": 5,
+      "defaultBranch": "master",
+      "checkedAt": "2026-12-19T10:44:16.030Z"
     }
   },
   "images": {
@@ -8077,7 +8132,43 @@
       "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/6/6d/Srb2_22_title.png",
       "source": "Wikipedia · Sonic Robo Blast 2",
       "checkedAt": "2026-12-19T10:41:32.679Z"
+    },
+    "hclswitch": {
+      "path": "./assets/covers/9083ec0cd8b100428ee1.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/Rinnegatamante/HCL-Switch/master/icon.jpg",
+      "source": "GitHub · Rinnegatamante/HCL-Switch",
+      "checkedAt": "2026-12-19T10:44:16.030Z"
+    },
+    "openarenanx": {
+      "path": "./assets/covers/6eaa92902a79ffa7f330.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/faithvoid/OpenArenaNX/main/icon.jpg",
+      "source": "GitHub · faithvoid/OpenArenaNX",
+      "checkedAt": "2026-12-19T10:44:16.030Z"
+    },
+    "ioquake3nx": {
+      "path": "./assets/covers/eeda42e5aebd8a72249b.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/danifunker/ioq3/master/icon.jpg",
+      "source": "GitHub · danifunker/ioq3",
+      "checkedAt": "2026-12-19T10:44:16.030Z"
+    },
+    "supermariowarnx": {
+      "path": "./assets/covers/9a828aa4dcba9c21f007.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/retronx-team/supermariowar-nx/master/icon.jpg",
+      "source": "GitHub · retronx-team/supermariowar-nx",
+      "checkedAt": "2026-12-19T10:44:16.030Z"
+    },
+    "voyagernx": {
+      "path": "./assets/covers/27d64450f22fcf9c72cf.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/faithvoid/VoyagerNX/main/icon.jpg",
+      "source": "GitHub · faithvoid/VoyagerNX",
+      "checkedAt": "2026-12-19T10:44:16.030Z"
+    },
+    "wiiero": {
+      "path": "./assets/covers/141420569f77868b0996.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/KeeganatorP/wiiero-switch/master/icon.jpg",
+      "source": "GitHub · KeeganatorP/wiiero-switch",
+      "checkedAt": "2026-12-19T10:44:16.030Z"
     }
   },
-  "checkedAt": "2026-12-19T10:41:32.679Z"
+  "checkedAt": "2026-12-19T10:44:16.030Z"
 }
