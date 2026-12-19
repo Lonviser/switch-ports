@@ -1,3 +1,4 @@
+import {discover, mergePorts} from './discovery.mjs';
 import { readFile, writeFile, mkdir, rename } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { parseReadme, SOURCE, RAW_SOURCE } from './parser.mjs';
@@ -14,25 +15,29 @@ for (let attempt = 0; attempt < 3; attempt++) {
   } catch (error) { if (attempt === 2) throw error; await new Promise(r => setTimeout(r, 1000 * (attempt + 1))); }
 }
 const markdown = await response.text();
-const entries = parseReadme(markdown);
-if (entries.length < 100 || (previous && entries.length < previous.entries.length * 0.8)) throw new Error('Source validation failed: unexpected catalogue size. Published data is preserved.');
-if (new Set(entries.map(e => e.category)).size < 5) throw new Error('Source validation failed: missing categories');
+const base = parseReadme(markdown);
+if (base.length < 100 || (previous && base.length < previous.entries.filter(e=>!e.feed).length * 0.8)) throw new Error('Source validation failed: unexpected catalogue size. Published data is preserved.');
+if (new Set(base.map(e => e.category)).size < 5) throw new Error('Source validation failed: missing categories');
 const now = new Date().toISOString();
+const snapshots = await discover(previous,now);
+const entries = mergePorts(base,snapshots.flatMap(s=>s.entries));
+const feeds = snapshots.map(({feed,checkedAt,stale})=>({feed,checkedAt,stale,count:entries.filter(e=>e.feed===feed).length}));
+const hash = createHash('sha256').update(markdown).update(JSON.stringify(entries.slice(base.length))).digest('hex');
 const old = new Map((previous?.entries || []).map(e => [e.id, e]));
 const changes = [];
 for (const entry of entries) {
   const before = old.get(entry.id);
   entry.firstSeenAt = before?.firstSeenAt || now;
   const changed = before && (
-    ['version', 'updatedAt', 'status'].some(k => entry[k] !== before[k]) ||
+    ['title','version','updatedAt','status','experimental','boost','minFirmware'].some(k => entry[k] !== before[k]) ||
     (entry.readiness ?? null) !== (before.readiness ?? null) ||
     (!Object.hasOwn(entry, 'readiness') && !Object.hasOwn(before, 'readiness') && entry.firmware !== before.firmware)
   );
   entry.changedAt = changed ? now : before?.changedAt || null;
   if (previous && (!before || changed)) changes.push({ id: entry.id, title: entry.title, kind: before ? 'updated' : 'added', at: now, version: entry.version });
 }
-const hash = createHash('sha256').update(markdown).digest('hex');
-const data = { schemaVersion: 1, source: SOURCE, sourceHash: hash, checkedAt: now, sourceChangedAt: previous?.sourceHash === hash ? previous.sourceChangedAt : now, schedule: '07:17 Europe/Minsk', entries, changes: [...changes, ...(previous?.changes || [])].slice(0, 200) };
+
+const data = { schemaVersion: 1, feeds, source: SOURCE, sourceHash: hash, checkedAt: now, sourceChangedAt: previous?.sourceHash === hash ? previous.sourceChangedAt : now, schedule: '07:17 Europe/Minsk', entries, changes: [...changes, ...(previous?.changes || [])].slice(0, 200) };
 await mkdir(new URL('../public/data/', import.meta.url), { recursive: true });
 await writeFile(new URL(`${path.href}.tmp`), JSON.stringify(data, null, 2) + '\n');
 await rename(new URL(`${path.href}.tmp`), path);

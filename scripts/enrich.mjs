@@ -54,6 +54,21 @@ async function saveImage(entry,url,source) {
   cache.images[key]={path:`./assets/covers/${file}`,sourceUrl:url,source,checkedAt:now};
   downloaded++;
 }
+// Profiles share a repository, so use the individual game pages for their covers.
+await pool(catalog.entries.filter(e=>e.feed==='Ounce2NX'),async entry=>{
+  if(cache.images[entry.id])return;
+  const slug=normalizeSlug(entry.title);
+  try{
+    const page='https://www.nintendo.com/us/store/products/'+slug+'-switch-2/';
+    const response=await fetch(page,{signal:AbortSignal.timeout(12000)});
+    if(!response.ok || !response.url.includes('/'+slug+'-switch-2/'))return;
+    const url=(await response.text()).match(/<meta property="og:image"[^>]*content="(https:\/\/assets\.nintendo\.com\/[^"]+)"/i)?.[1];
+    if(url?.includes('/software/switch2/'))await saveImage({...entry,artKey:entry.id},url,'Nintendo · '+entry.title);
+  }catch(error){console.warn(entry.title,error.message);}
+},2);
+function normalizeSlug(title) {
+  return title.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^a-z0-9]+/g,'-');
+}
 await pool(overrides,async override=>{
   const entry=catalog.entries.find(e=>e.title===override.title && (!override.category || e.category===override.category));
   if(!entry)return;
@@ -75,6 +90,7 @@ await pool(groups,async entry=>{
   const key=normalizeTitle(entry.title);
   if(cache.images[entry.id])return;
   if(cache.images[key]?.path) {try{await access('public/'+cache.images[key].path.slice(2));return;}catch{}}
+  if(entry.feed==='Ounce2NX')return;
   const repo=githubRepo(entry.url);
   if(!repo) return;
   const branch=cache.repositories[repo]?.defaultBranch || 'HEAD';

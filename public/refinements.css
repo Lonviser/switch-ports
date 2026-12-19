@@ -102,3 +102,11 @@
  .card-meta{flex-wrap:wrap;gap:4px}
  .card-bottom .project-button{display:none}
 }
+
+.source-links{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 18px;font-size:13px}
+.source-links a{padding:10px 14px;border:1px solid #c9d4bd;border-radius:20px;background:#fff;font-weight:550}
+.source-links b{margin-left:6px;color:#527434}
+.source-links a:hover,.source-links [aria-current=true]{background:#d6f3a5;border-color:#acc878}
+.source-links button{margin-left:auto;color:#456032;padding:8px 0}
+.feed-note{font-size:14px;line-height:1.55;margin:0 0 18px;color:#394636}
+@media(max-width:600px){.source-links{font-size:11px;gap:5px;margin-bottom:10px}.source-links a{padding:10px}.source-links button{margin:0}}

@@ -3,7 +3,7 @@ const $ = selector => document.querySelector(selector);
 const escape = value => String(value ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const safeUrl = url => { try { const u = new URL(url); return ['https:', 'http:'].includes(u.protocol) ? escape(u.href) : '#'; } catch { return '#'; } };
 const external = (url, label, cls = 'secondary-button') => `<a class="${cls}" href="${safeUrl(url)}" target="_blank" rel="noopener noreferrer">${label} ↗</a>`;
-const labels = { 'Emulators': 'Эмуляторы', 'Android 32bit': 'Android · 32 bit', 'Android 64bit': 'Android · 64 bit', 'Arcade': 'Аркадные автоматы', 'Nintendo Gameboy': 'Game Boy', 'Nintendo Gameboy Color': 'Game Boy Color', 'Nintendo Gameboy Advance': 'Game Boy Advance', 'Nintendo GameCube': 'GameCube', 'Sega Genesis': 'SEGA Mega Drive', 'Nintendo 64': 'Nintendo 64', 'PC': 'PC', 'Sony Playstation': 'PlayStation', 'Sony Playstation 2': 'PlayStation 2', 'Super Nintendo Entertainment System': 'Super Nintendo', 'Microsoft Xbox': 'Xbox', 'Microsoft Xbox 360': 'Xbox 360', 'Nintendo Wii U': 'Wii U' };
+const labels = { Homebrew:'HB App Store', 'Nintendo Switch 2':'Switch 2', 'Emulators': 'Эмуляторы', 'Android 32bit': 'Android · 32 bit', 'Android 64bit': 'Android · 64 bit', 'Arcade': 'Аркадные автоматы', 'Nintendo Gameboy': 'Game Boy', 'Nintendo Gameboy Color': 'Game Boy Color', 'Nintendo Gameboy Advance': 'Game Boy Advance', 'Nintendo GameCube': 'GameCube', 'Sega Genesis': 'SEGA Mega Drive', 'Nintendo 64': 'Nintendo 64', 'PC': 'PC', 'Sony Playstation': 'PlayStation', 'Sony Playstation 2': 'PlayStation 2', 'Super Nintendo Entertainment System': 'Super Nintendo', 'Microsoft Xbox': 'Xbox', 'Microsoft Xbox 360': 'Xbox 360', 'Nintendo Wii U': 'Wii U' };
 const covers = [
   [/^half[ -]life$/i, 'half-life'], [/^sonic adventure 2$/i, 'sonic'], [/^torchlight$/i, 'torchlight'], [/^ultra street fighter iv$/i, 'street-fighter'], [/^space hulk$/i, 'space-hulk'], [/^flatout 2$/i, 'flatout'], [/^space channel 5: part 2$/i, 'space-channel'], [/^quake$/i, 'quake'], [/^quake ii$/i, 'quake2'], [/^doom$/i, 'doom'], [/^duke nukem 3d$/i, 'duke'], [/^return to castle wolfenstein$/i, 'wolfenstein'], [/^star wars.*jedi.*outcast/i, 'jedi'], [/^baldur.*gate.*dark alliance$/i, 'dark-alliance'], [/^max payne$/i, 'max-payne'], [/^rollercoaster tycoon 2$/i, 'rct2'], [/^stone story rpg$/i, 'stone-story'], [/^undertale yellow$/i, null]
 ];
@@ -32,7 +32,9 @@ const readinessLabels = {
   completable: 'Можно пройти',
   'feature-complete': 'Все основные функции готовы'
 };
-const statusInfo = entry => entry.status === 'archived' ? ['archived','Архивный проект'] : entry.status === 'inactive' ? ['inactive','Нет активности¹'] : isRecent(entry) ? ['recent','Обновлён недавно'] : ['listed','В каталоге'];
+const statusInfo = entry => entry.feed==='Ounce2NX'
+  ? (entry.experimental ? ['inactive','Экспериментально'] : ['listed','В разработке'])
+  : entry.status === 'archived' ? ['archived','Архивный проект'] : entry.status === 'inactive' ? ['inactive','Нет активности¹'] : isRecent(entry) ? ['recent','Обновлён недавно'] : ['listed','В каталоге'];
 function art(entry) {
   const image = enrichment.images[entry.id] || enrichment.images[imageKey(entry.title)];
   if (image?.path) return `<img src="${safeUrl(new URL(image.path,location.href))}" alt="" loading="lazy" decoding="async" class="game-art">`;
@@ -42,13 +44,14 @@ function art(entry) {
   return `<div class="cover-placeholder" style="--cover-bg:${palettes[index][0]};--cover-ink:${palettes[index][1]}"><small>${entry.kind === 'emulator' ? 'EMULATION / NINTENDO SWITCH' : 'HOMEBREW / NINTENDO SWITCH'}</small><strong>${escape(entry.title)}</strong></div>`;
 }
 function card(entry) {
+  const profile = entry.feed === 'Ounce2NX';
   const [status, statusLabel] = statusInfo(entry), saved = favorites.has(entry.id);
   return `<article class="card">
     <button class="card-cover" data-detail="${entry.id}" aria-label="Подробнее: ${escape(entry.title)}">${art(entry)}<span class="cover-platform">${escape(platform(entry))}</span></button>
     <button class="favorite-button ${saved ? 'saved' : ''}" data-favorite="${entry.id}" aria-pressed="${saved}" aria-label="${saved ? 'Убрать из избранного' : 'В избранное'}: ${escape(entry.title)}">${saved ? '♥' : '♡'}</button>
     <div class="card-body"><button class="card-title" data-detail="${entry.id}" title="${escape(entry.title)}">${escape(entry.title)}</button>
-    <p class="card-author"><span>${escape(author(entry))}</span><b class="stars" title="${entry.stars === null ? 'Нет данных о звёздах GitHub' : 'Звёзды репозитория на GitHub'}">★ ${entry.stars === null ? '—' : entry.stars.toLocaleString('ru-RU')}</b></p>
-    <div class="card-meta"><span class="version" title="Версия в источнике: ${escape(entry.version)}">${escape(entry.version || 'Без версии')}</span><time ${entry.updatedAt ? `datetime="${entry.updatedAt}"` : ''}>${entry.updatedAt ? formatDate(entry.updatedAt) : entry.dateLabel === 'nightly' ? 'Nightly-сборки' : 'Нет даты'}</time></div>
+    <p class="card-author"><span>${escape(profile ? entry.feed : author(entry))}</span><b class="stars" title="${entry.stars === null ? 'Нет данных о звёздах GitHub' : 'Звёзды репозитория на GitHub'}">★ ${entry.stars === null ? '—' : entry.stars.toLocaleString('ru-RU')}</b></p>
+    <div class="card-meta"><span class="version" title="Версия в источнике: ${escape(entry.version)}">${escape(profile ? (entry.minFirmware ? 'FW '+entry.minFirmware+'+' : 'Профиль') : entry.version || 'Без версии')}</span><time ${entry.updatedAt ? `datetime="${entry.updatedAt}"` : ''}>${profile ? (entry.boost ? 'Нужен разгон' : 'Switch 1') : entry.updatedAt ? formatDate(entry.updatedAt) : entry.dateLabel === 'nightly' ? 'Nightly-сборки' : 'Нет даты'}</time></div>
     <div class="card-bottom"><span class="status ${status}">${readinessLabels[entry.readiness] || statusLabel}</span><button class="project-button" data-detail="${entry.id}">Подробнее <span>↗</span></button></div></div></article>`;
 }
 function toast(message) { clearTimeout(toastTimer); $('#toast').textContent = message; $('#toast').classList.add('visible'); toastTimer = setTimeout(() => $('#toast').classList.remove('visible'), 3000); }
@@ -61,8 +64,16 @@ function writeUrl() {
 }
 function render() {
   if (!catalog) return;
+  $('.arrivals').hidden = !!state.category || !$('#latest').children.length;
+  const note = $('.feed-note');
+  note.hidden = !['Nintendo Switch 2','Homebrew'].includes(state.category);
+  note.textContent = state.category === 'Nintendo Switch 2'
+    ? 'Профили Ounce2NX для запуска игр Switch 2 на первой Switch. Нужна собственная копия игры. Совместимость ещё проверяется.'
+    : 'Дополнительные порты из Homebrew App Store. Исходная платформа не указана.';
+  $('#switch2-link').setAttribute('aria-current',String(state.category==='Nintendo Switch 2'));
+  $('#store-link').setAttribute('aria-current',String(state.category==='Homebrew'));
   const q = normalize(state.q);
-  filtered = catalog.entries.filter(e => matchesReadiness(e,state.ready) && (!q || normalize(`${e.title} ${author(e)} ${e.category} ${labels[e.category] || ''} ${e.system}`).includes(q)) && (!state.category || e.category === state.category) && (state.kind === 'all' || e.kind === state.kind) && (!state.firmware || e.firmware === 'yes') && (state.view === 'all' || (state.view === 'favorites' ? favorites.has(e.id) : isRecent(e))));
+  filtered = catalog.entries.filter(e => matchesReadiness(e,state.ready) && (!q || normalize(`${e.title} ${author(e)} ${e.feed || ''} ${e.category} ${labels[e.category] || ''} ${e.system}`).includes(q)) && (!state.category || e.category === state.category) && (state.kind === 'all' || e.kind === state.kind) && (!state.firmware || e.firmware === 'yes') && (state.view === 'all' || (state.view === 'favorites' ? favorites.has(e.id) : isRecent(e))));
   filtered.sort((a,b) => compareProjects(a,b,state.sort));
   const shown = filtered.slice(0,state.limit);
   $('#cards').innerHTML = shown.map(card).join('');
@@ -88,10 +99,15 @@ function showDialog(content) { trigger = document.activeElement; $('#dialog-cont
 function showDetails(id) {
   const e = catalog.entries.find(e => e.id === id); if (!e) return;
   const [status,label] = statusInfo(e);
+  const profile = e.feed === 'Ounce2NX';
+  const description = profile
+    ? 'Профиль совместимости Ounce2NX для первой Nintendo Switch. '+(e.minFirmware ? 'Требуется прошивка '+escape(e.minFirmware)+' или новее. ' : '')+(e.boost ? 'Автор указывает необходимость разгона. ' : '')+'Проходимость не подтверждена.'
+    : (e.kind === 'emulator' ? 'Эмулятор' : 'Порт игры')+' от '+escape(author(e))+'. Источник — '+escape(e.feed || 'SwitchPorts')+'.';
+  const feed = catalog.feeds?.find(f=>f.feed===e.feed);
   const compatibility = Object.hasOwn(e, 'readiness')
     ? `<div><dt>ГОТОВНОСТЬ ПО ДАННЫМ ИСТОЧНИКА</dt><dd>${readinessLabels[e.readiness] ?? 'Нет данных'}</dd></div>`
     : `<div><dt>СОВМЕСТИМОСТЬ С FW 21+</dt><dd>${firmwareLabel(e)}</dd></div>`;
-  showDialog(`<div class="dialog-cover">${art(e)}</div><div class="dialog-category">${escape(platform(e))} → NINTENDO SWITCH</div><h2 id="dialog-title" class="dialog-title">${escape(e.title)}</h2><p class="dialog-description">${e.kind === 'emulator' ? 'Эмулятор' : 'Порт игры'} от ${escape(author(e))}. Данные и версия приведены по каталогу SwitchPorts. Инструкции по установке и доступные сборки — на странице автора.</p><dl class="detail-grid"><div><dt>ВЕРСИЯ В КАТАЛОГЕ</dt><dd>${escape(e.version || 'Не указана')}</dd></div><div><dt>ДАТА ИЗ ИСТОЧНИКА</dt><dd>${e.updatedAt ? formatDate(e.updatedAt) : escape(e.dateLabel || 'Не указана')}</dd></div>${compatibility}<div><dt>СТАТУС</dt><dd class="status ${status}">${label}</dd></div></dl><div class="dialog-actions">${external(e.url,'Страница проекта','primary-button')}${e.discussion ? external(e.discussion,'Обсуждение') : ''}${e.firmwareUrl ? external(e.firmwareUrl,'Сборка FW 21+') : ''}</div><p class="dialog-note">Для запуска может потребоваться консоль с поддержкой homebrew и файлы вашей копии игры. Наличие в каталоге не гарантирует совместимость с вашей системой. ${e.status === 'inactive' ? '¹ Источник помечает этот проект как неактивный; статус перенесён без независимой проверки.' : ''} Проверено по источнику: ${formatDate(catalog.checkedAt)}.</p>`);
+  showDialog(`<div class="dialog-cover">${art(e)}</div><div class="dialog-category">${escape(platform(e))} → NINTENDO SWITCH</div><h2 id="dialog-title" class="dialog-title">${escape(e.title)}</h2><p class="dialog-description">${description}</p><dl class="detail-grid"><div><dt>ВЕРСИЯ В КАТАЛОГЕ</dt><dd>${escape(e.version || 'Не указана')}</dd></div><div><dt>ДАТА ИЗ ИСТОЧНИКА</dt><dd>${e.updatedAt ? formatDate(e.updatedAt) : escape(e.dateLabel || 'Не указана')}</dd></div>${compatibility}<div><dt>СТАТУС</dt><dd class="status ${status}">${label}</dd></div></dl><div class="dialog-actions">${external(e.url,'Страница проекта','primary-button')}${e.listing ? external(e.listing,'HB App Store') : ''}${e.discussion ? external(e.discussion,'Обсуждение') : ''}${e.firmwareUrl ? external(e.firmwareUrl,'Сборка FW 21+') : ''}</div><p class="dialog-note">Для запуска может потребоваться консоль с поддержкой homebrew и файлы вашей копии игры. Наличие в каталоге не гарантирует совместимость с вашей системой. ${e.status === 'inactive' ? '¹ Источник помечает этот проект как неактивный; статус перенесён без независимой проверки.' : ''} ${feed?.stale ? "Сохранённая копия от" : "Проверено"} ${formatDate(feed?.checkedAt || catalog.checkedAt)}.</p>`);
   const image=enrichment.images[e.id] || enrichment.images[imageKey(e.title)];
   if(image) $('#dialog-content .dialog-cover').insertAdjacentHTML('afterend',`<p class="dialog-image-credit">Изображение: ${external(image.sourceUrl,escape(image.source),'')}</p>`);
   $('#dialog-content .detail-grid').insertAdjacentHTML('beforeend',`<div><dt>ПОПУЛЯРНОСТЬ НА GITHUB</dt><dd>★ ${e.stars===null ? 'Нет данных' : e.stars.toLocaleString('ru-RU')+' звёзд'}</dd></div>`);
@@ -99,7 +115,7 @@ function showDetails(id) {
 function showInfo() {
   if (!catalog) return;
   const checked = new Intl.DateTimeFormat('ru-RU',{dateStyle:'long',timeStyle:'short',timeZone:'Europe/Minsk'}).format(new Date(catalog.checkedAt));
-  showDialog(`<div class="dialog-category">ОТКРЫТАЯ БИБЛИОТЕКА HOMEBREW</div><h2 id="dialog-title" class="dialog-title">Как работает каталог</h2><p class="dialog-description">Каждое утро, около <b>07:17 по Минску</b>, GitHub Actions забирает актуальный список robzilla10001/SwitchPorts, проверяет данные и публикует новую версию сайта. Запуск может задержаться на стороне GitHub.</p><p class="dialog-description">Последняя успешная проверка: <b>${checked} (Минск)</b>. В каталоге ${catalog.entries.length} проектов. При ошибке обновления сохраняется предыдущая опубликованная версия.</p><p class="dialog-description">Версии, даты, статус архива и сведения о готовности взяты из источника. «Обновлён недавно» означает дату за последние 7 дней. Дата синхронизации сайта и дата обновления игры — разные значения. Перед установкой проверьте страницу автора: в ней может быть более свежая сборка.</p><p class="dialog-description">Порты одного названия от разных авторов отображаются отдельно. Избранное сохраняется только в вашем браузере. Обложки иллюстрируют оригинальные игры, внешний вид порта может отличаться.</p><div class="dialog-actions">${external(catalog.source,'Открыть источник','primary-button')}${external('https://github.com/Lonviser/switch-ports/actions','Проверить обновления')}</div><p class="dialog-note">Независимый проект сообщества, не связанный с Nintendo. Мы ссылаемся на страницы разработчиков; необходимые игровые файлы приобретаются отдельно.</p>`);
+  showDialog(`<div class="dialog-category">ОТКРЫТАЯ БИБЛИОТЕКА HOMEBREW</div><h2 id="dialog-title" class="dialog-title">Как работает каталог</h2><p class="dialog-description">Каждое утро, около <b>07:17 по Минску</b>, GitHub Actions проверяет SwitchPorts, Ounce2NX и Homebrew App Store, объединяет списки и публикует новую версию сайта. Запуск может задержаться на стороне GitHub.</p><p class="dialog-description">Последняя успешная проверка: <b>${checked} (Минск)</b>. В каталоге ${catalog.entries.length} проектов. При ошибке обновления сохраняется предыдущая опубликованная версия.</p><p class="dialog-description">Версии, даты, статус архива и сведения о готовности взяты из источника. «Обновлён недавно» означает дату за последние 7 дней. Дата синхронизации сайта и дата обновления игры — разные значения. Перед установкой проверьте страницу автора: в ней может быть более свежая сборка.</p><p class="dialog-description">Порты одного названия от разных авторов отображаются отдельно. Избранное сохраняется только в вашем браузере. Обложки иллюстрируют оригинальные игры, внешний вид порта может отличаться.</p><p class="dialog-description">${(catalog.feeds || []).map(f=>escape(f.feed)+' · '+f.count+' · '+(f.stale?'резервная копия':'проверено')+' '+formatDate(f.checkedAt)).join('<br>')}</p><div class="dialog-actions">${external(catalog.source,'Открыть источник','primary-button')}${external('https://github.com/Lonviser/switch-ports/actions','Проверить обновления')}</div><p class="dialog-note">Независимый проект сообщества, не связанный с Nintendo. Мы ссылаемся на страницы разработчиков; необходимые игровые файлы приобретаются отдельно.</p>`);
   $('#dialog-content .dialog-note').insertAdjacentHTML('beforebegin','<p class="dialog-description">По умолчанию проекты отсортированы по числу звёзд их репозиториев на GitHub. Эти данные обновляются ежедневно. Для проектов без доступной статистики показывается «—»; они располагаются после проектов с известным числом звёзд. Обложки и иконки получены со страниц разработчиков, из Wikipedia и Steam.</p>');
 }
 document.addEventListener('click', event => {
@@ -129,6 +145,7 @@ $('#reset').addEventListener('click',reset); $('#empty-reset').addEventListener(
 $('#load-more').addEventListener('click',() => { const firstNewId = filtered[state.limit]?.id; state.limit += PAGE_SIZE; render(); if(firstNewId) document.querySelector(`[data-detail="${firstNewId}"]`)?.focus({preventScroll:true}); });
 $('#nav-favorites').addEventListener('click',() => { Object.assign(state,{view:'favorites',q:'',category:'',kind:'all',firmware:false,ready:'',limit:PAGE_SIZE}); render(); $('#catalog').scrollIntoView({behavior:'smooth'}); });
 $('#nav-updates').addEventListener('click',() => { Object.assign(state,{view:'recent',q:'',category:'',kind:'all',firmware:false,ready:'',limit:PAGE_SIZE}); render(); $('#catalog').scrollIntoView({behavior:'smooth'}); });
+$('#sources-info').addEventListener('click',showInfo);
 $('#about-button').addEventListener('click',showInfo); $('#sync-info').addEventListener('click',showInfo);
 $('.dialog-close').addEventListener('click',() => $('#detail-dialog').close());
 $('#detail-dialog').addEventListener('click',event => { const r = $('#detail-dialog').getBoundingClientRect(); if (event.target === $('#detail-dialog') && (event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom)) $('#detail-dialog').close(); });
@@ -149,10 +166,16 @@ try {
     if(extra.ok) enrichment=await extra.json();
   } catch { /* The main catalogue remains available if artwork metadata fails to load. */ }
   for(const entry of catalog.entries) entry.stars=enrichment.repositories[repositoryKey(entry.url)]?.stars ?? null;
+  for (const [id,category] of [['switch2-link','Nintendo Switch 2'],['store-link','Homebrew']]) {
+    const link = document.getElementById(id);
+    const count = catalog.entries.filter(e=>e.category===category).length;
+    link.hidden = !count;
+    link.querySelector('b').textContent = count;
+  }
   const categories = [...new Set(catalog.entries.map(e => e.category))];
   if (state.category && !categories.includes(state.category)) state.category = '';
   const latest = catalog.entries.filter(e => e.kind === 'port' && e.firstSeenAt)
-    .sort((a,b) => compareProjects(a,b,'added')).slice(0,5);
+    .sort((a,b) => b.firstSeenAt.localeCompare(a.firstSeenAt) || Number(!!enrichment.images[b.id]) - Number(!!enrichment.images[a.id]) || compareProjects(a,b,'added')).slice(0,5);
   $('#latest').innerHTML = latest.map(e => `<button data-detail="${e.id}" class="arrival">
     ${art(e)}<span><small>${escape(platform(e))}</small><strong>${escape(e.title)}</strong></span></button>`).join('');
   $('.arrivals').hidden = !latest.length;

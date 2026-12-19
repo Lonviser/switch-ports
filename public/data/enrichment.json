@@ -3652,6 +3652,12 @@
     }
   },
   "images": {
+    "2048": {
+      "path": "./assets/covers/4b92ef1801db34447c1f.webp",
+      "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/2048_logo.svg/960px-2048_logo.svg.png",
+      "source": "Wikipedia · 2048 (video game)",
+      "checkedAt": "2026-12-19T10:41:32.679Z"
+    },
     "dekopon": {
       "path": "./assets/covers/7fce19bacafacd010f5e.webp",
       "sourceUrl": "https://raw.githubusercontent.com/PalindromicBreadLoaf/dekopon/master/src/citra_switch/icon.jpg",
@@ -8029,7 +8035,49 @@
       "source": "Restart Team · itch.io",
       "checkedAt": "2026-12-19T10:29:02.537Z",
       "overrideSignature": "b08a5b36e02d912e"
+    },
+    "455ccdc7c2fdafaa": {
+      "path": "./assets/covers/8eb4017cf73a09f4e44a.webp",
+      "sourceUrl": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000105869/86a26a6d9a870eee16d0ff1b5591f055d63dee475fe688c42c46fcd96a199805",
+      "source": "Nintendo · Mario Tennis Fever",
+      "checkedAt": "2026-12-19T10:41:32.679Z"
+    },
+    "b5a22f1abdabeedb": {
+      "path": "./assets/covers/506f6312fb2a818d7731.webp",
+      "sourceUrl": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000107421/36e6e9e2e3ffd0ecbaaf2ad9c2eef47b4ff812453ecb41376ae60c42027a8591",
+      "source": "Nintendo · Pokémon Pokopia",
+      "checkedAt": "2026-12-19T10:41:32.679Z"
+    },
+    "72e1c6401bdaf83b": {
+      "path": "./assets/covers/285e4a99dd83c1cb9f6a.webp",
+      "sourceUrl": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000096809/3c8219fbdcd3bdd0ebd6239cf32c651fe10f2157aa7730fcc6a7d96cd27460e5",
+      "source": "Nintendo · Donkey Kong Bananza",
+      "checkedAt": "2026-12-19T10:41:32.679Z"
+    },
+    "f74eedf1b8d8a7ec": {
+      "path": "./assets/covers/50af5480810ca1890735.webp",
+      "sourceUrl": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000096904/f10f7517f94ce8630b76b1654eb5a79d316e18d4e9bc279a74e6964fe3f8ce86",
+      "source": "Nintendo · Fast Fusion",
+      "checkedAt": "2026-12-19T10:41:32.679Z"
+    },
+    "2de23b3ae5bcf1e6": {
+      "path": "./assets/covers/25e7a5aea46e2f6573e1.webp",
+      "sourceUrl": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000126905/5b02c0ff2c66032b2ffb7106be74912d86ebd559e16170c3a90889d8032b92da",
+      "source": "Nintendo · Mewgenics",
+      "checkedAt": "2026-12-19T10:41:32.679Z"
+    },
+    "classof09": {
+      "path": "./assets/covers/bdbcf653c379bd0dc603.webp",
+      "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Class_of_%2709_logo.png/960px-Class_of_%2709_logo.png",
+      "source": "Wikipedia · Class of '09 (franchise)",
+      "checkedAt": "2026-12-19T10:41:32.679Z"
+    },
+    "sonicroboblast2": {
+      "path": "./assets/covers/6db36d0b6a891139c55f.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/6/6d/Srb2_22_title.png",
+      "source": "Wikipedia · Sonic Robo Blast 2",
+      "checkedAt": "2026-12-19T10:41:32.679Z"
     }
   },
-  "checkedAt": "2026-12-19T10:37:04.563Z"
+  "checkedAt": "2026-12-19T10:41:32.679Z"
 }
