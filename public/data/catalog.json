@@ -3,21 +3,21 @@
   "feeds": [
     {
       "feed": "Ounce2NX",
-      "checkedAt": "2026-12-19T10:44:15.689Z",
+      "checkedAt": "2026-12-20T10:09:07.949Z",
       "stale": false,
       "count": 5
     },
     {
       "feed": "HB App Store",
-      "checkedAt": "2026-12-19T10:44:15.689Z",
+      "checkedAt": "2026-12-20T10:09:07.949Z",
       "stale": false,
       "count": 10
     }
   ],
   "source": "https://github.com/robzilla10001/SwitchPorts",
-  "sourceHash": "285dd167ef6e7eb0c682555b1227aa1bc369da64fa2bf5994e108890ee324c5d",
-  "checkedAt": "2026-12-19T10:44:15.689Z",
-  "sourceChangedAt": "2026-12-19T10:41:02.369Z",
+  "sourceHash": "060d142c2fc492ae94e83d5d5a3bf7b8899ec3eb456b2c541e392586ac1d06f1",
+  "checkedAt": "2026-12-20T10:09:07.949Z",
+  "sourceChangedAt": "2026-12-20T10:09:07.949Z",
   "schedule": "07:17 Europe/Minsk",
   "entries": [
     {
@@ -7512,9 +7512,9 @@
       "category": "Microsoft Xbox 360",
       "system": "Microsoft Xbox 360",
       "kind": "port",
-      "version": "0.11.1 Beta4",
-      "updatedAt": "2026-12-11",
-      "dateLabel": "11/12/2026",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-14",
+      "dateLabel": "14/12/2026",
       "url": "https://github.com/Wivi2013/prostreet-nx",
       "discussion": null,
       "firmware": "unknown",
@@ -7523,7 +7523,7 @@
       "markedRecent": true,
       "readiness": null,
       "firstSeenAt": "2026-12-14T20:54:08.182Z",
-      "changedAt": null
+      "changedAt": "2026-12-20T10:09:07.949Z"
     },
     {
       "id": "096635f4a3baf15a",
@@ -11611,6 +11611,25 @@
       "changedAt": null
     },
     {
+      "id": "fcc76c6205b895fd",
+      "title": "RimWorld",
+      "category": "PC",
+      "system": "PC",
+      "kind": "port",
+      "version": "0.20.23-beta.1",
+      "updatedAt": "2026-12-19",
+      "dateLabel": "19/12/2026",
+      "url": "https://github.com/Lazzarov/Colony-NX",
+      "discussion": "https://gbatemp.net/threads/release-rimworld-on-nintendo-switch-colony-nx-beta-1.687727/",
+      "firmware": "unknown",
+      "firmwareUrl": null,
+      "status": "listed",
+      "markedRecent": true,
+      "readiness": null,
+      "firstSeenAt": "2026-12-20T10:09:07.949Z",
+      "changedAt": null
+    },
+    {
       "id": "5331d090e6b221fa",
       "title": "RollerCoaster Tycoon 2",
       "category": "PC",
@@ -13477,6 +13496,20 @@
   ],
   "changes": [
     {
+      "id": "c91b5c4dbba503ab",
+      "title": "Need for Speed: ProStreet",
+      "kind": "updated",
+      "at": "2026-12-20T10:09:07.949Z",
+      "version": "1.0.0"
+    },
+    {
+      "id": "fcc76c6205b895fd",
+      "title": "RimWorld",
+      "kind": "added",
+      "at": "2026-12-20T10:09:07.949Z",
+      "version": "0.20.23-beta.1"
+    },
+    {
       "id": "b5a22f1abdabeedb",
       "title": "Pokémon Pokopia",
       "kind": "added",
@@ -14861,20 +14894,6 @@
       "kind": "added",
       "at": "2026-12-10T19:42:40.759Z",
       "version": "0.2.0"
-    },
-    {
-      "id": "592db217af42b2c4",
-      "title": "Mario Kart DS",
-      "kind": "added",
-      "at": "2026-12-10T19:42:40.759Z",
-      "version": "1.0.1"
-    },
-    {
-      "id": "ed07b63e51230dee",
-      "title": "Kid Icarus: Uprising",
-      "kind": "updated",
-      "at": "2026-12-10T19:42:40.759Z",
-      "version": "v0.3.9"
     }
   ]
 }
