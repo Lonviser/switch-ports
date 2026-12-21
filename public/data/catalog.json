@@ -3,20 +3,20 @@
   "feeds": [
     {
       "feed": "Ounce2NX",
-      "checkedAt": "2026-12-20T10:09:07.949Z",
+      "checkedAt": "2026-12-21T11:49:42.091Z",
       "stale": false,
       "count": 5
     },
     {
       "feed": "HB App Store",
-      "checkedAt": "2026-12-20T10:09:07.949Z",
+      "checkedAt": "2026-12-21T11:49:42.091Z",
       "stale": false,
       "count": 10
     }
   ],
   "source": "https://github.com/robzilla10001/SwitchPorts",
   "sourceHash": "060d142c2fc492ae94e83d5d5a3bf7b8899ec3eb456b2c541e392586ac1d06f1",
-  "checkedAt": "2026-12-20T10:09:07.949Z",
+  "checkedAt": "2026-12-21T11:49:42.091Z",
   "sourceChangedAt": "2026-12-20T10:09:07.949Z",
   "schedule": "07:17 Europe/Minsk",
   "entries": [
