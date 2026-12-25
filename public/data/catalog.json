@@ -3,21 +3,21 @@
   "feeds": [
     {
       "feed": "Ounce2NX",
-      "checkedAt": "2026-12-24T11:28:58.883Z",
+      "checkedAt": "2026-12-25T11:32:09.748Z",
       "stale": false,
       "count": 5
     },
     {
       "feed": "HB App Store",
-      "checkedAt": "2026-12-24T11:28:58.883Z",
+      "checkedAt": "2026-12-25T11:32:09.748Z",
       "stale": false,
       "count": 10
     }
   ],
   "source": "https://github.com/robzilla10001/SwitchPorts",
-  "sourceHash": "060d142c2fc492ae94e83d5d5a3bf7b8899ec3eb456b2c541e392586ac1d06f1",
-  "checkedAt": "2026-12-24T11:28:58.883Z",
-  "sourceChangedAt": "2026-12-20T10:09:07.949Z",
+  "sourceHash": "c38570f1c4d08787938e3981eead1ed1624b9f8eb1df03110e92dffbe92e3815",
+  "checkedAt": "2026-12-25T11:32:09.748Z",
+  "sourceChangedAt": "2026-12-25T11:32:09.748Z",
   "schedule": "07:17 Europe/Minsk",
   "entries": [
     {
@@ -13256,9 +13256,9 @@
       "readiness": null,
       "minFirmware": "23.5.0",
       "experimental": true,
-      "boost": true,
+      "boost": false,
       "firstSeenAt": "2026-12-19T10:41:02.369Z",
-      "changedAt": null
+      "changedAt": "2026-12-25T11:32:09.748Z"
     },
     {
       "id": "2de23b3ae5bcf1e6",
@@ -13278,10 +13278,10 @@
       "markedRecent": false,
       "readiness": null,
       "minFirmware": "23.5.0",
-      "experimental": true,
+      "experimental": false,
       "boost": false,
       "firstSeenAt": "2026-12-19T10:41:02.369Z",
-      "changedAt": null
+      "changedAt": "2026-12-25T11:32:09.748Z"
     },
     {
       "id": "f8bf693579d1b122",
@@ -13495,6 +13495,20 @@
     }
   ],
   "changes": [
+    {
+      "id": "72e1c6401bdaf83b",
+      "title": "Donkey Kong Bananza",
+      "kind": "updated",
+      "at": "2026-12-25T11:32:09.748Z",
+      "version": ""
+    },
+    {
+      "id": "2de23b3ae5bcf1e6",
+      "title": "Mewgenics",
+      "kind": "updated",
+      "at": "2026-12-25T11:32:09.748Z",
+      "version": ""
+    },
     {
       "id": "c91b5c4dbba503ab",
       "title": "Need for Speed: ProStreet",
@@ -14880,20 +14894,6 @@
       "kind": "updated",
       "at": "2026-12-10T19:42:40.759Z",
       "version": "1.0"
-    },
-    {
-      "id": "917f50f3062ebc74",
-      "title": "Sonic the Hedgehog: Pocket Adventure",
-      "kind": "added",
-      "at": "2026-12-10T19:42:40.759Z",
-      "version": "0.1.1"
-    },
-    {
-      "id": "48e28931554d085d",
-      "title": "The Legend of Zelda:Phantom Hourglass",
-      "kind": "added",
-      "at": "2026-12-10T19:42:40.759Z",
-      "version": "0.2.0"
     }
   ]
 }
